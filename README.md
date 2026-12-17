@@ -4,6 +4,14 @@
 
 ## 💜 支持与赞助
 
+<a href="https://modelgo.ai/?utm_source=tick-stock-panel&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=tick-stock-panel&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">
+  <img src="assets/modelgo-banner-zh.png" alt="ModelGo — 一个 API Key，畅用全球好模型。DeepSeek V4.1 Flash 1214 注册享 5 折，首充最高奖励 25 美元" width="100%">
+</a>
+
+<p align="center"><b>感谢 <a href="https://modelgo.ai/?utm_source=tick-stock-panel&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=tick-stock-panel&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">ModelGo</a> 的赞助！</b> ModelGo 是一站式 AI 模型聚合平台，一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等热门模型和最新的图片、语音、视频多模态模型。兼容 OpenAI 和 Anthropic 协议，无缝接入 Claude Code、Codex、Cursor 等工具。服务可用性 99.99%，提供 7×24 小时技术支持。调用费用逐笔可查，提供可视化看板，支持预算与消费上限管理。🎁 <b><a href="https://modelgo.ai/?utm_source=tick-stock-panel&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=tick-stock-panel&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">注册即享 DeepSeek V4.1 Flash 1214 最新版 5 折，首次充值最高还可享 25 美元奖励&nbsp;→</a></b></p>
+
+---
+
 <a href="https://modelflare.dev/sign-up?partner=CFYSN0AM2APC" target="_blank" rel="noopener noreferrer">
   <img src="assets/modelflare_banner_zh.png?v=1" alt="Modelflare — 低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型" width="100%">
 </a>
@@ -30,44 +38,47 @@
   <a href="https://console.x6.ai/register?code=tuSkEebA" target="_blank" rel="noopener noreferrer"><b>专属链接注册，领 8 折、9 折优惠券 →</b></a>
 </p>
 
-## 🚀 tick-stock-panel · A 股智能量化工作台
+---
 
-<a href="https://github.com/shy3130/tick-stock-panel">
-  <img width="100%" src="assets/tsp-hero.svg" alt="tick-stock-panel — 自托管 · 零运维 · 核心能力全部开放成接口的 A 股量化工作台" />
-</a>
+## 🚀 我的开源项目
 
-<p align="center">
+<p>
+  <a href="https://github.com/shy3130/tick-stock-panel"><img align="left" src="assets/tsp-logo.svg" width="48" height="48" alt="Tick Stock Panel" /></a>
+  <b>tick-stock-panel</b> · A 股量化工作台<br />
+  <a href="https://github.com/shy3130/tick-stock-panel">项目源码</a> · <a href="https://tsp.shy313.com/">官网</a> · <a href="https://github.com/shy3130/tick-stock-panel#quick-start">快速开始</a>
+</p>
+
+我做这个工作台，是为了让同一套选股规则既能用历史行情回测，也能在盘中触发提醒。用 Docker 就能在本地运行，行情数据、策略和配置都保存在自己的机器上。
+
+<p>
   <img src="https://img.shields.io/github/stars/shy3130/tick-stock-panel?style=flat-square&label=STARS&color=22d3ee&labelColor=161b22" alt="stars" />
   <img src="https://img.shields.io/github/forks/shy3130/tick-stock-panel?style=flat-square&label=FORKS&color=a78bfa&labelColor=161b22" alt="forks" />
   <img src="https://img.shields.io/github/v/release/shy3130/tick-stock-panel?style=flat-square&label=RELEASE&color=009688&labelColor=161b22" alt="release" />
   <img src="https://img.shields.io/github/commit-activity/y/shy3130/tick-stock-panel?style=flat-square&label=COMMITS%2FY&color=8b5cf6&labelColor=161b22" alt="commits per year" />
   <img src="https://img.shields.io/github/license/shy3130/tick-stock-panel?style=flat-square&label=LICENSE&color=e879f9&labelColor=161b22" alt="license" />
-  <a href="https://tsp.shy313.com"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-tsp.shy313.com-e879f9?style=flat-square&labelColor=161b22" alt="官网 tsp.shy313.com" /></a>
-  <a href="https://github.com/shy3130/tick-stock-panel"><img src="https://img.shields.io/badge/%E6%9F%A5%E7%9C%8B%E9%A1%B9%E7%9B%AE-%E2%86%92-22d3ee?style=flat-square&labelColor=161b22" alt="查看项目" /></a>
 </p>
 
-<table>
+<table width="100%">
 <tr>
-<td align="center"><b>65</b><br /><sub>开放 API 端点</sub></td>
-<td align="center"><b>12</b><br /><sub>MCP 工具</sub></td>
-<td align="center"><b>6</b><br /><sub>Token 权限档</sub></td>
-<td align="center"><b>2400+</b><br /><sub>测试全绿 · CI 守护</sub></td>
-<td align="center"><b>ms 级</b><br /><sub>全市场策略扫描</sub></td>
-<td align="center"><b>1 容器</b><br /><sub>零外部数据库</sub></td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top"><b>🧭 策略 · 回测</b><br /><sub>自建策略 + 历史回放验证，Polars 引擎 ms 级全市场扫描</sub></td>
-<td width="50%" valign="top"><b>📡 实时监控</b><br /><sub>个股异动与策略信号盯盘，实时推送提醒</sub></td>
+<td colspan="2" width="33%" align="center"><b>65</b><br /><sub>开放 API 端点</sub></td>
+<td colspan="2" width="33%" align="center"><b>12</b><br /><sub>MCP 工具</sub></td>
+<td colspan="2" width="33%" align="center"><b>6</b><br /><sub>Token 权限档</sub></td>
 </tr>
 <tr>
-<td valign="top"><b>🧪 因子挖掘</b><br /><sub>因子研究与挖掘，数据源插件化 · 自由接入第三方数据</sub></td>
-<td valign="top"><b>🤖 AI 助手 · LLM 驱动</b><br /><sub>大模型驱动策略定制、个股分析与复盘</sub></td>
+<td colspan="2" align="center"><b>2400+</b><br /><sub>测试全绿 · CI 守护</sub></td>
+<td colspan="2" align="center"><b>ms 级</b><br /><sub>全市场策略扫描</sub></td>
+<td colspan="2" align="center"><b>1 容器</b><br /><sub>零外部数据库</sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><b>🌐 开放能力</b> · <sub>Open API 全端点开放 · MCP 接入 · 6 档 Token 权限 · 单容器部署零运维</sub></td>
+<td colspan="3" width="50%" valign="top"><b>🧭 策略 · 回测</b><br /><sub>自建策略 + 历史回放验证，Polars 引擎 ms 级全市场扫描</sub></td>
+<td colspan="3" width="50%" valign="top"><b>📡 实时监控</b><br /><sub>个股异动与策略信号盯盘，实时推送提醒</sub></td>
+</tr>
+<tr>
+<td colspan="3" valign="top"><b>🧪 因子挖掘</b><br /><sub>因子研究与挖掘，数据源插件化 · 自由接入第三方数据</sub></td>
+<td colspan="3" valign="top"><b>🤖 AI 助手 · LLM 驱动</b><br /><sub>大模型驱动策略定制、个股分析与复盘</sub></td>
+</tr>
+<tr>
+<td colspan="6" valign="top"><b>🌐 开放能力</b> · <sub>Open API 全端点开放 · MCP 接入 · 6 档 Token 权限 · 单容器部署零运维</sub></td>
 </tr>
 </table>
 
