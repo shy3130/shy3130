@@ -1,0 +1,662 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="768" viewBox="0 0 960 384" role="img" aria-labelledby="title desc">
+<title id="title">wshy · 最近 24 周的 GitHub 贡献</title>
+<desc id="desc">2026-07-06 至 2026-12-20，共 2,761 次贡献，活跃 112 天。从左到右每列一周，从上到下为周一到周日。活跃日的光点汇成 wshy，再回到各自的日期。</desc>
+<style>
+  text { fill:#b9b5dd; font:550 23px "PingFang SC","Microsoft YaHei",system-ui,sans-serif; font-variant-numeric:tabular-nums }
+  .stats text { font-size:29px; fill:#e4defc }
+  .labels text { font-size:25px }
+  .num { font:bold 37px "Avenir Next","Segoe UI",system-ui,sans-serif; fill:#ffebc0 }
+  .l0 { color:#2d2b57; opacity:.55 }
+  .l1 { color:#6252b8 }
+  .l2 { color:#996bfe }
+  .l3 { color:#fc7296 }
+  .l4 { color:#ffcf79 }
+  .r0,.r1,.r2,.r3 { --ink:#fff7de }
+  .r4 { --ink:#ffe9c1 }
+  .r5 { --ink:#ffd998 }
+  .r6 { --ink:#ffbd85 }
+  .r7 { --ink:#ff997b }
+  .r8 { --ink:#ff797d }
+  .r9 { --ink:#ff638c }
+  .r10 { --ink:#fb5598 }
+  .r11 { --ink:#eb50b0 }
+  .r12 { --ink:#d952cb }
+  .r13,.r14,.r15 { --ink:#ae74fb }
+  .bit,.logo,.cursor,.shine,.streak,.wave { opacity:0 }
+  @media (prefers-reduced-motion:no-preference) {
+    @supports (translate:0 0) {
+      .animated .bit { animation:fly 10s ease-in-out var(--lag) infinite }
+      .animated .tile { animation:leave 10s ease-in-out var(--lag) infinite }
+      .animated .labels { animation:fade 10s ease-in-out infinite }
+      .animated .logo { animation:imprint 10s ease-in-out infinite }
+      .animated .cursor { animation:blink 10s ease-in-out infinite }
+      .animated .shine { animation:shine 10s linear infinite }
+      .animated .wave { animation:read 10s linear -1s infinite }
+    }
+    .twinkle { animation:twinkle 2.5s ease-in-out infinite }
+    .streak { animation:streak 5s linear infinite }
+  }
+  /* Move between the two grids with translate. Use transform for the curved flight. */
+  @keyframes fly {
+    0%,15%,84%,100% { opacity:0; transform:translateY(0) scale(.4); translate:0 0; fill:currentColor }
+    17%,82% { opacity:1; transform:translateY(0) scale(.9); translate:0 0; fill:currentColor }
+    25%,74% { transform:translateY(var(--arc)) scale(.56); fill:#fff7ce }
+    33%,66% { opacity:1; transform:translateY(0) scale(1); translate:var(--x) var(--y); fill:var(--ink) }
+  }
+  @keyframes leave {
+    0%,14%,85%,100% { transform:scale(1); opacity:1 }
+    16%,83% { transform:scale(1.08); opacity:1 }
+    20%,79% { transform:scale(.25); opacity:0 }
+  }
+  @keyframes fade { 0%,14%,90%,100% {opacity:1} 20%,84% {opacity:0} }
+  @keyframes imprint { 0%,36%,69%,100% {opacity:0} 40%,65% {opacity:1} }
+  @keyframes blink { 0%,39%,48%,56%,66%,100% {opacity:0} 41%,46%,50%,54%,58%,64% {opacity:1} }
+  @keyframes shine {
+    0%,42% {opacity:0;transform:translateX(0)}
+    45%,58% {opacity:.78}
+    61%,100% {opacity:0;transform:translateX(910px)}
+  }
+  @keyframes read {
+    0%,1% {opacity:0;transform:translateX(0)}
+    4%,20% {opacity:1}
+    24%,100% {opacity:0;transform:translateX(860px)}
+  }
+  @keyframes twinkle { 0%,100% {opacity:.16} 50% {opacity:1} }
+  @keyframes streak { 0% {opacity:0;transform:translateX(-350px)} 10%,31% {opacity:.85} 45%,100% {opacity:0;transform:translateX(1030px)} }
+</style>
+<defs>
+  <clipPath id="screen"><rect width="960" height="384" rx="13"/></clipPath>
+  <linearGradient id="sky" x2=".1" y2="1"><stop stop-color="#0b0824"/><stop offset=".56" stop-color="#151039"/><stop offset="1" stop-color="#0a0823"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#9334bc" stop-opacity=".56"/><stop offset="1" stop-color="#5e259b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ember"><stop stop-color="#ff7186" stop-opacity=".54"/><stop offset="1" stop-color="#ff3484" stop-opacity="0"/></radialGradient>
+  <radialGradient id="light"><stop stop-color="#fff1b1"/><stop offset=".23" stop-color="#ffbc8e" stop-opacity=".6"/><stop offset="1" stop-color="#ff507c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="line"><stop stop-color="#a47bff" stop-opacity="0"/><stop offset=".3" stop-color="#a47bff"/><stop offset=".69" stop-color="#ff76b0"/><stop offset="1" stop-color="#ff7c8d" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ray"><stop stop-color="#ff8acb" stop-opacity="0"/><stop offset="1" stop-color="#ffdbb7"/></linearGradient>
+  <pattern id="matrix" width="16" height="16" patternUnits="userSpaceOnUse">
+    <rect x="7" y="7" width="2" height="2" fill="#aba1ff" opacity=".14"/>
+  </pattern>
+  <g id="tile">
+    <rect x="-13" y="-11" width="26" height="26" rx="3" fill="#060520"/>
+    <rect x="-13" y="-13" width="26" height="26" rx="3" fill="currentColor"/>
+    <path fill="white" opacity=".23" d="M-11-12H11V-10H-10V-7H-12V-11H-11Z"/>
+    <path fill="#301647" opacity=".32" d="M-12 9H12V12H-12Z"/>
+  </g>
+  <g id="bit">
+    <circle r="19" fill="url(#light)" opacity=".39"/>
+    <rect x="-6.5" y="-6.5" width="13" height="13" rx="1.3"/>
+    <path d="M-5-6H5V-4H-5Z" fill="white" opacity=".32"/>
+  </g>
+  <path id="word" d="M0 3H3V10H5V5H8V10H10V3H13V10H12V12H11V13H8V12H7V11H6V12H5V13H2V12H1V10H0ZM16 3H24V4H25V6H22V5H18V7H24V8H25V12H24V13H16V12H15V10H18V11H22V9H16V8H15V4H16ZM27 0H30V4H31V3H36V4H37V13H34V6H30V13H27ZM39 3H42V10H46V3H49V15H48V16H40V14H46V12H40V11H39Z" transform="translate(96 40) scale(14)"/>
+  <clipPath id="letters"><use xlink:href="#word"/></clipPath>
+  <clipPath id="days"><rect x="96" y="45" width="768" height="227"/></clipPath>
+  <g id="spark">
+    <circle r="18" fill="url(#light)"/><path d="M-1-9H1V-3H3V-1H8V1H3V3H1V9H-1V3H-3V1H-8V-1H-3V-3H-1Z" fill="#fff2c5"/>
+  </g>
+  <g id="trace">
+    <path d="M0 0H75V2H0ZM99 0H194V2H99ZM206 0H242V2H206Z" fill="url(#ray)"/>
+    <rect x="242" y="-1" width="7" height="4" fill="#fff6b9"/>
+  </g>
+</defs>
+<g clip-path="url(#screen)" class="animated">
+  <rect width="960" height="384" fill="url(#sky)"/>
+  <ellipse cx="472" cy="153" rx="565" ry="223" fill="url(#glow)"/>
+  <rect width="960" height="298" fill="url(#matrix)"/>
+  <g class="logo">
+    <ellipse cx="466" cy="157" rx="508" ry="133" fill="url(#ember)"/>
+    <use xlink:href="#word" fill="#482389" transform="translate(0 15)"/>
+    <use xlink:href="#word" fill="#ae306f" transform="translate(0 8)"/>
+    <use xlink:href="#word" fill="#711c66"/>
+  </g>
+  <g fill="#988cef">
+    <path d="M32 93h4v4h-4ZM68 22h5v5h-5ZM889 24h4v4h-4ZM927 177h6v6h-6ZM46 276h4v4h-4ZM888 287h5v5h-5ZM254 281h4v4h-4Z"/>
+    <path d="M57 28h3v3h-3ZM878 119h4v4h-4ZM921 250h3v3h-3ZM582 281h4v4h-4Z" fill="#f46bb7"/>
+  </g>
+  <g class="twinkle"><use xlink:href="#spark" x="26" y="42"/><use xlink:href="#spark" x="933" y="273"/><use xlink:href="#spark" x="670" y="32" class="logo"/></g>
+  <g class="twinkle" style="animation-delay:-1.25s"><use xlink:href="#spark" x="933" y="25"/><use xlink:href="#spark" x="65" y="291"/></g>
+  <use xlink:href="#trace" class="streak" y="4"/>
+  <g transform="translate(960 289) scale(-1 1)"><use xlink:href="#trace" class="streak" style="animation-delay:-2.5s"/></g>
+  <g class="labels" text-anchor="middle">
+    <text x="112" y="31">7月</text><text x="240" y="31">8月</text><text x="400" y="31">9月</text><text x="528" y="31">10月</text><text x="656" y="31">11月</text><text x="816" y="31">12月</text>
+    <text x="60" y="72">一</text>
+    <text x="60" y="167">四</text>
+    <text x="60" y="262">日</text>
+    <text x="904" y="72">多</text>
+    <rect x="893" y="90" width="22" height="22" rx="3" fill="#ffcf79"/>
+    <rect x="893" y="122" width="22" height="22" rx="3" fill="#fc7296"/>
+    <rect x="893" y="154" width="22" height="22" rx="3" fill="#996bfe"/>
+    <rect x="893" y="186" width="22" height="22" rx="3" fill="#6252b8"/>
+    <text x="904" y="245">少</text>
+  </g>
+  <g id="calendar">
+    <g class="l2" transform="translate(112 62)" style="--lag:-10000ms">
+    <title>2026-07-06 · 18 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r0" style="--x:369px;--y:-15px;--arc:-37px"/><use xlink:href="#bit" class="bit r4" style="--x:-9px;--y:41px;--arc:54px"/><use xlink:href="#bit" class="bit r5" style="--x:89px;--y:55px;--arc:-68px"/>
+  </g>
+<g class="l3" transform="translate(112 94)" style="--lag:-9990ms">
+    <title>2026-07-07 · 28 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r6" style="--x:229px;--y:37px;--arc:86px"/><use xlink:href="#bit" class="bit r7" style="--x:537px;--y:51px;--arc:-31px"/><use xlink:href="#bit" class="bit r9" style="--x:5px;--y:79px;--arc:48px"/>
+  </g>
+<g class="l3" transform="translate(112 126)" style="--lag:-9980ms">
+    <title>2026-07-08 · 45 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:299px;--y:61px;--arc:-65px"/><use xlink:href="#bit" class="bit r11" style="--x:313px;--y:75px;--arc:82px"/><use xlink:href="#bit" class="bit r12" style="--x:635px;--y:89px;--arc:-25px"/><use xlink:href="#bit" class="bit r3" style="--x:159px;--y:-37px;--arc:42px"/>
+  </g>
+<g class="l3" transform="translate(112 158)" style="--lag:-9970ms">
+    <title>2026-07-09 · 41 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r4" style="--x:313px;--y:-55px;--arc:-59px"/><use xlink:href="#bit" class="bit r5" style="--x:425px;--y:-41px;--arc:76px"/><use xlink:href="#bit" class="bit r7" style="--x:5px;--y:-13px;--arc:-93px"/><use xlink:href="#bit" class="bit r8" style="--x:159px;--y:1px;--arc:36px"/>
+  </g>
+<g class="l3" transform="translate(112 190)" style="--lag:-9960ms">
+    <title>2026-07-10 · 22 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r9" style="--x:467px;--y:-17px;--arc:-53px"/><use xlink:href="#bit" class="bit r10" style="--x:607px;--y:-3px;--arc:70px"/><use xlink:href="#bit" class="bit r11" style="--x:635px;--y:11px;--arc:-79px"/>
+  </g>
+<g class="l4" transform="translate(112 222)" style="--lag:-9950ms">
+    <title>2026-07-11 · 56 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r14" style="--x:663px;--y:21px;--arc:30px"/><use xlink:href="#bit" class="bit r3" style="--x:453px;--y:-133px;--arc:-47px"/><use xlink:href="#bit" class="bit r4" style="--x:565px;--y:-119px;--arc:64px"/><use xlink:href="#bit" class="bit r6" style="--x:19px;--y:-91px;--arc:-81px"/>
+  </g>
+<g class="l3" transform="translate(112 254)" style="--lag:-9940ms">
+    <title>2026-07-12 · 28 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r7" style="--x:285px;--y:-109px;--arc:24px"/><use xlink:href="#bit" class="bit r8" style="--x:481px;--y:-95px;--arc:-41px"/><use xlink:href="#bit" class="bit r10" style="--x:75px;--y:-67px;--arc:58px"/>
+  </g>
+<g class="l3" transform="translate(144 62)" style="--lag:-9975ms">
+    <title>2026-07-13 · 43 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:113px;--y:139px;--arc:-75px"/><use xlink:href="#bit" class="bit r12" style="--x:253px;--y:153px;--arc:92px"/><use xlink:href="#bit" class="bit r1" style="--x:365px;--y:-1px;--arc:-35px"/><use xlink:href="#bit" class="bit r4" style="--x:127px;--y:41px;--arc:52px"/>
+  </g>
+<g class="l3" transform="translate(144 94)" style="--lag:-9965ms">
+    <title>2026-07-14 · 48 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:183px;--y:23px;--arc:-69px"/><use xlink:href="#bit" class="bit r6" style="--x:449px;--y:37px;--arc:86px"/><use xlink:href="#bit" class="bit r7" style="--x:631px;--y:51px;--arc:-29px"/><use xlink:href="#bit" class="bit r9" style="--x:99px;--y:79px;--arc:46px"/>
+  </g>
+<g class="l2" transform="translate(144 126)" style="--lag:-9955ms">
+    <title>2026-07-15 · 17 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:365px;--y:61px;--arc:-63px"/><use xlink:href="#bit" class="bit r11" style="--x:435px;--y:75px;--arc:80px"/><use xlink:href="#bit" class="bit r13" style="--x:631px;--y:103px;--arc:-23px"/>
+  </g>
+<g class="l2" transform="translate(144 158)" style="--lag:-9945ms">
+    <title>2026-07-16 · 12 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:239px;--y:-69px;--arc:40px"/><use xlink:href="#bit" class="bit r4" style="--x:379px;--y:-55px;--arc:-57px"/>
+  </g>
+<g class="l1" transform="translate(144 190)" style="--lag:-9935ms">
+    <title>2026-07-17 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:463px;--y:-73px;--arc:74px"/><use xlink:href="#bit" class="bit r7" style="--x:99px;--y:-45px;--arc:-91px"/>
+  </g>
+<g class="l2" transform="translate(144 222)" style="--lag:-9925ms">
+    <title>2026-07-18 · 15 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:239px;--y:-63px;--arc:34px"/><use xlink:href="#bit" class="bit r9" style="--x:533px;--y:-49px;--arc:-51px"/><use xlink:href="#bit" class="bit r11" style="--x:-27px;--y:-21px;--arc:67px"/>
+  </g>
+<g class="l2" transform="translate(144 254)" style="--lag:-9915ms">
+    <title>2026-07-19 · 9 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r12" style="--x:15px;--y:-39px;--arc:-50px"/><use xlink:href="#bit" class="bit r15" style="--x:575px;--y:3px;--arc:28px"/>
+  </g>
+<g class="l2" transform="translate(176 62)" style="--lag:-9950ms">
+    <title>2026-07-20 · 18 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:501px;--y:27px;--arc:-45px"/><use xlink:href="#bit" class="bit r5" style="--x:-59px;--y:55px;--arc:62px"/><use xlink:href="#bit" class="bit r6" style="--x:81px;--y:69px;--arc:-73px"/>
+  </g>
+<g class="l2" transform="translate(176 94)" style="--lag:-9940ms">
+    <title>2026-07-21 · 9 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r7" style="--x:333px;--y:51px;--arc:22px"/><use xlink:href="#bit" class="bit r8" style="--x:571px;--y:65px;--arc:-39px"/>
+  </g>
+<g class="l2" transform="translate(176 126)" style="--lag:-9930ms">
+    <title>2026-07-22 · 9 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:81px;--y:61px;--arc:56px"/><use xlink:href="#bit" class="bit r11" style="--x:193px;--y:75px;--arc:-73px"/>
+  </g>
+<g class="l0" transform="translate(176 158)" style="--lag:-9920ms">
+    <title>2026-07-23 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(176 190)" style="--lag:-9910ms">
+    <title>2026-07-24 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(176 222)" style="--lag:-9900ms">
+    <title>2026-07-25 · 15 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r12" style="--x:333px;--y:-7px;--arc:62px"/><use xlink:href="#bit" class="bit r3" style="--x:-59px;--y:-133px;--arc:-33px"/><use xlink:href="#bit" class="bit r4" style="--x:193px;--y:-119px;--arc:50px"/>
+  </g>
+<g class="l2" transform="translate(176 254)" style="--lag:-9890ms">
+    <title>2026-07-26 · 9 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:305px;--y:-137px;--arc:-67px"/><use xlink:href="#bit" class="bit r6" style="--x:571px;--y:-123px;--arc:82px"/>
+  </g>
+<g class="l0" transform="translate(208 62)" style="--lag:-9925ms">
+    <title>2026-07-27 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(208 94)" style="--lag:-9915ms">
+    <title>2026-07-28 · 6 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:-21px;--y:65px;--arc:-27px"/><use xlink:href="#bit" class="bit r9" style="--x:231px;--y:79px;--arc:44px"/>
+  </g>
+<g class="l1" transform="translate(208 126)" style="--lag:-9905ms">
+    <title>2026-07-29 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:455px;--y:61px;--arc:-61px"/><use xlink:href="#bit" class="bit r11" style="--x:483px;--y:75px;--arc:78px"/>
+  </g>
+<g class="l1" transform="translate(208 158)" style="--lag:-9895ms">
+    <title>2026-07-30 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r14" style="--x:511px;--y:85px;--arc:-21px"/><use xlink:href="#bit" class="bit r3" style="--x:287px;--y:-69px;--arc:38px"/>
+  </g>
+<g class="l3" transform="translate(208 190)" style="--lag:-9885ms">
+    <title>2026-07-31 · 35 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r4" style="--x:385px;--y:-87px;--arc:-55px"/><use xlink:href="#bit" class="bit r5" style="--x:553px;--y:-73px;--arc:72px"/><use xlink:href="#bit" class="bit r7" style="--x:133px;--y:-45px;--arc:-89px"/><use xlink:href="#bit" class="bit r8" style="--x:273px;--y:-31px;--arc:32px"/>
+  </g>
+<g class="l0" transform="translate(208 222)" style="--lag:-9875ms">
+    <title>2026-08-01 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l4" transform="translate(208 254)" style="--lag:-9865ms">
+    <title>2026-08-02 · 76 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:-77px;--y:-67px;--arc:-49px"/><use xlink:href="#bit" class="bit r11" style="--x:-7px;--y:-53px;--arc:55px"/><use xlink:href="#bit" class="bit r12" style="--x:133px;--y:-39px;--arc:-50px"/><use xlink:href="#bit" class="bit r0" style="--x:287px;--y:-207px;--arc:26px"/><use xlink:href="#bit" class="bit r4" style="--x:-91px;--y:-151px;--arc:-43px"/>
+  </g>
+<g class="l0" transform="translate(240 62)" style="--lag:-9900ms">
+    <title>2026-08-03 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(240 94)" style="--lag:-9890ms">
+    <title>2026-08-04 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l1" transform="translate(240 126)" style="--lag:-9880ms">
+    <title>2026-08-05 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:3px;--y:-9px;--arc:60px"/><use xlink:href="#bit" class="bit r6" style="--x:241px;--y:5px;--arc:-77px"/>
+  </g>
+<g class="l2" transform="translate(240 158)" style="--lag:-9870ms">
+    <title>2026-08-06 · 8 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r7" style="--x:423px;--y:-13px;--arc:20px"/><use xlink:href="#bit" class="bit r9" style="--x:-109px;--y:15px;--arc:-37px"/>
+  </g>
+<g class="l1" transform="translate(240 190)" style="--lag:-9860ms">
+    <title>2026-08-07 · 1 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:185px;--y:-3px;--arc:54px"/>
+  </g>
+<g class="l0" transform="translate(240 222)" style="--lag:-9850ms">
+    <title>2026-08-08 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(240 254)" style="--lag:-9840ms">
+    <title>2026-08-09 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(272 62)" style="--lag:-9875ms">
+    <title>2026-08-10 · 15 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:167px;--y:139px;--arc:-71px"/><use xlink:href="#bit" class="bit r12" style="--x:489px;--y:153px;--arc:88px"/><use xlink:href="#bit" class="bit r3" style="--x:55px;--y:27px;--arc:-31px"/>
+  </g>
+<g class="l1" transform="translate(272 94)" style="--lag:-9865ms">
+    <title>2026-08-11 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r4" style="--x:167px;--y:9px;--arc:48px"/><use xlink:href="#bit" class="bit r5" style="--x:279px;--y:23px;--arc:-65px"/>
+  </g>
+<g class="l0" transform="translate(272 126)" style="--lag:-9855ms">
+    <title>2026-08-12 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l1" transform="translate(272 158)" style="--lag:-9845ms">
+    <title>2026-08-13 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r7" style="--x:-141px;--y:-13px;--arc:82px"/><use xlink:href="#bit" class="bit r8" style="--x:55px;--y:1px;--arc:-25px"/>
+  </g>
+<g class="l2" transform="translate(272 190)" style="--lag:-9835ms">
+    <title>2026-08-14 · 18 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r9" style="--x:321px;--y:-17px;--arc:42px"/><use xlink:href="#bit" class="bit r10" style="--x:461px;--y:-3px;--arc:-59px"/><use xlink:href="#bit" class="bit r11" style="--x:489px;--y:11px;--arc:76px"/>
+  </g>
+<g class="l0" transform="translate(272 222)" style="--lag:-9825ms">
+    <title>2026-08-15 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l1" transform="translate(272 254)" style="--lag:-9815ms">
+    <title>2026-08-16 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r15" style="--x:391px;--y:3px;--arc:-34px"/><use xlink:href="#bit" class="bit r3" style="--x:307px;--y:-165px;--arc:36px"/>
+  </g>
+<g class="l3" transform="translate(304 62)" style="--lag:-9850ms">
+    <title>2026-08-17 · 27 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r4" style="--x:443px;--y:41px;--arc:-53px"/><use xlink:href="#bit" class="bit r6" style="--x:-131px;--y:69px;--arc:70px"/><use xlink:href="#bit" class="bit r7" style="--x:107px;--y:83px;--arc:-79px"/>
+  </g>
+<g class="l2" transform="translate(304 94)" style="--lag:-9840ms">
+    <title>2026-08-18 · 6 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:303px;--y:65px;--arc:30px"/><use xlink:href="#bit" class="bit r10" style="--x:-103px;--y:93px;--arc:-47px"/>
+  </g>
+<g class="l2" transform="translate(304 126)" style="--lag:-9830ms">
+    <title>2026-08-19 · 9 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:9px;--y:75px;--arc:64px"/><use xlink:href="#bit" class="bit r12" style="--x:107px;--y:89px;--arc:-81px"/>
+  </g>
+<g class="l3" transform="translate(304 158)" style="--lag:-9820ms">
+    <title>2026-08-20 · 39 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r2" style="--x:177px;--y:-83px;--arc:24px"/><use xlink:href="#bit" class="bit r4" style="--x:9px;--y:-55px;--arc:-41px"/><use xlink:href="#bit" class="bit r5" style="--x:37px;--y:-41px;--arc:58px"/><use xlink:href="#bit" class="bit r6" style="--x:303px;--y:-27px;--arc:-75px"/>
+  </g>
+<g class="l2" transform="translate(304 190)" style="--lag:-9810ms">
+    <title>2026-08-21 · 7 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:-201px;--y:-31px;--arc:92px"/><use xlink:href="#bit" class="bit r9" style="--x:-47px;--y:-17px;--arc:-35px"/>
+  </g>
+<g class="l2" transform="translate(304 222)" style="--lag:-9800ms">
+    <title>2026-08-22 · 6 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:275px;--y:-35px;--arc:52px"/><use xlink:href="#bit" class="bit r11" style="--x:289px;--y:-21px;--arc:-67px"/>
+  </g>
+<g class="l4" transform="translate(304 254)" style="--lag:-9790ms">
+    <title>2026-08-23 · 54 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r14" style="--x:359px;--y:-11px;--arc:39px"/><use xlink:href="#bit" class="bit r3" style="--x:93px;--y:-165px;--arc:-29px"/><use xlink:href="#bit" class="bit r4" style="--x:233px;--y:-151px;--arc:46px"/><use xlink:href="#bit" class="bit r5" style="--x:345px;--y:-137px;--arc:-63px"/>
+  </g>
+<g class="l3" transform="translate(336 62)" style="--lag:-9825ms">
+    <title>2026-08-24 · 24 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r7" style="--x:-79px;--y:83px;--arc:79px"/><use xlink:href="#bit" class="bit r8" style="--x:61px;--y:97px;--arc:-23px"/><use xlink:href="#bit" class="bit r9" style="--x:411px;--y:111px;--arc:40px"/>
+  </g>
+<g class="l2" transform="translate(336 94)" style="--lag:-9815ms">
+    <title>2026-08-25 · 6 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:-205px;--y:107px;--arc:-57px"/><use xlink:href="#bit" class="bit r12" style="--x:-121px;--y:121px;--arc:74px"/>
+  </g>
+<g class="l2" transform="translate(336 126)" style="--lag:-9805ms">
+    <title>2026-08-26 · 10 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r15" style="--x:397px;--y:131px;--arc:-82px"/><use xlink:href="#bit" class="bit r3" style="--x:411px;--y:-37px;--arc:34px"/>
+  </g>
+<g class="l0" transform="translate(336 158)" style="--lag:-9795ms">
+    <title>2026-08-27 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(336 190)" style="--lag:-9785ms">
+    <title>2026-08-28 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(336 222)" style="--lag:-9775ms">
+    <title>2026-08-29 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l4" transform="translate(336 254)" style="--lag:-9765ms">
+    <title>2026-08-30 · 172 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:-205px;--y:-137px;--arc:-51px"/><use xlink:href="#bit" class="bit r6" style="--x:-65px;--y:-123px;--arc:68px"/><use xlink:href="#bit" class="bit r7" style="--x:243px;--y:-109px;--arc:-76px"/><use xlink:href="#bit" class="bit r8" style="--x:425px;--y:-95px;--arc:28px"/><use xlink:href="#bit" class="bit r10" style="--x:-23px;--y:-67px;--arc:-45px"/><use xlink:href="#bit" class="bit r11" style="--x:47px;--y:-53px;--arc:55px"/><use xlink:href="#bit" class="bit r12" style="--x:243px;--y:-39px;--arc:-50px"/>
+  </g>
+<g class="l4" transform="translate(368 62)" style="--lag:-9800ms">
+    <title>2026-08-31 · 56 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:-237px;--y:27px;--arc:22px"/><use xlink:href="#bit" class="bit r4" style="--x:15px;--y:41px;--arc:-39px"/><use xlink:href="#bit" class="bit r5" style="--x:127px;--y:55px;--arc:56px"/><use xlink:href="#bit" class="bit r6" style="--x:393px;--y:69px;--arc:-73px"/>
+  </g>
+<g class="l3" transform="translate(368 94)" style="--lag:-9790ms">
+    <title>2026-09-01 · 33 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:-167px;--y:65px;--arc:90px"/><use xlink:href="#bit" class="bit r9" style="--x:113px;--y:79px;--arc:-33px"/><use xlink:href="#bit" class="bit r10" style="--x:309px;--y:93px;--arc:50px"/>
+  </g>
+<g class="l3" transform="translate(368 126)" style="--lag:-9780ms">
+    <title>2026-09-02 · 27 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:337px;--y:75px;--arc:-67px"/><use xlink:href="#bit" class="bit r14" style="--x:365px;--y:117px;--arc:84px"/><use xlink:href="#bit" class="bit r3" style="--x:141px;--y:-37px;--arc:-27px"/>
+  </g>
+<g class="l3" transform="translate(368 158)" style="--lag:-9770ms">
+    <title>2026-09-03 · 21 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r4" style="--x:239px;--y:-55px;--arc:44px"/><use xlink:href="#bit" class="bit r5" style="--x:407px;--y:-41px;--arc:-61px"/><use xlink:href="#bit" class="bit r7" style="--x:-13px;--y:-13px;--arc:78px"/>
+  </g>
+<g class="l3" transform="translate(368 190)" style="--lag:-9760ms">
+    <title>2026-09-04 · 32 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:127px;--y:-31px;--arc:-21px"/><use xlink:href="#bit" class="bit r10" style="--x:-223px;--y:-3px;--arc:38px"/><use xlink:href="#bit" class="bit r11" style="--x:-153px;--y:11px;--arc:-55px"/>
+  </g>
+<g class="l3" transform="translate(368 222)" style="--lag:-9750ms">
+    <title>2026-09-05 · 24 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r12" style="--x:-13px;--y:-7px;--arc:62px"/><use xlink:href="#bit" class="bit r0" style="--x:141px;--y:-175px;--arc:-89px"/><use xlink:href="#bit" class="bit r4" style="--x:-237px;--y:-119px;--arc:32px"/>
+  </g>
+<g class="l4" transform="translate(368 254)" style="--lag:-9740ms">
+    <title>2026-09-06 · 62 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:-111px;--y:-137px;--arc:-49px"/><use xlink:href="#bit" class="bit r6" style="--x:127px;--y:-123px;--arc:66px"/><use xlink:href="#bit" class="bit r7" style="--x:309px;--y:-109px;--arc:-76px"/><use xlink:href="#bit" class="bit r9" style="--x:-195px;--y:-81px;--arc:26px"/>
+  </g>
+<g class="l3" transform="translate(400 62)" style="--lag:-9775ms">
+    <title>2026-09-07 · 33 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:39px;--y:125px;--arc:-43px"/><use xlink:href="#bit" class="bit r11" style="--x:81px;--y:139px;--arc:60px"/><use xlink:href="#bit" class="bit r12" style="--x:375px;--y:153px;--arc:-77px"/>
+  </g>
+<g class="l2" transform="translate(400 94)" style="--lag:-9765ms">
+    <title>2026-09-08 · 19 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:-59px;--y:-5px;--arc:20px"/><use xlink:href="#bit" class="bit r4" style="--x:81px;--y:9px;--arc:-37px"/><use xlink:href="#bit" class="bit r5" style="--x:165px;--y:23px;--arc:54px"/>
+  </g>
+<g class="l4" transform="translate(400 126)" style="--lag:-9755ms">
+    <title>2026-09-09 · 59 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r7" style="--x:-227px;--y:19px;--arc:-71px"/><use xlink:href="#bit" class="bit r8" style="--x:-59px;--y:33px;--arc:88px"/><use xlink:href="#bit" class="bit r9" style="--x:207px;--y:47px;--arc:-31px"/><use xlink:href="#bit" class="bit r10" style="--x:347px;--y:61px;--arc:48px"/>
+  </g>
+<g class="l3" transform="translate(400 158)" style="--lag:-9745ms">
+    <title>2026-09-10 · 33 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:375px;--y:43px;--arc:-65px"/><use xlink:href="#bit" class="bit r15" style="--x:277px;--y:99px;--arc:70px"/><use xlink:href="#bit" class="bit r3" style="--x:193px;--y:-69px;--arc:-25px"/>
+  </g>
+<g class="l3" transform="translate(400 190)" style="--lag:-9735ms">
+    <title>2026-09-11 · 25 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r4" style="--x:361px;--y:-87px;--arc:42px"/><use xlink:href="#bit" class="bit r6" style="--x:-213px;--y:-59px;--arc:-59px"/><use xlink:href="#bit" class="bit r7" style="--x:25px;--y:-45px;--arc:76px"/>
+  </g>
+<g class="l3" transform="translate(400 222)" style="--lag:-9725ms">
+    <title>2026-09-12 · 43 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:249px;--y:-63px;--arc:-83px"/><use xlink:href="#bit" class="bit r10" style="--x:-185px;--y:-35px;--arc:36px"/><use xlink:href="#bit" class="bit r11" style="--x:-73px;--y:-21px;--arc:-53px"/><use xlink:href="#bit" class="bit r12" style="--x:25px;--y:-7px;--arc:62px"/>
+  </g>
+<g class="l3" transform="translate(400 254)" style="--lag:-9715ms">
+    <title>2026-09-13 · 34 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r2" style="--x:95px;--y:-179px;--arc:-87px"/><use xlink:href="#bit" class="bit r4" style="--x:-73px;--y:-151px;--arc:30px"/><use xlink:href="#bit" class="bit r5" style="--x:11px;--y:-137px;--arc:-47px"/>
+  </g>
+<g class="l3" transform="translate(432 62)" style="--lag:-9750ms">
+    <title>2026-09-14 · 44 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r6" style="--x:217px;--y:69px;--arc:64px"/><use xlink:href="#bit" class="bit r8" style="--x:-315px;--y:97px;--arc:-81px"/><use xlink:href="#bit" class="bit r9" style="--x:-161px;--y:111px;--arc:24px"/><use xlink:href="#bit" class="bit r10" style="--x:161px;--y:125px;--arc:-41px"/>
+  </g>
+<g class="l1" transform="translate(432 94)" style="--lag:-9740ms">
+    <title>2026-09-15 · 4 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:175px;--y:107px;--arc:58px"/><use xlink:href="#bit" class="bit r14" style="--x:245px;--y:149px;--arc:-75px"/>
+  </g>
+<g class="l3" transform="translate(432 126)" style="--lag:-9730ms">
+    <title>2026-09-16 · 23 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:-21px;--y:-37px;--arc:82px"/><use xlink:href="#bit" class="bit r4" style="--x:119px;--y:-23px;--arc:-35px"/><use xlink:href="#bit" class="bit r5" style="--x:231px;--y:-9px;--arc:52px"/>
+  </g>
+<g class="l2" transform="translate(432 158)" style="--lag:-9720ms">
+    <title>2026-09-17 · 9 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r7" style="--x:-161px;--y:-13px;--arc:-69px"/><use xlink:href="#bit" class="bit r8" style="--x:-21px;--y:1px;--arc:86px"/>
+  </g>
+<g class="l4" transform="translate(432 190)" style="--lag:-9710ms">
+    <title>2026-09-18 · 50 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r9" style="--x:329px;--y:-17px;--arc:-29px"/><use xlink:href="#bit" class="bit r11" style="--x:-287px;--y:11px;--arc:46px"/><use xlink:href="#bit" class="bit r12" style="--x:-203px;--y:25px;--arc:-63px"/><use xlink:href="#bit" class="bit r15" style="--x:315px;--y:67px;--arc:58px"/>
+  </g>
+<g class="l3" transform="translate(432 222)" style="--lag:-9700ms">
+    <title>2026-09-19 · 37 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:329px;--y:-133px;--arc:-23px"/><use xlink:href="#bit" class="bit r5" style="--x:-259px;--y:-105px;--arc:40px"/><use xlink:href="#bit" class="bit r6" style="--x:-119px;--y:-91px;--arc:-57px"/><use xlink:href="#bit" class="bit r7" style="--x:161px;--y:-77px;--arc:74px"/>
+  </g>
+<g class="l4" transform="translate(432 254)" style="--lag:-9690ms">
+    <title>2026-09-20 · 70 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:343px;--y:-95px;--arc:-71px"/><use xlink:href="#bit" class="bit r10" style="--x:-105px;--y:-67px;--arc:34px"/><use xlink:href="#bit" class="bit r11" style="--x:-35px;--y:-53px;--arc:-51px"/><use xlink:href="#bit" class="bit r12" style="--x:161px;--y:-39px;--arc:50px"/><use xlink:href="#bit" class="bit r3" style="--x:-189px;--y:-165px;--arc:-85px"/>
+  </g>
+<g class="l4" transform="translate(464 62)" style="--lag:-9725ms">
+    <title>2026-09-21 · 50 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r4" style="--x:-67px;--y:41px;--arc:28px"/><use xlink:href="#bit" class="bit r5" style="--x:45px;--y:55px;--arc:-45px"/><use xlink:href="#bit" class="bit r6" style="--x:311px;--y:69px;--arc:62px"/><use xlink:href="#bit" class="bit r8" style="--x:-221px;--y:97px;--arc:-79px"/>
+  </g>
+<g class="l2" transform="translate(464 94)" style="--lag:-9715ms">
+    <title>2026-09-22 · 15 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r9" style="--x:31px;--y:79px;--arc:22px"/><use xlink:href="#bit" class="bit r10" style="--x:227px;--y:93px;--arc:-39px"/><use xlink:href="#bit" class="bit r11" style="--x:255px;--y:107px;--arc:56px"/>
+  </g>
+<g class="l3" transform="translate(464 126)" style="--lag:-9705ms">
+    <title>2026-09-23 · 27 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r14" style="--x:283px;--y:117px;--arc:-73px"/><use xlink:href="#bit" class="bit r3" style="--x:73px;--y:-37px;--arc:82px"/><use xlink:href="#bit" class="bit r4" style="--x:185px;--y:-23px;--arc:-33px"/>
+  </g>
+<g class="l4" transform="translate(464 158)" style="--lag:-9695ms">
+    <title>2026-09-24 · 106 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r6" style="--x:-361px;--y:-27px;--arc:50px"/><use xlink:href="#bit" class="bit r7" style="--x:-95px;--y:-13px;--arc:-67px"/><use xlink:href="#bit" class="bit r8" style="--x:45px;--y:1px;--arc:84px"/><use xlink:href="#bit" class="bit r10" style="--x:-305px;--y:29px;--arc:-27px"/><use xlink:href="#bit" class="bit r11" style="--x:-235px;--y:43px;--arc:44px"/>
+  </g>
+<g class="l3" transform="translate(464 190)" style="--lag:-9685ms">
+    <title>2026-09-25 · 45 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r12" style="--x:-95px;--y:25px;--arc:-61px"/><use xlink:href="#bit" class="bit r1" style="--x:17px;--y:-129px;--arc:78px"/><use xlink:href="#bit" class="bit r4" style="--x:-221px;--y:-87px;--arc:-21px"/><use xlink:href="#bit" class="bit r5" style="--x:-193px;--y:-73px;--arc:38px"/>
+  </g>
+<g class="l4" transform="translate(464 222)" style="--lag:-9675ms">
+    <title>2026-09-26 · 160 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r6" style="--x:45px;--y:-91px;--arc:-55px"/><use xlink:href="#bit" class="bit r7" style="--x:283px;--y:-77px;--arc:72px"/><use xlink:href="#bit" class="bit r9" style="--x:-277px;--y:-49px;--arc:-78px"/><use xlink:href="#bit" class="bit r10" style="--x:17px;--y:-35px;--arc:32px"/><use xlink:href="#bit" class="bit r11" style="--x:31px;--y:-21px;--arc:-49px"/><use xlink:href="#bit" class="bit r13" style="--x:283px;--y:7px;--arc:57px"/>
+  </g>
+<g class="l3" transform="translate(464 254)" style="--lag:-9665ms">
+    <title>2026-09-27 · 35 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:-109px;--y:-165px;--arc:-83px"/><use xlink:href="#bit" class="bit r4" style="--x:31px;--y:-151px;--arc:26px"/><use xlink:href="#bit" class="bit r5" style="--x:115px;--y:-137px;--arc:-43px"/>
+  </g>
+<g class="l3" transform="translate(496 62)" style="--lag:-9700ms">
+    <title>2026-09-28 · 25 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r7" style="--x:-309px;--y:83px;--arc:60px"/><use xlink:href="#bit" class="bit r8" style="--x:-141px;--y:97px;--arc:-77px"/><use xlink:href="#bit" class="bit r9" style="--x:153px;--y:111px;--arc:20px"/>
+  </g>
+<g class="l3" transform="translate(496 94)" style="--lag:-9690ms">
+    <title>2026-09-29 · 29 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:265px;--y:93px;--arc:-37px"/><use xlink:href="#bit" class="bit r12" style="--x:-365px;--y:121px;--arc:54px"/><use xlink:href="#bit" class="bit r15" style="--x:195px;--y:163px;--arc:-71px"/>
+  </g>
+<g class="l0" transform="translate(496 126)" style="--lag:-9680ms">
+    <title>2026-09-30 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(496 158)" style="--lag:-9670ms">
+    <title>2026-10-01 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(496 190)" style="--lag:-9660ms">
+    <title>2026-10-02 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(496 222)" style="--lag:-9650ms">
+    <title>2026-10-03 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l4" transform="translate(496 254)" style="--lag:-9640ms">
+    <title>2026-10-04 · 57 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:153px;--y:-165px;--arc:88px"/><use xlink:href="#bit" class="bit r4" style="--x:279px;--y:-151px;--arc:-31px"/><use xlink:href="#bit" class="bit r6" style="--x:-295px;--y:-123px;--arc:48px"/><use xlink:href="#bit" class="bit r7" style="--x:-15px;--y:-109px;--arc:-65px"/>
+  </g>
+<g class="l3" transform="translate(528 62)" style="--lag:-9675ms">
+    <title>2026-10-05 · 45 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:135px;--y:97px;--arc:82px"/><use xlink:href="#bit" class="bit r10" style="--x:-299px;--y:125px;--arc:-25px"/><use xlink:href="#bit" class="bit r11" style="--x:-187px;--y:139px;--arc:42px"/><use xlink:href="#bit" class="bit r12" style="--x:-47px;--y:153px;--arc:-59px"/>
+  </g>
+<g class="l4" transform="translate(528 94)" style="--lag:-9665ms">
+    <title>2026-10-06 · 50 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r2" style="--x:-19px;--y:-19px;--arc:64px"/><use xlink:href="#bit" class="bit r4" style="--x:-187px;--y:9px;--arc:-75px"/><use xlink:href="#bit" class="bit r5" style="--x:-103px;--y:23px;--arc:36px"/><use xlink:href="#bit" class="bit r6" style="--x:135px;--y:37px;--arc:-53px"/>
+  </g>
+<g class="l2" transform="translate(528 126)" style="--lag:-9655ms">
+    <title>2026-10-07 · 14 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:-397px;--y:33px;--arc:70px"/><use xlink:href="#bit" class="bit r9" style="--x:-117px;--y:47px;--arc:-87px"/><use xlink:href="#bit" class="bit r10" style="--x:79px;--y:61px;--arc:30px"/>
+  </g>
+<g class="l3" transform="translate(528 158)" style="--lag:-9645ms">
+    <title>2026-10-08 · 37 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:135px;--y:43px;--arc:-47px"/><use xlink:href="#bit" class="bit r14" style="--x:163px;--y:85px;--arc:64px"/><use xlink:href="#bit" class="bit r3" style="--x:-103px;--y:-69px;--arc:-81px"/><use xlink:href="#bit" class="bit r4" style="--x:37px;--y:-55px;--arc:24px"/>
+  </g>
+<g class="l2" transform="translate(528 190)" style="--lag:-9635ms">
+    <title>2026-10-09 · 10 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:149px;--y:-73px;--arc:-41px"/><use xlink:href="#bit" class="bit r7" style="--x:-215px;--y:-45px;--arc:58px"/>
+  </g>
+<g class="l3" transform="translate(528 222)" style="--lag:-9625ms">
+    <title>2026-10-10 · 30 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:-103px;--y:-63px;--arc:-75px"/><use xlink:href="#bit" class="bit r9" style="--x:247px;--y:-49px;--arc:78px"/><use xlink:href="#bit" class="bit r11" style="--x:-369px;--y:-21px;--arc:-35px"/>
+  </g>
+<g class="l3" transform="translate(528 254)" style="--lag:-9615ms">
+    <title>2026-10-11 · 45 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r12" style="--x:-285px;--y:-39px;--arc:50px"/><use xlink:href="#bit" class="bit r15" style="--x:233px;--y:3px;--arc:-34px"/><use xlink:href="#bit" class="bit r3" style="--x:247px;--y:-165px;--arc:86px"/><use xlink:href="#bit" class="bit r5" style="--x:-341px;--y:-137px;--arc:-29px"/>
+  </g>
+<g class="l2" transform="translate(560 62)" style="--lag:-9650ms">
+    <title>2026-10-12 · 5 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r6" style="--x:-233px;--y:69px;--arc:46px"/><use xlink:href="#bit" class="bit r7" style="--x:47px;--y:83px;--arc:-63px"/>
+  </g>
+<g class="l3" transform="translate(560 94)" style="--lag:-9640ms">
+    <title>2026-10-13 · 27 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r9" style="--x:-457px;--y:79px;--arc:80px"/><use xlink:href="#bit" class="bit r10" style="--x:-219px;--y:93px;--arc:-23px"/><use xlink:href="#bit" class="bit r11" style="--x:-149px;--y:107px;--arc:40px"/>
+  </g>
+<g class="l3" transform="translate(560 126)" style="--lag:-9630ms">
+    <title>2026-10-14 · 34 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r12" style="--x:47px;--y:89px;--arc:-57px"/><use xlink:href="#bit" class="bit r3" style="--x:-303px;--y:-37px;--arc:74px"/><use xlink:href="#bit" class="bit r4" style="--x:-149px;--y:-23px;--arc:-87px"/>
+  </g>
+<g class="l1" transform="translate(560 158)" style="--lag:-9620ms">
+    <title>2026-10-15 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:-37px;--y:-41px;--arc:34px"/><use xlink:href="#bit" class="bit r7" style="--x:-457px;--y:-13px;--arc:-51px"/>
+  </g>
+<g class="l1" transform="translate(560 190)" style="--lag:-9610ms">
+    <title>2026-10-16 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:-303px;--y:-31px;--arc:68px"/><use xlink:href="#bit" class="bit r9" style="--x:-51px;--y:-17px;--arc:-85px"/>
+  </g>
+<g class="l1" transform="translate(560 222)" style="--lag:-9600ms">
+    <title>2026-10-17 · 4 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:145px;--y:-35px;--arc:28px"/><use xlink:href="#bit" class="bit r11" style="--x:173px;--y:-21px;--arc:-45px"/>
+  </g>
+<g class="l0" transform="translate(560 254)" style="--lag:-9590ms">
+    <title>2026-10-18 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(592 62)" style="--lag:-9625ms">
+    <title>2026-10-19 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(592 94)" style="--lag:-9615ms">
+    <title>2026-10-20 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(592 126)" style="--lag:-9605ms">
+    <title>2026-10-21 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(592 158)" style="--lag:-9595ms">
+    <title>2026-10-22 · 16 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r14" style="--x:169px;--y:85px;--arc:62px"/><use xlink:href="#bit" class="bit r3" style="--x:-41px;--y:-69px;--arc:-79px"/><use xlink:href="#bit" class="bit r4" style="--x:71px;--y:-55px;--arc:22px"/>
+  </g>
+<g class="l1" transform="translate(592 190)" style="--lag:-9585ms">
+    <title>2026-10-23 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r6" style="--x:-475px;--y:-59px;--arc:-39px"/><use xlink:href="#bit" class="bit r7" style="--x:-209px;--y:-45px;--arc:56px"/>
+  </g>
+<g class="l0" transform="translate(592 222)" style="--lag:-9575ms">
+    <title>2026-10-24 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(592 254)" style="--lag:-9565ms">
+    <title>2026-10-25 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(624 62)" style="--lag:-9600ms">
+    <title>2026-10-26 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(624 94)" style="--lag:-9590ms">
+    <title>2026-10-27 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l3" transform="translate(624 126)" style="--lag:-9580ms">
+    <title>2026-10-28 · 22 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:-45px;--y:33px;--arc:-73px"/><use xlink:href="#bit" class="bit r10" style="--x:-451px;--y:61px;--arc:90px"/><use xlink:href="#bit" class="bit r11" style="--x:-381px;--y:75px;--arc:-33px"/>
+  </g>
+<g class="l0" transform="translate(624 158)" style="--lag:-9570ms">
+    <title>2026-10-29 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(624 190)" style="--lag:-9560ms">
+    <title>2026-10-30 · 5 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r12" style="--x:-241px;--y:25px;--arc:50px"/><use xlink:href="#bit" class="bit r1" style="--x:-129px;--y:-129px;--arc:-67px"/>
+  </g>
+<g class="l0" transform="translate(624 222)" style="--lag:-9550ms">
+    <title>2026-10-31 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(624 254)" style="--lag:-9540ms">
+    <title>2026-11-01 · 5 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r4" style="--x:-367px;--y:-151px;--arc:84px"/><use xlink:href="#bit" class="bit r5" style="--x:-311px;--y:-137px;--arc:-27px"/>
+  </g>
+<g class="l2" transform="translate(656 62)" style="--lag:-9575ms">
+    <title>2026-11-02 · 10 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r6" style="--x:-77px;--y:69px;--arc:44px"/><use xlink:href="#bit" class="bit r7" style="--x:105px;--y:83px;--arc:-61px"/>
+  </g>
+<g class="l0" transform="translate(656 94)" style="--lag:-9565ms">
+    <title>2026-11-03 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(656 126)" style="--lag:-9555ms">
+    <title>2026-11-04 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(656 158)" style="--lag:-9545ms">
+    <title>2026-11-05 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l1" transform="translate(656 190)" style="--lag:-9535ms">
+    <title>2026-11-06 · 4 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r9" style="--x:-455px;--y:-17px;--arc:78px"/><use xlink:href="#bit" class="bit r10" style="--x:-161px;--y:-3px;--arc:-21px"/>
+  </g>
+<g class="l0" transform="translate(656 222)" style="--lag:-9525ms">
+    <title>2026-11-07 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l1" transform="translate(656 254)" style="--lag:-9515ms">
+    <title>2026-11-08 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:-147px;--y:-53px;--arc:38px"/><use xlink:href="#bit" class="bit r13" style="--x:105px;--y:-25px;--arc:-44px"/>
+  </g>
+<g class="l1" transform="translate(688 62)" style="--lag:-9550ms">
+    <title>2026-11-09 · 2 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:-319px;--y:27px;--arc:57px"/><use xlink:href="#bit" class="bit r4" style="--x:-179px;--y:41px;--arc:-63px"/>
+  </g>
+<g class="l0" transform="translate(688 94)" style="--lag:-9540ms">
+    <title>2026-11-10 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(688 126)" style="--lag:-9530ms">
+    <title>2026-11-11 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(688 158)" style="--lag:-9520ms">
+    <title>2026-11-12 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(688 190)" style="--lag:-9510ms">
+    <title>2026-11-13 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(688 222)" style="--lag:-9500ms">
+    <title>2026-11-14 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(688 254)" style="--lag:-9490ms">
+    <title>2026-11-15 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(720 62)" style="--lag:-9525ms">
+    <title>2026-11-16 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(720 94)" style="--lag:-9515ms">
+    <title>2026-11-17 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(720 126)" style="--lag:-9505ms">
+    <title>2026-11-18 · 11 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:-127px;--y:-9px;--arc:32px"/><use xlink:href="#bit" class="bit r7" style="--x:-519px;--y:19px;--arc:-49px"/>
+  </g>
+<g class="l2" transform="translate(720 158)" style="--lag:-9495ms">
+    <title>2026-11-19 · 5 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r8" style="--x:-351px;--y:1px;--arc:66px"/><use xlink:href="#bit" class="bit r9" style="--x:-57px;--y:15px;--arc:-83px"/>
+  </g>
+<g class="l0" transform="translate(720 190)" style="--lag:-9485ms">
+    <title>2026-11-20 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(720 222)" style="--lag:-9475ms">
+    <title>2026-11-21 · 10 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:55px;--y:-35px;--arc:26px"/><use xlink:href="#bit" class="bit r12" style="--x:-575px;--y:-7px;--arc:-43px"/>
+  </g>
+<g class="l1" transform="translate(720 254)" style="--lag:-9465ms">
+    <title>2026-11-22 · 3 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r15" style="--x:-15px;--y:3px;--arc:34px"/><use xlink:href="#bit" class="bit r3" style="--x:-57px;--y:-165px;--arc:-77px"/>
+  </g>
+<g class="l1" transform="translate(752 62)" style="--lag:-9500ms">
+    <title>2026-11-23 · 2 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:-649px;--y:55px;--arc:20px"/><use xlink:href="#bit" class="bit r6" style="--x:-509px;--y:69px;--arc:-37px"/>
+  </g>
+<g class="l0" transform="translate(752 94)" style="--lag:-9490ms">
+    <title>2026-11-24 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(752 126)" style="--lag:-9480ms">
+    <title>2026-11-25 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(752 158)" style="--lag:-9470ms">
+    <title>2026-11-26 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(752 190)" style="--lag:-9460ms">
+    <title>2026-11-27 · 17 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r7" style="--x:-257px;--y:-45px;--arc:54px"/><use xlink:href="#bit" class="bit r8" style="--x:-75px;--y:-31px;--arc:-71px"/><use xlink:href="#bit" class="bit r10" style="--x:-509px;--y:-3px;--arc:85px"/>
+  </g>
+<g class="l2" transform="translate(752 222)" style="--lag:-9450ms">
+    <title>2026-11-28 · 10 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:-397px;--y:-21px;--arc:-31px"/><use xlink:href="#bit" class="bit r12" style="--x:-257px;--y:-7px;--arc:48px"/>
+  </g>
+<g class="l0" transform="translate(752 254)" style="--lag:-9440ms">
+    <title>2026-11-29 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(784 62)" style="--lag:-9475ms">
+    <title>2026-11-30 · 15 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:-681px;--y:27px;--arc:-57px"/><use xlink:href="#bit" class="bit r4" style="--x:-429px;--y:41px;--arc:63px"/><use xlink:href="#bit" class="bit r5" style="--x:-345px;--y:55px;--arc:-25px"/>
+  </g>
+<g class="l1" transform="translate(784 94)" style="--lag:-9465ms">
+    <title>2026-12-01 · 4 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r6" style="--x:-107px;--y:37px;--arc:42px"/><use xlink:href="#bit" class="bit r8" style="--x:-611px;--y:65px;--arc:-59px"/>
+  </g>
+<g class="l1" transform="translate(784 126)" style="--lag:-9455ms">
+    <title>2026-12-02 · 1 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r9" style="--x:-359px;--y:47px;--arc:76px"/>
+  </g>
+<g class="l0" transform="translate(784 158)" style="--lag:-9445ms">
+    <title>2026-12-03 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l1" transform="translate(784 190)" style="--lag:-9435ms">
+    <title>2026-12-04 · 1 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:-135px;--y:-3px;--arc:-85px"/>
+  </g>
+<g class="l0" transform="translate(784 222)" style="--lag:-9425ms">
+    <title>2026-12-05 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(784 254)" style="--lag:-9415ms">
+    <title>2026-12-06 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(816 62)" style="--lag:-9450ms">
+    <title>2026-12-07 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(816 94)" style="--lag:-9440ms">
+    <title>2026-12-08 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(816 126)" style="--lag:-9430ms">
+    <title>2026-12-09 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(816 158)" style="--lag:-9420ms">
+    <title>2026-12-10 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(816 190)" style="--lag:-9410ms">
+    <title>2026-12-11 · 5 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r11" style="--x:-139px;--y:11px;--arc:36px"/><use xlink:href="#bit" class="bit r14" style="--x:-111px;--y:53px;--arc:-53px"/>
+  </g>
+<g class="l0" transform="translate(816 222)" style="--lag:-9400ms">
+    <title>2026-12-12 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l1" transform="translate(816 254)" style="--lag:-9390ms">
+    <title>2026-12-13 · 1 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r3" style="--x:-335px;--y:-165px;--arc:70px"/>
+  </g>
+<g class="l1" transform="translate(848 62)" style="--lag:-9425ms">
+    <title>2026-12-14 · 1 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r4" style="--x:-269px;--y:41px;--arc:-63px"/>
+  </g>
+<g class="l0" transform="translate(848 94)" style="--lag:-9415ms">
+    <title>2026-12-15 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(848 126)" style="--lag:-9405ms">
+    <title>2026-12-16 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(848 158)" style="--lag:-9395ms">
+    <title>2026-12-17 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l0" transform="translate(848 190)" style="--lag:-9385ms">
+    <title>2026-12-18 · 0 次</title><use xlink:href="#tile" class="tile"/>
+  </g>
+<g class="l2" transform="translate(848 222)" style="--lag:-9375ms">
+    <title>2026-12-19 · 14 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r5" style="--x:-101px;--y:-105px;--arc:30px"/><use xlink:href="#bit" class="bit r7" style="--x:-521px;--y:-77px;--arc:-47px"/><use xlink:href="#bit" class="bit r8" style="--x:-409px;--y:-63px;--arc:64px"/>
+  </g>
+<g class="l2" transform="translate(848 254)" style="--lag:-9365ms">
+    <title>2026-12-20 · 15 次</title><use xlink:href="#tile" class="tile"/><use xlink:href="#bit" class="bit r10" style="--x:-731px;--y:-67px;--arc:-60px"/><use xlink:href="#bit" class="bit r11" style="--x:-675px;--y:-53px;--arc:24px"/><use xlink:href="#bit" class="bit r12" style="--x:-521px;--y:-39px;--arc:-41px"/>
+  </g>
+  </g>
+  <g clip-path="url(#days)">
+    <g class="wave">
+      <rect x="-60" y="45" width="119" height="230" fill="url(#ray)" opacity=".4"/>
+      <rect x="58" y="45" width="3" height="230" fill="#fffed6"/>
+      <use xlink:href="#spark" x="59" y="62"/><use xlink:href="#spark" x="59" y="254"/>
+    </g>
+  </g>
+  <g class="cursor">
+    <ellipse cx="840" cy="206" rx="79" ry="41" fill="url(#ember)"/>
+    <path d="M808 201H878V230H808Z" fill="#b12d6c"/>
+    <path d="M808 194H878V218H808Z" fill="#ff995c"/>
+    <path d="M808 194H878V205H808Z" fill="#fff5ae"/>
+  </g>
+  <g clip-path="url(#letters)">
+    <path class="shine" d="M14 30H112L8 275H-90ZM129 30H148L44 275H25Z" fill="#fff9df"/>
+  </g>
+  <rect x="9" y="301" width="942" height="2" fill="url(#line)" opacity=".72"/>
+  <g class="stats">
+    <path d="M39 327H72V356H39ZM39 336H72M47 321V331M64 321V331" stroke="#b293ff" stroke-width="4" fill="none"/>
+    <text x="89" y="353">07.06 – 12.20</text>
+    <path d="M335 341H345M369 341H379M357 330H364V335H369V347H364V352H350V347H345V335H350V330Z" fill="none" stroke="#ff7797" stroke-width="4"/>
+    <text x="401" y="353"><tspan class="num">2,761</tspan> 次贡献</text>
+    <path d="M714 319L691 346H705L698 365L725 336H711L720 319Z" fill="#ffbf66"/>
+    <text x="739" y="353">活跃 <tspan class="num">112</tspan> 天</text>
+  </g>
+</g>
+</svg>
