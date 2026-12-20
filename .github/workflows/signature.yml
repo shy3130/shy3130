@@ -1,4 +1,4 @@
-name: 鲸背上的贡献日历
+name: wshy 像素签名
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/whale.svg, .github/whale.mjs, .github/workflows/whale.yml]
+    paths: [.github/signature.svg, .github/signature.mjs, .github/workflows/signature.yml]
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ jobs:
           ref: output
           path: dist
 
-      - name: Draw the last 24 weeks of contributions
+      - name: Build the wshy signature from the last 24 weeks of contributions
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -35,12 +35,12 @@ jobs:
             }
           }' \
             --jq '{days: [.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[]]}' \
-            | node .github/whale.mjs > dist/whale.svg
+            | node .github/signature.mjs > dist/signature.svg
 
       - name: Update the image on the output branch
         working-directory: dist
         run: |
-          git add whale.svg
+          git add signature.svg
           git diff --cached --quiet && exit 0
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "更新鲸背上的贡献日历"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "更新 wshy 像素签名"
           git push origin HEAD:output

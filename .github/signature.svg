@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="768" viewBox="0 0 960 384" role="img" aria-labelledby="title desc">
+<title id="title">wshy · 最近 24 周的 GitHub 贡献</title>
+<desc id="desc">PERIOD，共 TOTAL 次贡献，活跃 ACTIVE 天。从左到右每列一周，从上到下为周一到周日。活跃日的光点汇成 wshy，再回到各自的日期。</desc>
+<style>
+  text { fill:#b9b5dd; font:550 23px "PingFang SC","Microsoft YaHei",system-ui,sans-serif; font-variant-numeric:tabular-nums }
+  .stats text { font-size:29px; fill:#e4defc }
+  .labels text { font-size:25px }
+  .num { font:bold 37px "Avenir Next","Segoe UI",system-ui,sans-serif; fill:#ffebc0 }
+  .l0 { color:#2d2b57; opacity:.55 }
+  .l1 { color:#6252b8 }
+  .l2 { color:#996bfe }
+  .l3 { color:#fc7296 }
+  .l4 { color:#ffcf79 }
+  .r0,.r1,.r2,.r3 { --ink:#fff7de }
+  .r4 { --ink:#ffe9c1 }
+  .r5 { --ink:#ffd998 }
+  .r6 { --ink:#ffbd85 }
+  .r7 { --ink:#ff997b }
+  .r8 { --ink:#ff797d }
+  .r9 { --ink:#ff638c }
+  .r10 { --ink:#fb5598 }
+  .r11 { --ink:#eb50b0 }
+  .r12 { --ink:#d952cb }
+  .r13,.r14,.r15 { --ink:#ae74fb }
+  .bit,.logo,.cursor,.shine,.streak,.wave { opacity:0 }
+  @media (prefers-reduced-motion:no-preference) {
+    @supports (translate:0 0) {
+      .animated .bit { animation:fly 10s ease-in-out var(--lag) infinite }
+      .animated .tile { animation:leave 10s ease-in-out var(--lag) infinite }
+      .animated .labels { animation:fade 10s ease-in-out infinite }
+      .animated .logo { animation:imprint 10s ease-in-out infinite }
+      .animated .cursor { animation:blink 10s ease-in-out infinite }
+      .animated .shine { animation:shine 10s linear infinite }
+      .animated .wave { animation:read 10s linear -1s infinite }
+    }
+    .twinkle { animation:twinkle 2.5s ease-in-out infinite }
+    .streak { animation:streak 5s linear infinite }
+  }
+  /* Move between the two grids with translate. Use transform for the curved flight. */
+  @keyframes fly {
+    0%,15%,84%,100% { opacity:0; transform:translateY(0) scale(.4); translate:0 0; fill:currentColor }
+    17%,82% { opacity:1; transform:translateY(0) scale(.9); translate:0 0; fill:currentColor }
+    25%,74% { transform:translateY(var(--arc)) scale(.56); fill:#fff7ce }
+    33%,66% { opacity:1; transform:translateY(0) scale(1); translate:var(--x) var(--y); fill:var(--ink) }
+  }
+  @keyframes leave {
+    0%,14%,85%,100% { transform:scale(1); opacity:1 }
+    16%,83% { transform:scale(1.08); opacity:1 }
+    20%,79% { transform:scale(.25); opacity:0 }
+  }
+  @keyframes fade { 0%,14%,90%,100% {opacity:1} 20%,84% {opacity:0} }
+  @keyframes imprint { 0%,36%,69%,100% {opacity:0} 40%,65% {opacity:1} }
+  @keyframes blink { 0%,39%,48%,56%,66%,100% {opacity:0} 41%,46%,50%,54%,58%,64% {opacity:1} }
+  @keyframes shine {
+    0%,42% {opacity:0;transform:translateX(0)}
+    45%,58% {opacity:.78}
+    61%,100% {opacity:0;transform:translateX(910px)}
+  }
+  @keyframes read {
+    0%,1% {opacity:0;transform:translateX(0)}
+    4%,20% {opacity:1}
+    24%,100% {opacity:0;transform:translateX(860px)}
+  }
+  @keyframes twinkle { 0%,100% {opacity:.16} 50% {opacity:1} }
+  @keyframes streak { 0% {opacity:0;transform:translateX(-350px)} 10%,31% {opacity:.85} 45%,100% {opacity:0;transform:translateX(1030px)} }
+</style>
+<defs>
+  <clipPath id="screen"><rect width="960" height="384" rx="13"/></clipPath>
+  <linearGradient id="sky" x2=".1" y2="1"><stop stop-color="#0b0824"/><stop offset=".56" stop-color="#151039"/><stop offset="1" stop-color="#0a0823"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#9334bc" stop-opacity=".56"/><stop offset="1" stop-color="#5e259b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ember"><stop stop-color="#ff7186" stop-opacity=".54"/><stop offset="1" stop-color="#ff3484" stop-opacity="0"/></radialGradient>
+  <radialGradient id="light"><stop stop-color="#fff1b1"/><stop offset=".23" stop-color="#ffbc8e" stop-opacity=".6"/><stop offset="1" stop-color="#ff507c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="line"><stop stop-color="#a47bff" stop-opacity="0"/><stop offset=".3" stop-color="#a47bff"/><stop offset=".69" stop-color="#ff76b0"/><stop offset="1" stop-color="#ff7c8d" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ray"><stop stop-color="#ff8acb" stop-opacity="0"/><stop offset="1" stop-color="#ffdbb7"/></linearGradient>
+  <pattern id="matrix" width="16" height="16" patternUnits="userSpaceOnUse">
+    <rect x="7" y="7" width="2" height="2" fill="#aba1ff" opacity=".14"/>
+  </pattern>
+  <g id="tile">
+    <rect x="-13" y="-11" width="26" height="26" rx="3" fill="#060520"/>
+    <rect x="-13" y="-13" width="26" height="26" rx="3" fill="currentColor"/>
+    <path fill="white" opacity=".23" d="M-11-12H11V-10H-10V-7H-12V-11H-11Z"/>
+    <path fill="#301647" opacity=".32" d="M-12 9H12V12H-12Z"/>
+  </g>
+  <g id="bit">
+    <circle r="19" fill="url(#light)" opacity=".39"/>
+    <rect x="-6.5" y="-6.5" width="13" height="13" rx="1.3"/>
+    <path d="M-5-6H5V-4H-5Z" fill="white" opacity=".32"/>
+  </g>
+  <path id="word" d="M0 3H3V10H5V5H8V10H10V3H13V10H12V12H11V13H8V12H7V11H6V12H5V13H2V12H1V10H0ZM16 3H24V4H25V6H22V5H18V7H24V8H25V12H24V13H16V12H15V10H18V11H22V9H16V8H15V4H16ZM27 0H30V4H31V3H36V4H37V13H34V6H30V13H27ZM39 3H42V10H46V3H49V15H48V16H40V14H46V12H40V11H39Z" transform="translate(96 40) scale(14)"/>
+  <clipPath id="letters"><use xlink:href="#word"/></clipPath>
+  <clipPath id="days"><rect x="96" y="45" width="768" height="227"/></clipPath>
+  <g id="spark">
+    <circle r="18" fill="url(#light)"/><path d="M-1-9H1V-3H3V-1H8V1H3V3H1V9H-1V3H-3V1H-8V-1H-3V-3H-1Z" fill="#fff2c5"/>
+  </g>
+  <g id="trace">
+    <path d="M0 0H75V2H0ZM99 0H194V2H99ZM206 0H242V2H206Z" fill="url(#ray)"/>
+    <rect x="242" y="-1" width="7" height="4" fill="#fff6b9"/>
+  </g>
+</defs>
+<g clip-path="url(#screen)" class="MOTION">
+  <rect width="960" height="384" fill="url(#sky)"/>
+  <ellipse cx="472" cy="153" rx="565" ry="223" fill="url(#glow)"/>
+  <rect width="960" height="298" fill="url(#matrix)"/>
+  <g class="logo">
+    <ellipse cx="466" cy="157" rx="508" ry="133" fill="url(#ember)"/>
+    <use xlink:href="#word" fill="#482389" transform="translate(0 15)"/>
+    <use xlink:href="#word" fill="#ae306f" transform="translate(0 8)"/>
+    <use xlink:href="#word" fill="#711c66"/>
+  </g>
+  <g fill="#988cef">
+    <path d="M32 93h4v4h-4ZM68 22h5v5h-5ZM889 24h4v4h-4ZM927 177h6v6h-6ZM46 276h4v4h-4ZM888 287h5v5h-5ZM254 281h4v4h-4Z"/>
+    <path d="M57 28h3v3h-3ZM878 119h4v4h-4ZM921 250h3v3h-3ZM582 281h4v4h-4Z" fill="#f46bb7"/>
+  </g>
+  <g class="twinkle"><use xlink:href="#spark" x="26" y="42"/><use xlink:href="#spark" x="933" y="273"/><use xlink:href="#spark" x="670" y="32" class="logo"/></g>
+  <g class="twinkle" style="animation-delay:-1.25s"><use xlink:href="#spark" x="933" y="25"/><use xlink:href="#spark" x="65" y="291"/></g>
+  <use xlink:href="#trace" class="streak" y="4"/>
+  <g transform="translate(960 289) scale(-1 1)"><use xlink:href="#trace" class="streak" style="animation-delay:-2.5s"/></g>
+  <g class="labels" text-anchor="middle">
+    <!-- months -->
+    <text x="60" y="72">一</text>
+    <text x="60" y="167">四</text>
+    <text x="60" y="262">日</text>
+    <text x="904" y="72">多</text>
+    <rect x="893" y="90" width="22" height="22" rx="3" fill="#ffcf79"/>
+    <rect x="893" y="122" width="22" height="22" rx="3" fill="#fc7296"/>
+    <rect x="893" y="154" width="22" height="22" rx="3" fill="#996bfe"/>
+    <rect x="893" y="186" width="22" height="22" rx="3" fill="#6252b8"/>
+    <text x="904" y="245">少</text>
+  </g>
+  <g id="calendar">
+    <!-- calendar -->
+  </g>
+  <g clip-path="url(#days)">
+    <g class="wave">
+      <rect x="-60" y="45" width="119" height="230" fill="url(#ray)" opacity=".4"/>
+      <rect x="58" y="45" width="3" height="230" fill="#fffed6"/>
+      <use xlink:href="#spark" x="59" y="62"/><use xlink:href="#spark" x="59" y="254"/>
+    </g>
+  </g>
+  <g class="cursor">
+    <ellipse cx="840" cy="206" rx="79" ry="41" fill="url(#ember)"/>
+    <path d="M808 201H878V230H808Z" fill="#b12d6c"/>
+    <path d="M808 194H878V218H808Z" fill="#ff995c"/>
+    <path d="M808 194H878V205H808Z" fill="#fff5ae"/>
+  </g>
+  <g clip-path="url(#letters)">
+    <path class="shine" d="M14 30H112L8 275H-90ZM129 30H148L44 275H25Z" fill="#fff9df"/>
+  </g>
+  <rect x="9" y="301" width="942" height="2" fill="url(#line)" opacity=".72"/>
+  <g class="stats">
+    <path d="M39 327H72V356H39ZM39 336H72M47 321V331M64 321V331" stroke="#b293ff" stroke-width="4" fill="none"/>
+    <text x="89" y="353">RANGE</text>
+    <path d="M335 341H345M369 341H379M357 330H364V335H369V347H364V352H350V347H345V335H350V330Z" fill="none" stroke="#ff7797" stroke-width="4"/>
+    <text x="401" y="353"><tspan class="num">TOTAL</tspan> 次贡献</text>
+    <path d="M714 319L691 346H705L698 365L725 336H711L720 319Z" fill="#ffbf66"/>
+    <text x="739" y="353">活跃 <tspan class="num">ACTIVE</tspan> 天</text>
+  </g>
+</g>
+</svg>
