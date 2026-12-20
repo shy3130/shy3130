@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2000" height="824" viewBox="0 0 1000 412" role="img" aria-labelledby="title desc">
+<title id="title">从代码到发布</title>
+<desc id="desc">PERIOD，共 TOTAL 次 GitHub 贡献，活跃 ACTIVE 天。左侧每个光点代表一个活跃日，右侧列出五个项目的最新发布版本。</desc>
+<style>
+  text { font-family:"SF Pro Display","PingFang SC","Microsoft YaHei",system-ui,sans-serif; font-weight:500 }
+  .name { font-size:30px; fill:#edf0fa; letter-spacing:-.85px }
+  .version { font:500 28px "SF Mono",Menlo,Consolas,monospace; letter-spacing:-1.05px }
+  .day { stroke-dasharray:.1 239.9; stroke-dashoffset:var(--start) }
+  .packet,.pulse { opacity:0 }
+  .shine { transform:translateX(-156px) }
+  @media (prefers-reduced-motion:no-preference) {
+    .day { animation:flow 12s linear infinite }
+    .pulse,.packet { animation:send 3s linear var(--delay) infinite }
+    .pulse { --tail:16px; stroke-dasharray:19 181 }
+    .packet { stroke-dasharray:3 197 }
+    .stack { animation:hover 6s ease-in-out infinite }
+    .top { animation:lift 3s ease-in-out infinite }
+    .hit { animation:flash 3s ease-out var(--delay) infinite }
+    .gate { animation:gate 3s ease-in-out var(--delay) infinite }
+    .shine { animation:shine 6s ease-in-out infinite }
+    .light { animation:light 3s ease-in-out infinite }
+  }
+  @keyframes gate { 0%,100% {opacity:.7} 23%,82% {opacity:.05} }
+  @keyframes shine { 0%,24% {transform:translateX(-156px)} 59%,100% {transform:translateX(156px)} }
+  @keyframes flow { to {stroke-dashoffset:calc(var(--start) - 240px)} }
+  @keyframes send {
+    0% { opacity:0; stroke-dashoffset:var(--tail,0px) }
+    16%,86% { opacity:1 }
+    100% { opacity:0; stroke-dashoffset:calc(var(--tail,0px) - 200px) }
+  }
+  @keyframes hover { 0%,100% {transform:translateY(5px)} 50% {transform:translateY(-5px)} }
+  @keyframes lift { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-10px)} }
+  @keyframes flash { 0%,100% {transform:scale(1.6)} 19%,85% {transform:scale(1)} }
+  @keyframes light { 0%,100% {opacity:.4} 50% {opacity:1} }
+</style>
+<defs>
+  <clipPath id="frame"><rect width="1000" height="412" rx="18"/></clipPath>
+  <radialGradient id="aura"><stop stop-color="#465fee"/><stop offset=".44" stop-color="#263788" stop-opacity=".57"/><stop offset="1" stop-color="#13152e" stop-opacity="0"/></radialGradient>
+  <radialGradient id="bloom"><stop stop-color="#e4fcff"/><stop offset=".32" stop-color="#59daff" stop-opacity=".87"/><stop offset="1" stop-color="#494fff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="shade"><stop stop-color="#010209" stop-opacity=".92"/><stop offset="1" stop-color="#02020e" stop-opacity="0"/></radialGradient>
+  <linearGradient id="cap" x1=".3" y1="0" x2=".73" y2="1">
+    <stop stop-color="#eefaff"/><stop offset=".08" stop-color="#7fbcff"/><stop offset=".37" stop-color="#4b72f5"/><stop offset=".69" stop-color="#704af1"/><stop offset=".93" stop-color="#bc8dfc"/><stop offset="1" stop-color="#eaddff"/>
+  </linearGradient>
+  <linearGradient id="side">
+    <stop stop-color="#acddff"/><stop offset=".035" stop-color="#6265eb"/><stop offset=".252" stop-color="#27256f"/>
+    <stop offset=".46" stop-color="#7455fb"/><stop offset=".5" stop-color="#d2c5ff"/><stop offset=".53" stop-color="#5731c5"/>
+    <stop offset=".73" stop-color="#271e6c"/><stop offset=".955" stop-color="#7746ee"/><stop offset="1" stop-color="#f4b7ff"/>
+  </linearGradient>
+  <linearGradient id="deep" x2="1" y2="1"><stop stop-color="#152640"/><stop offset=".42" stop-color="#293886"/><stop offset=".64" stop-color="#33247e"/><stop offset="1" stop-color="#7540ab"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#7cb7ff"/><stop offset=".28" stop-color="#e5f5ff"/><stop offset=".7" stop-color="#a28fff"/><stop offset="1" stop-color="#fac4ff"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#050811"/><stop offset="1" stop-color="#050811" stop-opacity="0"/></linearGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#7eb0fa" opacity=".13"/></pattern>
+  <path id="tile" d="M-88-8L-15-48Q0-56 15-48L88-8Q103 0 88 8L15 48Q0 56-15 48L-88 8Q-103 0-88-8Z"/>
+  <clipPath id="surface"><use xlink:href="#tile"/></clipPath>
+  <path id="rim" d="M-95 0V16Q-95 21-88 24L-15 64Q0 72 15 64L88 24Q95 21 95 16V0L0 45Z" fill="url(#side)" stroke="url(#edge)" stroke-width="1.4"/>
+  <g id="contacts">
+    <path d="M-85 17L-50 36M52 34L85 16" fill="none" stroke="#342080" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-85 17L-50 36M52 34L85 16" fill="none" stroke="#b4fcff" stroke-dasharray="3 4" stroke-width="3.6"/>
+    <path d="M-28 47L-16 54M16 54L28 47" fill="none" stroke="#eafaff" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g id="layer">
+    <use xlink:href="#rim"/>
+    <use xlink:href="#tile" stroke="url(#edge)" stroke-width="1.7" fill="url(#deep)"/>
+    <use xlink:href="#tile" stroke="#78bcff" fill="none" stroke-width="1.1" transform="scale(.89)"/>
+    <path d="M-66 10L-51 3H-32L-21-3M-52 19L-37 11H-27L-19 7M66 10L51 3H32L21-3M52 19L37 11H27L19 7" stroke="#809ffd" stroke-width="1.4" fill="none"/>
+    <use xlink:href="#contacts"/>
+  </g>
+  <path id="code" d="M-29-13L-52 0-29 13M29-13L52 0 29 13M10-19L-10 19" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <path id="glint" d="M0-15Q1-1 12 0Q1 1 0 15Q-1 1-12 0Q-1-1 0-15" fill="white"/>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1000" height="412" fill="#070a13"/>
+  <ellipse cx="239" cy="208" rx="307" ry="225" fill="url(#aura)"/>
+  <rect width="1000" height="412" fill="url(#dots)" opacity=".6"/>
+  <g fill="none" stroke-linecap="round"><!-- inputs --></g>
+  <rect width="72" height="412" fill="url(#fade)"/>
+  <!-- outputs -->
+  <g transform="translate(247 201)">
+    <g class="stack">
+      <ellipse cy="114" rx="126" ry="40" fill="url(#shade)"/>
+      <use xlink:href="#layer" y="36"/>
+      <ellipse cy="48" rx="121" ry="56" fill="url(#bloom)" class="light"/>
+      <use xlink:href="#layer"/>
+      <ellipse cy="8" rx="129" ry="64" fill="url(#bloom)" class="light"/>
+      <g class="top">
+        <g transform="translate(0 -38)">
+          <use xlink:href="#rim"/>
+          <use xlink:href="#tile" stroke="#ebf7ff" stroke-width="2.2" fill="url(#cap)"/>
+          <use xlink:href="#tile" stroke="#ddf4ff" stroke-width="1.1" fill="none" transform="scale(.92)"/>
+          <path d="M-87-2L-16-41Q0-48 14-42L40-28Q-2-28-63 13Z" fill="white" opacity=".16"/>
+          <g clip-path="url(#surface)"><path d="M8-59H42L-38 59H-72ZM54-59H66L-15 59H-28Z" fill="white" opacity=".18" class="shine"/></g>
+          <use xlink:href="#code" stroke="#5139c1" transform="translate(0 4)"/>
+          <use xlink:href="#code" stroke="#ecefff" transform="translate(0 1.3)"/>
+          <use xlink:href="#code" stroke="white"/>
+          <use xlink:href="#glint" x="-65" y="-20" class="light"/>
+          <use xlink:href="#glint" x="67" y="19" class="light" transform="scale(.95)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <text x="37" y="69" font-size="28" fill="#c8d4ee"><tspan font-size="48" font-weight="680" fill="white">TOTAL</tspan> 次贡献</text>
+  <text x="39" y="365" font-size="28" fill="#c0cce3">近 24 周 · 活跃 ACTIVE 天</text>
+</g>
+</svg>

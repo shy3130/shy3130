@@ -1,4 +1,4 @@
-name: wshy 像素签名
+name: 从代码到发布
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/signature.svg, .github/signature.mjs, .github/workflows/signature.yml]
+    paths: [.github/flow.svg, .github/flow.mjs, .github/workflows/flow.yml]
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ jobs:
           ref: output
           path: dist
 
-      - name: Build the wshy signature from the last 24 weeks of contributions
+      - name: Draw the last 24 weeks of contributions and latest public releases
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -32,15 +32,20 @@ jobs:
               contributionsCollection {
                 contributionCalendar { weeks { contributionDays { date contributionCount } } }
               }
+              repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER) {
+                nodes { name latestRelease { tagName } }
+              }
             }
           }' \
-            --jq '{days: [.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[]]}' \
-            | node .github/signature.mjs > dist/signature.svg
+            --jq '.data.user | {
+              days: [.contributionsCollection.contributionCalendar.weeks[].contributionDays[]],
+              releases: (.repositories.nodes | map({key: .name, value: .latestRelease.tagName}) | from_entries)
+            }' | node .github/flow.mjs > dist/flow.svg
 
       - name: Update the image on the output branch
         working-directory: dist
         run: |
-          git add signature.svg
+          git add flow.svg
           git diff --cached --quiet && exit 0
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "更新 wshy 像素签名"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "同步公开项目的版本和贡献数据"
           git push origin HEAD:output
