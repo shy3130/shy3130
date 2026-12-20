@@ -81,11 +81,14 @@
   在 DeepSeek Harness 状态栏查看剩余额度和重置时间。
 </p>
 
-## 从代码到发布
+## 一日一灯
 
-每个光点代表一个活跃日。当天的 GitHub 贡献越多，光点越大。右侧是五个项目的最新版本。
+最近 24 周，每个有 GitHub 贡献的日子都点亮了一盏天灯。贡献越多，灯就越近、越亮。
 
-<img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/flow.svg" alt="最近 24 周的 GitHub 贡献汇入代码图标，五条彩色分支分别连向 Sessora、tick-stock-panel、codex-token-monitor、zcode-tps-monitor 和 dsh-quota 的最新发布版本。" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shy3130/shy3130/refs/heads/output/lanterns-still.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/refs/heads/output/lanterns.svg" alt="暮色里的江南水镇，天灯从河畔缓缓升起。系着红围巾的黑猫坐在乌篷船上看灯，左下角显示近 24 周的贡献总数和活跃天数。" />
+</picture>
 
 <p align="center">
   <a href="https://github.com/shy3130?tab=repositories">全部仓库</a>　·　<a href="#start-of-content">回到顶部</a>
