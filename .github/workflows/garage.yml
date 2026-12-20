@@ -1,4 +1,4 @@
-name: GitHub 周 K 线
+name: 3130 号车库
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/weekly.svg, .github/weekly.mjs, .github/workflows/weekly.yml]
+    paths: [.github/garage.svg, .github/garage.mjs, .github/workflows/garage.yml]
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ jobs:
           ref: output
           path: dist
 
-      - name: Draw the weekly chart and release ticker
+      - name: Update garage display and contribution totals
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -40,12 +40,12 @@ jobs:
             --jq '.data.user | {
               days: [.contributionsCollection.contributionCalendar.weeks[].contributionDays[]],
               releases: (.repositories.nodes | map({key: .name, value: .latestRelease.tagName}) | from_entries)
-            }' | node .github/weekly.mjs > dist/weekly-k.svg
+            }' | node .github/garage.mjs > dist/garage.svg
 
       - name: Update the image on the output branch
         working-directory: dist
         run: |
-          git add weekly-k.svg
+          git add garage.svg
           git diff --cached --quiet && exit 0
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "刷新 GitHub 周 K 线"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "刷新 3130 号车库"
           git push origin HEAD:output
