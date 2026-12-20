@@ -1,0 +1,382 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="864" viewBox="0 0 960 432" role="img" aria-labelledby="title desc">
+<title id="title">鲸背上的贡献日历</title>
+<desc id="desc">2026-07-06 至 2026-12-20，共 2,759 次 GitHub 贡献，112 天活跃。鲸背从尾到头是最近 24 周，每列从上到下为周一至周日。贡献越多，星光越亮。</desc>
+<style>
+  text { font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; font-weight:550; fill:#def6ff; font-variant-numeric:tabular-nums }
+  .number { font-family:"Avenir Next","Segoe UI",system-ui,sans-serif; font-weight:700; fill:#fff7d9 }
+  .light { opacity:var(--light, 0) }
+  .lit { --light:1 }
+  .flare, .cursor { opacity:0 }
+  @media (prefers-reduced-motion: reduce) {
+    .calendar .flare:last-child { opacity:1 }
+    .weeks { transform:translateY(-1150px) }
+    .trail { opacity:0 }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .voyage { animation:rise 12s ease-in-out infinite }
+    .body { transform-origin:510px 158px; animation:roll 6s ease-in-out infinite }
+    @supports (d:path("M0 0H1")) {
+      .tail { animation:beat 6s ease-in-out -.85s infinite }
+      .hull, .spine, .stripe { animation:6s ease-in-out -.85s infinite }
+      .hull { animation-name:hull }
+      .spine { animation-name:spine }
+      .stripe { animation-name:stripe }
+    }
+    .flukes { transform-origin:173px 201px; animation:flex 6s ease-in-out -.15s infinite }
+    .fin { transform-origin:577px 209px; animation:stroke 6s ease-in-out -1s infinite }
+    .far { transform-origin:660px 206px; animation:sweep 6s ease-in-out -1.7s infinite }
+    .ribbon { transform-origin:840px 307px; animation:breeze 3s ease-in-out infinite }
+    .mist { animation:wind 12s ease-in-out infinite }
+    .surf { animation:reflect 6s ease-in-out infinite }
+    .trail { animation:shoot 6s linear infinite }
+    .dust { animation:float 6s linear infinite }
+    .sparkle { animation:twinkle 3s ease-in-out infinite }
+    .flare { animation:pulse 24s linear var(--delay) infinite }
+    .cursor { animation:trace 24s linear -.5s infinite }
+    .weeks { animation:readout 24s steps(24,end) -.5s infinite }
+  }
+  @keyframes rise { 0%,100% {transform:translate(-12px,5px)} 50% {transform:translate(12px,-5px)} }
+  @keyframes roll { 0%,100% {transform:rotate(-2deg) translateY(-8px)} 50% {transform:rotate(2deg) translateY(8px)} }
+  @keyframes beat { 0%,100% {transform:translateY(-16px)} 50% {transform:translateY(30px)} }
+  @keyframes hull {
+    0%,100% {d:path("M165 176C238 191 275 173 365 129C451 84 543 54 624 48Q698 39 734 53L740 51 751 56 758 55Q789 63 812 86Q831 102 826 116C812 156 736 215 656 233C561 266 460 262 353 231C264 203 234 197 169 200Q153 186 165 176Z")}
+    50% {d:path("M165 222C238 237 275 185 365 129C451 84 543 54 624 48Q698 39 734 53L740 51 751 56 758 55Q789 63 812 86Q831 102 826 116C812 156 736 215 656 233C561 266 460 262 353 231C264 215 234 243 169 246Q153 232 165 222Z")}
+  }
+  @keyframes spine {
+    0%,100% {d:path("M154 171C238 191 275 171 365 127C451 82 543 52 624 46Q695 37 734 52L741 50 752 55 760 54Q791 63 813 85Q834 102 827 117Q831 100 807 87Q762 55 697 54C552 41 446 95 365 133C271 184 209 207 154 171Z")}
+    50% {d:path("M154 217C238 237 275 183 365 127C451 82 543 52 624 46Q695 37 734 52L741 50 752 55 760 54Q791 63 813 85Q834 102 827 117Q831 100 807 87Q762 55 697 54C552 41 446 95 365 133C271 196 209 253 154 217Z")}
+  }
+  @keyframes stripe {
+    0%,100% {d:path("M157 194C220 205 254 194 329 189C246 207 223 213 157 194Z")}
+    50% {d:path("M157 240C220 251 254 206 329 189C246 219 223 259 157 240Z")}
+  }
+  @keyframes flex { 0%,100% {transform:rotate(14deg) scaleY(.91)} 50% {transform:rotate(-17deg) scaleY(1.06)} }
+  @keyframes stroke { 0%,100% {transform:rotate(-8deg) scaleY(.9)} 50% {transform:rotate(10deg) scaleY(1.08)} }
+  @keyframes sweep { 0%,100% {transform:rotate(-17deg)} 50% {transform:rotate(10deg)} }
+  @keyframes breeze { 0%,100% {transform:skewY(6deg) scaleY(.86)} 50% {transform:skewY(-5deg)} }
+  @keyframes wind { 0%,100% {transform:translateX(-12px)} 50% {transform:translateX(12px)} }
+  @keyframes reflect { 0%,100% {opacity:.45;transform:translateX(-15px)} 50% {opacity:.95;transform:translateX(15px)} }
+  @keyframes shoot { 0% {opacity:0;transform:translate(220px,-90px)} 4% {opacity:1} 22%,100% {opacity:0;transform:translate(-260px,106px)} }
+  @keyframes float { 0% {opacity:0;transform:translate(80px,-26px)} 20%,75% {opacity:.95} 100% {opacity:0;transform:translate(-112px,55px)} }
+  @keyframes twinkle { 0%,100% {opacity:.18} 50% {opacity:1} }
+  @keyframes pulse { 0%,100% {opacity:1} 2.1%,97.9% {opacity:.54} 4.16%,95.84% {opacity:.04} 6.25%,93.75% {opacity:0} }
+  @keyframes trace {
+    0%,100% {opacity:0}
+    1.9%,98.1% {opacity:1}
+    0% {transform:translate(345px,133px)}
+    25% {transform:translate(431px,99px)}
+    50% {transform:translate(517px,73px)}
+    75% {transform:translate(603px,57px)}
+    100% {transform:translate(689px,51px)}
+  }
+  /* One 50-unit row per week, aligned to the star above. */
+  @keyframes readout { to {transform:translateY(-1200px)} }
+</style>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#070d2d"/><stop offset=".36" stop-color="#152760"/><stop offset=".60" stop-color="#5553a8"/>
+    <stop offset=".74" stop-color="#dd87ba"/><stop offset=".81" stop-color="#ffceae"/>
+  </linearGradient>
+  <radialGradient id="dawn">
+    <stop stop-color="#ffeaac"/><stop offset=".4" stop-color="#ffaa99" stop-opacity=".94"/><stop offset="1" stop-color="#ff7698" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow">
+    <stop stop-color="#91ffff"/><stop offset=".24" stop-color="#32defd" stop-opacity=".66"/><stop offset="1" stop-color="#0cb3ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="amber">
+    <stop stop-color="#fffeda"/><stop offset=".28" stop-color="#ffd587" stop-opacity=".74"/><stop offset="1" stop-color="#ff8b61" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="sea" x2="0" y2="1">
+    <stop stop-color="#966aae"/><stop offset=".23" stop-color="#363778"/><stop offset="1" stop-color="#090f31"/>
+  </linearGradient>
+  <linearGradient id="comet">
+    <stop stop-color="#c3ffff"/><stop offset="1" stop-color="#77cfff" stop-opacity="0"/>
+  </linearGradient>
+  <path id="spark" d="M0-7Q.6-.8 5.4 0Q.6.8 0 7Q-.6.8-5.4 0Q-.6-.8 0-7Z"/>
+  <g id="meteor">
+    <path d="M0 0L160-68 11-3Z" fill="url(#comet)"/><circle r="9" fill="url(#glow)"/><circle r="1.6" fill="white"/>
+  </g>
+  <g id="spray" fill="#c6fcff">
+    <circle cx="23" cy="3" r="1.4"/><circle cx="-15" cy="9" r=".9"/><circle cx="-29" cy="16" r="2"/>
+    <circle cx="-49" cy="-3" r=".8"/><circle cx="19" cy="14" r=".9"/><use xlink:href="#spark" transform="scale(.85)"/>
+    <circle r="16" fill="url(#glow)" opacity=".6"/>
+  </g>
+  <linearGradient id="skin" x1=".42" y1="0" x2=".58" y2="1">
+    <stop stop-color="#9cffff"/><stop offset=".05" stop-color="#26d4f1"/><stop offset=".17" stop-color="#1e7dd2"/>
+    <stop offset=".37" stop-color="#163d92"/><stop offset=".66" stop-color="#122363"/><stop offset="1" stop-color="#483388"/>
+  </linearGradient>
+  <linearGradient id="rim">
+    <stop stop-color="#628bff"/><stop offset=".4" stop-color="#65fff6"/><stop offset=".86" stop-color="#e0ffff"/><stop offset="1" stop-color="#75ebff"/>
+  </linearGradient>
+  <linearGradient id="pearl" x1="0" y1="0" x2=".24" y2="1">
+    <stop stop-color="#2ea1e4"/><stop offset=".43" stop-color="#94eff7"/><stop offset=".7" stop-color="#a19af7"/><stop offset="1" stop-color="#f3adff"/>
+  </linearGradient>
+  <linearGradient id="wing" x1=".54" y1="0" x2=".7" y2="1">
+    <stop stop-color="#173979"/><stop offset=".38" stop-color="#2452a8"/><stop offset=".7" stop-color="#328ad9"/><stop offset=".9" stop-color="#67e9ff"/><stop offset="1" stop-color="#d5fff5"/>
+  </linearGradient>
+  <g id="day0"><circle r="1.75" fill="#6a9ddd" opacity=".61"/></g>
+  <g id="day1"><circle r="2.2" fill="#66d6fa"/><use xlink:href="#spark" class="light" fill="white"/></g>
+  <g id="day2"><circle r="6" fill="url(#glow)" opacity=".66"/><circle r="2.7" fill="#97fff8"/><use xlink:href="#spark" class="light" fill="white" transform="scale(1.04)"/></g>
+  <g id="day3"><circle r="7" fill="url(#amber)"/><circle r="2.8" fill="#ffe584"/><use xlink:href="#spark" fill="#fffcd3" transform="scale(.68)"/><use xlink:href="#spark" class="light" fill="#fffdcf" transform="scale(1.15)"/></g>
+  <g id="day4"><circle r="9.5" fill="url(#amber)"/><circle r="3.5" fill="#ffac44"/><use xlink:href="#spark" fill="#fffdeb" transform="scale(1.03)"/><use xlink:href="#spark" class="light" fill="#fffdde" transform="scale(1.36)"/></g>
+  <clipPath id="label"><rect x="50" y="369" width="500" height="49"/></clipPath>
+  <clipPath id="frame"><rect width="960" height="432" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="960" height="432" fill="url(#sky)"/>
+  <ellipse cx="492" cy="125" rx="409" ry="218" fill="url(#glow)" opacity=".53" transform="rotate(-12 492 125)"/>
+  <ellipse cx="682" cy="353" rx="419" ry="137" fill="url(#dawn)"/>
+  <circle cx="880" cy="68" r="86" fill="url(#amber)" opacity=".32"/>
+  <path fill="#fff6c9" d="M897 80a22 22 0 1 1-21-34 23 23 0 0 0 21 34"/>
+  <g fill="#fffadc" class="sparkle" style="animation-delay:-0s"><path d="M23 225l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM321 305l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM75 229l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM888 -3l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM766 209l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM204 113l1 3 2 1-2 1-1 3-1-3-2-1 2-1Z"/><path stroke="#c7efff" stroke-width="1" stroke-linecap="round" d="M43 185h.25M538 110h.25M239 272h.25M189 189h.25M346 248h.25M883 68h.25M668 31h.25M700 192h.25M476 85h.25M481 92h.25M814 246h.25M291 218h.25M458 181h.25M897 120h.25M152 181h.25M907 164h.25M222 123h.25M243 163h.25M558 311h.25M224 147h.25M478 54h.25M787 182h.25M540 50h.25M952 184h.25M31 319h.25M481 268h.25M255 80h.25M105 230h.25M256 245h.25M517 238h.25"/></g>
+  <g fill="#fffadc" class="sparkle" style="animation-delay:-0.75s"><path d="M856 154l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM733 98l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM244 142l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM204 239l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM905 13l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM450 315l1 3 2 1-2 1-1 3-1-3-2-1 2-1Z"/><path stroke="#c7efff" stroke-width="1.5" stroke-linecap="round" d="M49 206h.25M223 311h.25M757 265h.25M747 152h.25M489 291h.25M454 180h.25M717 292h.25M118 209h.25M308 35h.25M762 308h.25M547 244h.25M266 68h.25M11 126h.25M800 261h.25M581 21h.25M535 218h.25M563 226h.25M589 17h.25M232 284h.25M359 261h.25M225 251h.25M410 57h.25M826 241h.25M567 179h.25M25 153h.25M883 275h.25M898 269h.25M321 180h.25M342 129h.25"/></g>
+  <g fill="#fffadc" class="sparkle" style="animation-delay:-1.5s"><path d="M475 214l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM733 30l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM364 214l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM860 299l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM578 93l1 3 2 1-2 1-1 3-1-3-2-1 2-1Z"/><path stroke="#c7efff" stroke-width="2" stroke-linecap="round" d="M937 274h.25M477 153h.25M835 190h.25M757 101h.25M492 45h.25M425 107h.25M12 273h.25M368 269h.25M230 254h.25M823 172h.25M439 24h.25M802 55h.25M831 25h.25M477 266h.25M247 284h.25M580 162h.25M713 7h.25M83 211h.25M370 169h.25M878 181h.25M491 153h.25M958 136h.25M331 141h.25M43 185h.25M662 60h.25M846 283h.25M702 196h.25M404 302h.25M297 165h.25M373 143h.25M601 68h.25M789 54h.25M439 35h.25"/></g>
+  <g fill="#fffadc" class="sparkle" style="animation-delay:-2.25s"><path d="M530 89l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM866 30l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM407 70l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM495 239l1 3 2 1-2 1-1 3-1-3-2-1 2-1ZM313 133l1 3 2 1-2 1-1 3-1-3-2-1 2-1Z"/><path stroke="#c7efff" stroke-width="2.5" stroke-linecap="round" d="M305 284h.25M391 65h.25M899 63h.25M254 74h.25M524 18h.25M837 146h.25M913 153h.25M813 244h.25M650 174h.25M686 252h.25M676 208h.25M832 154h.25M735 42h.25M502 135h.25M878 207h.25M839 293h.25M210 135h.25M270 176h.25M187 118h.25M940 170h.25M331 58h.25M389 9h.25M416 215h.25M622 187h.25M387 107h.25M801 67h.25M311 148h.25M463 227h.25M71 287h.25"/></g>
+  <g class="trail"><use xlink:href="#meteor" x="278" y="78"/></g>
+  <g class="trail" style="animation-delay:-3.5s"><use xlink:href="#meteor" x="790" y="108"/></g>
+  <g class="trail" style="animation-delay:-2.6s"><use xlink:href="#meteor" transform="translate(127 194) scale(.5)"/></g>
+  <g class="mist" fill="#856adb" opacity=".68">
+    <path d="M-40 249Q10 226 47 251Q75 243 90 259L177 264H-40M736 274L798 262Q819 252 860 256Q880 235 913 240Q945 209 993 220V279Z"/>
+    <path d="M32 280L134 274Q168 262 212 279Q242 279 256 288L332 292H71ZM679 301L776 292Q822 270 876 282Q914 254 986 248V296Z" fill="#c784cf"/>
+    <path d="M6 275H99L34 278ZM810 271L878 265 914 270ZM248 308L401 312H237ZM649 309L805 303 758 309Z" fill="#ffd1cf"/>
+  </g>
+  <path fill="#795793" d="M0 304L48 284 82 301 112 290 156 312 191 303 218 315 259 310 295 325 321 319 344 330 392 326 450 342H548L563 338 601 335 641 341 700 333 759 339 819 304 859 321 932 285 960 296V355H0Z"/>
+  <path fill="#383a7f" d="M0 295L41 307 72 322 109 312 143 318 184 334 216 330 266 340 331 342 341 346 414 349H700L744 344 790 333 828 331 885 300 932 308 960 290V355H0Z"/>
+  <path fill="#242760" d="M0 323L66 334 103 332 154 344 230 351H0ZM740 352L799 341 887 326 954 316 960 321V352Z"/>
+  <path fill="url(#sea)" d="M0 350H960V432H0Z"/>
+  <ellipse fill="url(#dawn)" opacity=".66" cx="625" cy="351" rx="302" ry="44"/>
+  <path fill="#ffe1bc" d="M409 350L657 348 781 350 629 352Z"/>
+  <g class="surf" fill="none" stroke-width="1" style="animation-delay:-0s"><path d="M719 416h55M751 367h46M573 401h54M736 395h38M468 398h15M557 411h28M557 401h45M483 359h32M87 353h42M567 362h54" stroke="#787be0" opacity=".67"/><path d="M686 379h31M656 374h16M640 411h15M590 355h52M583 394h31M578 403h21M672 403h41M691 354h14M645 379h29M678 358h57M656 367h34M708 355h41" stroke="#ffcab3"/></g>
+  <g class="surf" fill="none" stroke-width="1.4" style="animation-delay:-1.5s"><path d="M561 354h19M381 355h36M81 367h13M548 399h39M514 385h33M660 412h45M46 361h36M469 396h14M630 364h42M751 375h46M533 401h38M766 408h31M571 384h13M95 364h45" stroke="#787be0" opacity=".67"/><path d="M678 358h41M564 366h28M649 390h44M627 380h19M672 370h37M664 353h9M603 379h50M636 405h16M634 353h10M665 382h47M675 359h34M593 371h34" stroke="#ffcab3"/></g>
+  <g class="surf" fill="none" stroke-width="1.8" style="animation-delay:-3s"><path d="M229 363h6M24 355h48M775 421h18M768 397h45M736 408h58M536 401h29M32 361h7M622 388h21M447 355h56M593 387h43M767 354h13M504 387h8M467 413h17M591 376h33" stroke="#787be0" opacity=".67"/><path d="M573 398h31M687 406h50M644 387h23M629 412h46M681 385h51M696 363h8M688 403h15M575 376h57M613 412h24M614 357h13M595 375h25M593 377h9" stroke="#ffcab3"/></g>
+  <g class="surf" fill="none" stroke-width="2.2" style="animation-delay:-4.5s"><path d="M92 370h5M604 387h35M278 367h24M612 412h17M163 362h37M751 395h37M93 366h9M574 376h30M539 370h12M465 399h50M705 379h44M621 383h8M187 358h30" stroke="#787be0" opacity=".67"/><path d="M690 363h40M669 354h30M694 357h37M658 368h18M593 385h51M584 390h21M665 389h8M636 353h39M672 362h31M663 386h8M677 358h11M664 371h58" stroke="#ffcab3"/></g>
+  <g class="voyage"><g class="body">
+    <ellipse cx="521" cy="159" rx="397" ry="170" transform="rotate(-12 521 159)" fill="url(#glow)" opacity=".69"/>
+    <!-- The far pectoral fin passes behind the pleats of the throat. -->
+    <g class="far">
+      <path d="M617 177Q684 170 692 207C690 238 656 297 621 308Q618 304 625 297L629 280Q644 260 625 235Z" fill="url(#wing)" stroke="#8deeff" stroke-width="2"/>
+      <path d="M659 224Q661 260 632 296Q667 260 679 211Z" fill="#5554b0"/>
+      <path d="M653 262Q633 301 621 308Q650 300 672 261L666 264 670 253 661 259Z" fill="#b7ffff"/>
+    </g>
+    <g class="tail">
+      <g class="flukes">
+        <path d="M179 216Q148 200 141 169C135 144 156 124 170 114Q188 132 182 162Q177 176 191 191L211 198Z" fill="url(#skin)" stroke="#73e5fb" stroke-width="2"/>
+        <path d="M169 116Q146 150 163 184L175 196Q161 175 169 155Q174 132 169 116" fill="#65ddfe"/>
+        <path d="M169 116Q167 121 172 138L174 129 177 147Q180 124 169 116Z" fill="#ecffff"/>
+        <path d="M176 197Q150 183 119 184C88 183 65 202 47 230Q77 218 95 226C135 237 157 221 189 212Z" fill="url(#wing)" stroke="#62cffd" stroke-width="2"/>
+        <path d="M48 229Q106 189 157 206L143 207 152 211Q118 209 104 216Q72 215 48 229Z" fill="#2e4bb1"/>
+        <path d="M47 230Q73 207 97 207L88 212 101 211Q120 214 128 223L120 222 122 226Q83 214 47 230Z" fill="#cdfffa"/>
+        <path d="M64 211Q110 170 171 200Q113 177 64 211" fill="#8efdff"/>
+      </g>
+    </g>
+    <path d="M341 147Q371 125 326 109Q360 102 382 114Q400 119 439 97Z" fill="url(#skin)" stroke="#60dcf9" stroke-width="2"/>
+    <path d="M319 112Q369 104 395 128L350 147Q371 125 319 112" fill="#267bbe"/>
+    <path class="hull" d="M165 192C238 207 275 177 365 129C451 84 543 54 624 48Q698 39 734 53L740 51 751 56 758 55Q789 63 812 86Q831 102 826 116C812 156 736 215 656 233C561 266 460 262 353 231C264 207 234 213 169 216Q153 202 165 192Z" fill="url(#skin)"/>
+    <path class="spine" d="M154 187C238 207 275 175 365 127C451 82 543 52 624 46Q695 37 734 52L741 50 752 55 760 54Q791 63 813 85Q834 102 827 117Q831 100 807 87Q762 55 697 54C552 41 446 95 365 133C271 188 209 223 154 187Z" fill="url(#rim)"/>
+    <path class="stripe" d="M157 210C220 221 254 198 329 189C246 211 223 229 157 210Z" fill="#4a93d9"/>
+    <path d="M299 166Q467 69 600 57Q494 76 417 113L431 104Q352 141 299 166Z" fill="#96fff9" opacity=".65"/>
+    <path d="M452 101Q580 52 690 58Q727 59 774 77Q697 55 606 67Q511 77 452 101" fill="#53e7eb" opacity=".52"/>
+    <path d="M704 61Q764 61 818 99Q786 87 759 88L770 85Q744 74 706 73L732 71Z" fill="#0d579e" opacity=".75"/>
+    <path d="M728 57Q787 68 814 94Q786 74 750 70L759 68Z" fill="#c1ffff"/>
+    <path d="M689 74L708 81 699 87 693 80ZM748 91L769 96 750 99 736 106ZM781 86L788 90 781 91 777 87Z" fill="#92fcff" opacity=".68"/>
+    <path d="M616 169Q687 120 787 112Q780 163 646 211Z" fill="#122366" opacity=".4"/>
+    <!-- Throat pleats -->
+    <path d="M337 227Q477 245 590 203Q654 176 726 155Q788 139 827 109C813 189 634 277 478 255C397 248 366 234 337 227Z" fill="url(#pearl)"/>
+    <path d="M355 232C535 285 652 228 741 189Q634 268 466 256Q410 251 355 232" fill="#ffc4ee"/>
+    <g fill="none" stroke="#394c9b" stroke-linecap="round">
+      <path d="M823 116Q766 176 636 191M803 143Q735 196 616 208M778 168Q707 212 596 224M751 191Q671 230 552 240M710 212Q646 242 508 251" stroke-width="3" opacity=".65"/>
+      <path d="M807 142Q713 208 615 212M776 168Q704 218 602 227M742 195Q642 241 559 241" stroke="#d2fffc" stroke-width="2" opacity=".7"/>
+    </g>
+    <path d="M671 178Q692 154 735 151Q810 128 827 101Q834 120 815 131Q776 157 734 159Q696 158 671 178Z" fill="#121e57"/>
+    <path d="M696 165Q725 155 739 156Q816 133 826 108C825 138 737 158 726 158Z" fill="#e1ffff"/>
+    <path d="M692 143Q705 115 736 123Q719 149 692 143Z" fill="#092153"/>
+    <ellipse cx="714" cy="132" rx="22" ry="16" fill="url(#amber)" opacity=".51"/>
+    <circle cx="714" cy="132" r="7" fill="#ffdb86"/><circle cx="715" cy="131" r="4.7" fill="#0b193d"/><circle cx="717" cy="129" r="2.15" fill="white"/>
+    <path d="M686 139Q699 114 740 120Q706 112 686 139" fill="#71efff"/>
+    <path d="M709 89l5-1m7 4 2 1m-24 5 3 1m19 3 1-1m7-30 5 1m-3 5 1 1m45 13 2-1m11 12 4-2m-13 5 1-1" stroke="#6adfff" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M737 132Q748 127 751 127M761 126L770 123M794 110L801 107" stroke="#62cdee" stroke-width="3" stroke-linecap="round"/>
+    <g transform="translate(0 9)"><g class="fin">
+      <path d="M601 186C547 229 532 193 493 225C461 252 439 294 352 313Q399 338 476 300L486 300 493 291 515 283 519 276Q552 261 579 234Q614 211 601 186Z" fill="url(#wing)"/>
+      <path d="M595 191Q577 231 506 244Q438 316 356 313C445 290 462 259 493 228Q514 207 549 208Z" fill="#1d4b99"/>
+      <path d="M597 187Q576 199 548 200Q504 194 477 243Q508 219 528 220Q572 218 597 187" fill="#193875"/>
+      <path d="M515 228Q484 238 461 271Q473 259 499 247L485 248Z" fill="#6acbf2"/>
+      <path d="M359 315Q432 318 490 271Q450 307 406 313L433 312Q391 327 359 315" fill="#95fffd"/>
+      <path d="M355 314Q405 340 474 301L485 301 493 293 516 283 519 276Q557 257 579 234" fill="none" stroke="#b5faff" stroke-width="3"/>
+      <path d="M385 311Q481 282 512 238Q465 296 385 311Z" fill="#53b7ff"/>
+      <path d="M442 298l6-2m11-7 3-1m14-12 7-4m3-8 1-1m9-10 5-3m8-5 1-1" stroke="#baf6fb" stroke-width="2.8" stroke-linecap="round" opacity=".7"/>
+    </g></g>
+    <g class="calendar"><g id="w0"><use xlink:href="#day2" x="352.0" y="149.0"><title>2026-07-06 · 18 次</title></use><use xlink:href="#day3" x="347.7" y="159.3"><title>2026-07-07 · 28 次</title></use><use xlink:href="#day3" x="343.9" y="169.7"><title>2026-07-08 · 45 次</title></use><use xlink:href="#day3" x="341.0" y="180.0"><title>2026-07-09 · 41 次</title></use><use xlink:href="#day3" x="339.2" y="190.3"><title>2026-07-10 · 22 次</title></use><use xlink:href="#day4" x="338.3" y="200.7"><title>2026-07-11 · 56 次</title></use><use xlink:href="#day3" x="338.0" y="211.0"><title>2026-07-12 · 28 次</title></use></g>
+    <g class="flare" style="--delay:-24s">
+      <ellipse cx="345.0" cy="180.0" rx="22" ry="46" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w0" class="lit"/>
+    </g>
+<g id="w1"><use xlink:href="#day3" x="366.3" y="142.8"><title>2026-07-13 · 43 次</title></use><use xlink:href="#day3" x="362.0" y="154.2"><title>2026-07-14 · 48 次</title></use><use xlink:href="#day2" x="358.2" y="165.7"><title>2026-07-15 · 17 次</title></use><use xlink:href="#day2" x="355.3" y="177.2"><title>2026-07-16 · 12 次</title></use><use xlink:href="#day1" x="353.6" y="188.6"><title>2026-07-17 · 3 次</title></use><use xlink:href="#day2" x="352.7" y="200.1"><title>2026-07-18 · 15 次</title></use><use xlink:href="#day2" x="352.3" y="211.5"><title>2026-07-19 · 9 次</title></use></g>
+    <g class="flare" style="--delay:-23s">
+      <ellipse cx="359.3" cy="177.2" rx="22" ry="51" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w1" class="lit"/>
+    </g>
+<g id="w2"><use xlink:href="#day2" x="380.7" y="136.8"><title>2026-07-20 · 18 次</title></use><use xlink:href="#day2" x="376.4" y="149.3"><title>2026-07-21 · 9 次</title></use><use xlink:href="#day2" x="372.6" y="161.9"><title>2026-07-22 · 9 次</title></use><use xlink:href="#day0" x="369.7" y="174.4"><title>2026-07-23 · 0 次</title></use><use xlink:href="#day0" x="367.9" y="186.9"><title>2026-07-24 · 0 次</title></use><use xlink:href="#day2" x="367.0" y="199.5"><title>2026-07-25 · 15 次</title></use><use xlink:href="#day2" x="366.7" y="212.0"><title>2026-07-26 · 9 次</title></use></g>
+    <g class="flare" style="--delay:-22s">
+      <ellipse cx="373.7" cy="174.4" rx="22" ry="56" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w2" class="lit"/>
+    </g>
+<g id="w3"><use xlink:href="#day0" x="395.0" y="131.0"><title>2026-07-27 · 0 次</title></use><use xlink:href="#day2" x="390.7" y="144.6"><title>2026-07-28 · 6 次</title></use><use xlink:href="#day1" x="386.9" y="158.1"><title>2026-07-29 · 3 次</title></use><use xlink:href="#day1" x="384.0" y="171.7"><title>2026-07-30 · 3 次</title></use><use xlink:href="#day3" x="382.2" y="185.3"><title>2026-07-31 · 35 次</title></use><use xlink:href="#day0" x="381.4" y="198.9"><title>2026-08-01 · 0 次</title></use><use xlink:href="#day4" x="381.0" y="212.4"><title>2026-08-02 · 76 次</title></use></g>
+    <g class="flare" style="--delay:-21s">
+      <ellipse cx="388.0" cy="171.7" rx="22" ry="60" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w3" class="lit"/>
+    </g>
+<g id="w4"><use xlink:href="#day0" x="409.4" y="125.5"><title>2026-08-03 · 0 次</title></use><use xlink:href="#day0" x="405.1" y="140.0"><title>2026-08-04 · 0 次</title></use><use xlink:href="#day1" x="401.3" y="154.6"><title>2026-08-05 · 3 次</title></use><use xlink:href="#day2" x="398.4" y="169.1"><title>2026-08-06 · 8 次</title></use><use xlink:href="#day1" x="396.6" y="183.6"><title>2026-08-07 · 1 次</title></use><use xlink:href="#day0" x="395.7" y="198.2"><title>2026-08-08 · 0 次</title></use><use xlink:href="#day0" x="395.4" y="212.7"><title>2026-08-09 · 0 次</title></use></g>
+    <g class="flare" style="--delay:-20s">
+      <ellipse cx="402.4" cy="169.1" rx="22" ry="65" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w4" class="lit"/>
+    </g>
+<g id="w5"><use xlink:href="#day2" x="423.7" y="120.2"><title>2026-08-10 · 15 次</title></use><use xlink:href="#day1" x="419.4" y="135.6"><title>2026-08-11 · 3 次</title></use><use xlink:href="#day0" x="415.6" y="151.1"><title>2026-08-12 · 0 次</title></use><use xlink:href="#day1" x="412.7" y="166.5"><title>2026-08-13 · 3 次</title></use><use xlink:href="#day2" x="410.9" y="181.9"><title>2026-08-14 · 18 次</title></use><use xlink:href="#day0" x="410.1" y="197.4"><title>2026-08-15 · 0 次</title></use><use xlink:href="#day1" x="409.7" y="212.8"><title>2026-08-16 · 3 次</title></use></g>
+    <g class="flare" style="--delay:-19s">
+      <ellipse cx="416.7" cy="166.5" rx="22" ry="69" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w5" class="lit"/>
+    </g>
+<g id="w6"><use xlink:href="#day3" x="438.1" y="115.2"><title>2026-08-17 · 27 次</title></use><use xlink:href="#day2" x="433.8" y="131.4"><title>2026-08-18 · 6 次</title></use><use xlink:href="#day2" x="430.0" y="147.7"><title>2026-08-19 · 9 次</title></use><use xlink:href="#day3" x="427.1" y="163.9"><title>2026-08-20 · 39 次</title></use><use xlink:href="#day2" x="425.3" y="180.2"><title>2026-08-21 · 7 次</title></use><use xlink:href="#day2" x="424.4" y="196.5"><title>2026-08-22 · 6 次</title></use><use xlink:href="#day4" x="424.1" y="212.7"><title>2026-08-23 · 54 次</title></use></g>
+    <g class="flare" style="--delay:-18s">
+      <ellipse cx="431.1" cy="163.9" rx="22" ry="72" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w6" class="lit"/>
+    </g>
+<g id="w7"><use xlink:href="#day3" x="452.4" y="110.4"><title>2026-08-24 · 24 次</title></use><use xlink:href="#day2" x="448.1" y="127.4"><title>2026-08-25 · 6 次</title></use><use xlink:href="#day2" x="444.3" y="144.4"><title>2026-08-26 · 10 次</title></use><use xlink:href="#day0" x="441.4" y="161.4"><title>2026-08-27 · 0 次</title></use><use xlink:href="#day0" x="439.6" y="178.4"><title>2026-08-28 · 0 次</title></use><use xlink:href="#day0" x="438.8" y="195.4"><title>2026-08-29 · 0 次</title></use><use xlink:href="#day4" x="438.4" y="212.4"><title>2026-08-30 · 172 次</title></use></g>
+    <g class="flare" style="--delay:-17s">
+      <ellipse cx="445.4" cy="161.4" rx="22" ry="76" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w7" class="lit"/>
+    </g>
+<g id="w8"><use xlink:href="#day4" x="466.8" y="105.8"><title>2026-08-31 · 56 次</title></use><use xlink:href="#day3" x="462.4" y="123.5"><title>2026-09-01 · 33 次</title></use><use xlink:href="#day3" x="458.7" y="141.2"><title>2026-09-02 · 27 次</title></use><use xlink:href="#day3" x="455.8" y="158.9"><title>2026-09-03 · 21 次</title></use><use xlink:href="#day3" x="454.0" y="176.5"><title>2026-09-04 · 32 次</title></use><use xlink:href="#day3" x="453.1" y="194.2"><title>2026-09-05 · 24 次</title></use><use xlink:href="#day4" x="452.8" y="211.9"><title>2026-09-06 · 62 次</title></use></g>
+    <g class="flare" style="--delay:-16s">
+      <ellipse cx="459.8" cy="158.9" rx="22" ry="78" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w8" class="lit"/>
+    </g>
+<g id="w9"><use xlink:href="#day3" x="481.1" y="101.5"><title>2026-09-07 · 33 次</title></use><use xlink:href="#day2" x="476.8" y="119.8"><title>2026-09-08 · 19 次</title></use><use xlink:href="#day4" x="473.0" y="138.0"><title>2026-09-09 · 59 次</title></use><use xlink:href="#day3" x="470.1" y="156.3"><title>2026-09-10 · 33 次</title></use><use xlink:href="#day3" x="468.3" y="174.6"><title>2026-09-11 · 25 次</title></use><use xlink:href="#day3" x="467.5" y="192.8"><title>2026-09-12 · 43 次</title></use><use xlink:href="#day3" x="467.1" y="211.1"><title>2026-09-13 · 34 次</title></use></g>
+    <g class="flare" style="--delay:-15s">
+      <ellipse cx="474.1" cy="156.3" rx="22" ry="81" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w9" class="lit"/>
+    </g>
+<g id="w10"><use xlink:href="#day3" x="495.5" y="97.5"><title>2026-09-14 · 44 次</title></use><use xlink:href="#day1" x="491.1" y="116.2"><title>2026-09-15 · 4 次</title></use><use xlink:href="#day3" x="487.3" y="135.0"><title>2026-09-16 · 23 次</title></use><use xlink:href="#day2" x="484.5" y="153.7"><title>2026-09-17 · 9 次</title></use><use xlink:href="#day4" x="482.7" y="172.5"><title>2026-09-18 · 50 次</title></use><use xlink:href="#day3" x="481.8" y="191.2"><title>2026-09-19 · 37 次</title></use><use xlink:href="#day4" x="481.5" y="210.0"><title>2026-09-20 · 70 次</title></use></g>
+    <g class="flare" style="--delay:-14s">
+      <ellipse cx="488.5" cy="153.7" rx="22" ry="83" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w10" class="lit"/>
+    </g>
+<g id="w11"><use xlink:href="#day4" x="509.8" y="93.7"><title>2026-09-21 · 50 次</title></use><use xlink:href="#day2" x="505.5" y="112.8"><title>2026-09-22 · 15 次</title></use><use xlink:href="#day3" x="501.7" y="132.0"><title>2026-09-23 · 27 次</title></use><use xlink:href="#day4" x="498.8" y="151.1"><title>2026-09-24 · 106 次</title></use><use xlink:href="#day3" x="497.0" y="170.3"><title>2026-09-25 · 45 次</title></use><use xlink:href="#day4" x="496.2" y="189.4"><title>2026-09-26 · 160 次</title></use><use xlink:href="#day3" x="495.8" y="208.5"><title>2026-09-27 · 35 次</title></use></g>
+    <g class="flare" style="--delay:-13s">
+      <ellipse cx="502.8" cy="151.1" rx="22" ry="85" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w11" class="lit"/>
+    </g>
+<g id="w12"><use xlink:href="#day3" x="524.2" y="90.2"><title>2026-09-28 · 25 次</title></use><use xlink:href="#day3" x="519.8" y="109.6"><title>2026-09-29 · 29 次</title></use><use xlink:href="#day0" x="516.0" y="129.0"><title>2026-09-30 · 0 次</title></use><use xlink:href="#day0" x="513.2" y="148.5"><title>2026-10-01 · 0 次</title></use><use xlink:href="#day0" x="511.4" y="167.9"><title>2026-10-02 · 0 次</title></use><use xlink:href="#day0" x="510.5" y="187.3"><title>2026-10-03 · 0 次</title></use><use xlink:href="#day4" x="510.2" y="206.7"><title>2026-10-04 · 57 次</title></use></g>
+    <g class="flare" style="--delay:-12s">
+      <ellipse cx="517.2" cy="148.5" rx="22" ry="86" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w12" class="lit"/>
+    </g>
+<g id="w13"><use xlink:href="#day3" x="538.5" y="86.9"><title>2026-10-05 · 45 次</title></use><use xlink:href="#day4" x="534.2" y="106.5"><title>2026-10-06 · 50 次</title></use><use xlink:href="#day2" x="530.4" y="126.1"><title>2026-10-07 · 14 次</title></use><use xlink:href="#day3" x="527.5" y="145.8"><title>2026-10-08 · 37 次</title></use><use xlink:href="#day2" x="525.7" y="165.4"><title>2026-10-09 · 10 次</title></use><use xlink:href="#day3" x="524.9" y="185.0"><title>2026-10-10 · 30 次</title></use><use xlink:href="#day3" x="524.5" y="204.6"><title>2026-10-11 · 45 次</title></use></g>
+    <g class="flare" style="--delay:-11s">
+      <ellipse cx="531.5" cy="145.8" rx="22" ry="87" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w13" class="lit"/>
+    </g>
+<g id="w14"><use xlink:href="#day2" x="552.9" y="83.9"><title>2026-10-12 · 5 次</title></use><use xlink:href="#day3" x="548.5" y="103.6"><title>2026-10-13 · 27 次</title></use><use xlink:href="#day3" x="544.7" y="123.3"><title>2026-10-14 · 34 次</title></use><use xlink:href="#day1" x="541.9" y="143.0"><title>2026-10-15 · 3 次</title></use><use xlink:href="#day1" x="540.1" y="162.7"><title>2026-10-16 · 3 次</title></use><use xlink:href="#day1" x="539.2" y="182.4"><title>2026-10-17 · 4 次</title></use><use xlink:href="#day0" x="538.9" y="202.1"><title>2026-10-18 · 0 次</title></use></g>
+    <g class="flare" style="--delay:-10s">
+      <ellipse cx="545.9" cy="143.0" rx="22" ry="87" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w14" class="lit"/>
+    </g>
+<g id="w15"><use xlink:href="#day0" x="567.2" y="81.2"><title>2026-10-19 · 0 次</title></use><use xlink:href="#day0" x="562.9" y="100.9"><title>2026-10-20 · 0 次</title></use><use xlink:href="#day0" x="559.1" y="120.5"><title>2026-10-21 · 0 次</title></use><use xlink:href="#day2" x="556.2" y="140.2"><title>2026-10-22 · 16 次</title></use><use xlink:href="#day1" x="554.4" y="159.8"><title>2026-10-23 · 3 次</title></use><use xlink:href="#day0" x="553.6" y="179.5"><title>2026-10-24 · 0 次</title></use><use xlink:href="#day0" x="553.2" y="199.1"><title>2026-10-25 · 0 次</title></use></g>
+    <g class="flare" style="--delay:-9s">
+      <ellipse cx="560.2" cy="140.2" rx="22" ry="87" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w15" class="lit"/>
+    </g>
+<g id="w16"><use xlink:href="#day0" x="581.6" y="78.7"><title>2026-10-26 · 0 次</title></use><use xlink:href="#day0" x="577.2" y="98.3"><title>2026-10-27 · 0 次</title></use><use xlink:href="#day3" x="573.4" y="117.8"><title>2026-10-28 · 22 次</title></use><use xlink:href="#day0" x="570.6" y="137.3"><title>2026-10-29 · 0 次</title></use><use xlink:href="#day2" x="568.8" y="156.8"><title>2026-10-30 · 5 次</title></use><use xlink:href="#day0" x="567.9" y="176.3"><title>2026-10-31 · 0 次</title></use><use xlink:href="#day2" x="567.6" y="195.8"><title>2026-11-01 · 5 次</title></use></g>
+    <g class="flare" style="--delay:-8s">
+      <ellipse cx="574.6" cy="137.3" rx="22" ry="87" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w16" class="lit"/>
+    </g>
+<g id="w17"><use xlink:href="#day2" x="595.9" y="76.6"><title>2026-11-02 · 10 次</title></use><use xlink:href="#day0" x="591.6" y="95.8"><title>2026-11-03 · 0 次</title></use><use xlink:href="#day0" x="587.8" y="115.1"><title>2026-11-04 · 0 次</title></use><use xlink:href="#day0" x="584.9" y="134.3"><title>2026-11-05 · 0 次</title></use><use xlink:href="#day1" x="583.1" y="153.6"><title>2026-11-06 · 4 次</title></use><use xlink:href="#day0" x="582.2" y="172.8"><title>2026-11-07 · 0 次</title></use><use xlink:href="#day1" x="581.9" y="192.0"><title>2026-11-08 · 3 次</title></use></g>
+    <g class="flare" style="--delay:-7s">
+      <ellipse cx="588.9" cy="134.3" rx="22" ry="85" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w17" class="lit"/>
+    </g>
+<g id="w18"><use xlink:href="#day1" x="610.3" y="74.7"><title>2026-11-09 · 2 次</title></use><use xlink:href="#day0" x="605.9" y="93.6"><title>2026-11-10 · 0 次</title></use><use xlink:href="#day0" x="602.1" y="112.4"><title>2026-11-11 · 0 次</title></use><use xlink:href="#day0" x="599.3" y="131.3"><title>2026-11-12 · 0 次</title></use><use xlink:href="#day0" x="597.5" y="150.1"><title>2026-11-13 · 0 次</title></use><use xlink:href="#day0" x="596.6" y="169.0"><title>2026-11-14 · 0 次</title></use><use xlink:href="#day0" x="596.3" y="187.9"><title>2026-11-15 · 0 次</title></use></g>
+    <g class="flare" style="--delay:-6s">
+      <ellipse cx="603.3" cy="131.3" rx="22" ry="84" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w18" class="lit"/>
+    </g>
+<g id="w19"><use xlink:href="#day0" x="624.6" y="73.1"><title>2026-11-16 · 0 次</title></use><use xlink:href="#day0" x="620.3" y="91.5"><title>2026-11-17 · 0 次</title></use><use xlink:href="#day2" x="616.5" y="109.8"><title>2026-11-18 · 11 次</title></use><use xlink:href="#day2" x="613.6" y="128.2"><title>2026-11-19 · 5 次</title></use><use xlink:href="#day0" x="611.8" y="146.5"><title>2026-11-20 · 0 次</title></use><use xlink:href="#day2" x="610.9" y="164.9"><title>2026-11-21 · 10 次</title></use><use xlink:href="#day1" x="610.6" y="183.2"><title>2026-11-22 · 3 次</title></use></g>
+    <g class="flare" style="--delay:-5s">
+      <ellipse cx="617.6" cy="128.2" rx="22" ry="81" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w19" class="lit"/>
+    </g>
+<g id="w20"><use xlink:href="#day1" x="639.0" y="71.8"><title>2026-11-23 · 2 次</title></use><use xlink:href="#day0" x="634.6" y="89.5"><title>2026-11-24 · 0 次</title></use><use xlink:href="#day0" x="630.8" y="107.3"><title>2026-11-25 · 0 次</title></use><use xlink:href="#day0" x="628.0" y="125.0"><title>2026-11-26 · 0 次</title></use><use xlink:href="#day2" x="626.2" y="142.7"><title>2026-11-27 · 17 次</title></use><use xlink:href="#day2" x="625.3" y="160.4"><title>2026-11-28 · 10 次</title></use><use xlink:href="#day0" x="625.0" y="178.1"><title>2026-11-29 · 0 次</title></use></g>
+    <g class="flare" style="--delay:-4s">
+      <ellipse cx="632.0" cy="125.0" rx="22" ry="79" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w20" class="lit"/>
+    </g>
+<g id="w21"><use xlink:href="#day2" x="653.3" y="70.9"><title>2026-11-30 · 15 次</title></use><use xlink:href="#day1" x="649.0" y="87.8"><title>2026-12-01 · 4 次</title></use><use xlink:href="#day1" x="645.2" y="104.8"><title>2026-12-02 · 1 次</title></use><use xlink:href="#day0" x="642.3" y="121.7"><title>2026-12-03 · 0 次</title></use><use xlink:href="#day1" x="640.5" y="138.7"><title>2026-12-04 · 1 次</title></use><use xlink:href="#day0" x="639.6" y="155.6"><title>2026-12-05 · 0 次</title></use><use xlink:href="#day0" x="639.3" y="172.5"><title>2026-12-06 · 0 次</title></use></g>
+    <g class="flare" style="--delay:-3s">
+      <ellipse cx="646.3" cy="121.7" rx="22" ry="75" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w21" class="lit"/>
+    </g>
+<g id="w22"><use xlink:href="#day0" x="667.7" y="70.2"><title>2026-12-07 · 0 次</title></use><use xlink:href="#day0" x="663.3" y="86.3"><title>2026-12-08 · 0 次</title></use><use xlink:href="#day0" x="659.5" y="102.3"><title>2026-12-09 · 0 次</title></use><use xlink:href="#day0" x="656.7" y="118.4"><title>2026-12-10 · 0 次</title></use><use xlink:href="#day2" x="654.9" y="134.4"><title>2026-12-11 · 5 次</title></use><use xlink:href="#day0" x="654.0" y="150.5"><title>2026-12-12 · 0 次</title></use><use xlink:href="#day1" x="653.7" y="166.5"><title>2026-12-13 · 1 次</title></use></g>
+    <g class="flare" style="--delay:-2s">
+      <ellipse cx="660.7" cy="118.4" rx="22" ry="71" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w22" class="lit"/>
+    </g>
+<g id="w23"><use xlink:href="#day1" x="682.0" y="70.0"><title>2026-12-14 · 1 次</title></use><use xlink:href="#day0" x="677.7" y="85.0"><title>2026-12-15 · 0 次</title></use><use xlink:href="#day0" x="673.9" y="100.0"><title>2026-12-16 · 0 次</title></use><use xlink:href="#day0" x="671.0" y="115.0"><title>2026-12-17 · 0 次</title></use><use xlink:href="#day0" x="669.2" y="130.0"><title>2026-12-18 · 0 次</title></use><use xlink:href="#day2" x="668.3" y="145.0"><title>2026-12-19 · 14 次</title></use><use xlink:href="#day2" x="668.0" y="160.0"><title>2026-12-20 · 13 次</title></use></g>
+    <g class="flare" style="--delay:-1s">
+      <ellipse cx="675.0" cy="115.0" rx="22" ry="67" fill="url(#glow)" opacity=".44"/>
+      <use xlink:href="#w23" class="lit"/>
+    </g></g>
+    <g class="cursor">
+      <circle r="25" fill="url(#amber)"/><use xlink:href="#spark" fill="#fffde5" transform="scale(2.35)"/>
+    </g>
+    <g fill="#d6ffff" class="sparkle"><use xlink:href="#spark" x="355" y="128"/><use xlink:href="#spark" x="636" y="47"/><use xlink:href="#spark" x="799" y="81"/></g>
+  </g></g>
+  <g class="dust"><use xlink:href="#spray" x="197" y="165"/><use xlink:href="#spray" x="717" y="226"/><use xlink:href="#spray" x="509" y="58"/></g>
+  <g class="dust" style="animation-delay:-3s"><use xlink:href="#spray" x="394" y="112"/><use xlink:href="#spray" x="277" y="222"/><use xlink:href="#spray" x="547" y="300"/></g>
+  <!-- Wind on the cape -->
+  <path d="M698 432L739 414 742 403 775 394 794 373 774 370 764 352 803 350 822 345 861 347 902 341 953 352 960 348V432Z" fill="#080d29"/>
+  <path d="M767 357L764 352 803 350 821 345 857 347 901 341 956 352 902 348 914 355 866 350 826 353 814 359 799 356Z" fill="#50478a"/>
+  <path d="M767 355L763 351 818 345 857 347 899 342 861 350 825 348ZM737 414L741 401 779 391 776 396 745 406ZM787 374L803 364 788 385Z" fill="#e993bd"/>
+  <path d="M780 371L784 357 807 354 794 360ZM805 394L815 375 840 367 825 374ZM716 429L760 407 750 422ZM868 392L881 358 895 353 888 359ZM907 422L921 408 945 405Z" fill="#252258"/>
+  <!-- A stargazer and a red scarf -->
+  <path d="M844 335Q864 320 878 335C889 346 897 350 903 338" fill="none" stroke="#0a1029" stroke-width="9" stroke-linecap="round"/>
+  <path d="M811 348L817 318Q821 304 830 300C848 293 854 326 858 332L853 348Z" fill="#0a1029"/>
+  <path d="M812 349L817 319 826 310 818 335 819 349" fill="#ef9a98"/>
+  <path d="M810 291L811 268 825 278 842 277 854 261 857 284Q870 310 838 310Q812 311 810 291Z" fill="#0a1029" stroke="#ffc394" stroke-width="1.8"/>
+  <path d="M814 284L813 274 820 281ZM844 278L853 266 851 277Z" fill="#bf607a"/>
+  <path d="M848 282L855 277Q862 300 846 300L850 288 842 290ZM839 321Q851 334 843 340L851 339Q852 330 839 321Z" fill="#272259"/>
+  <circle cx="816" cy="289" r="2.3" fill="#fff6bf"/>
+  <path class="ribbon" d="M839 306C877 296 880 322 909 306Q923 295 950 301L936 304 945 308C916 303 928 310 905 318C882 326 875 305 839 312Z" fill="#ef3752"/>
+  <path class="ribbon" d="M839 306C877 296 880 322 909 306Q923 295 950 301Q927 297 908 311C875 325 876 302 839 309Z" fill="#ff8772"/>
+  <path d="M815 304Q838 312 854 301L858 308Q849 320 817 314Z" fill="#fe4257"/>
+  <path d="M815 304Q836 312 854 301L855 304Q843 315 815 307Z" fill="#ffa46f"/>
+  <g font-size="29" transform="translate(32 0)">
+    <text y="48"><tspan class="number" font-size="43">2,759</tspan> 次贡献</text>
+    <text y="85" fill="#9dddff">活跃 <tspan class="number">112</tspan> 天</text>
+  </g>
+  <use xlink:href="#spark" fill="#ffda88" transform="translate(36 394) scale(1.65)"/>
+  <g clip-path="url(#label)" font-size="31"><g class="weeks"><text x="59" y="404">07.06 – 07.12<tspan class="number" dx="24">238</tspan> 次</text>
+<text x="59" y="454">07.13 – 07.19<tspan class="number" dx="24">147</tspan> 次</text>
+<text x="59" y="504">07.20 – 07.26<tspan class="number" dx="24">60</tspan> 次</text>
+<text x="59" y="554">07.27 – 08.02<tspan class="number" dx="24">123</tspan> 次</text>
+<text x="59" y="604">08.03 – 08.09<tspan class="number" dx="24">12</tspan> 次</text>
+<text x="59" y="654">08.10 – 08.16<tspan class="number" dx="24">42</tspan> 次</text>
+<text x="59" y="704">08.17 – 08.23<tspan class="number" dx="24">148</tspan> 次</text>
+<text x="59" y="754">08.24 – 08.30<tspan class="number" dx="24">212</tspan> 次</text>
+<text x="59" y="804">08.31 – 09.06<tspan class="number" dx="24">255</tspan> 次</text>
+<text x="59" y="854">09.07 – 09.13<tspan class="number" dx="24">246</tspan> 次</text>
+<text x="59" y="904">09.14 – 09.20<tspan class="number" dx="24">237</tspan> 次</text>
+<text x="59" y="954">09.21 – 09.27<tspan class="number" dx="24">438</tspan> 次</text>
+<text x="59" y="1004">09.28 – 10.04<tspan class="number" dx="24">111</tspan> 次</text>
+<text x="59" y="1054">10.05 – 10.11<tspan class="number" dx="24">231</tspan> 次</text>
+<text x="59" y="1104">10.12 – 10.18<tspan class="number" dx="24">76</tspan> 次</text>
+<text x="59" y="1154">10.19 – 10.25<tspan class="number" dx="24">19</tspan> 次</text>
+<text x="59" y="1204">10.26 – 11.01<tspan class="number" dx="24">32</tspan> 次</text>
+<text x="59" y="1254">11.02 – 11.08<tspan class="number" dx="24">17</tspan> 次</text>
+<text x="59" y="1304">11.09 – 11.15<tspan class="number" dx="24">2</tspan> 次</text>
+<text x="59" y="1354">11.16 – 11.22<tspan class="number" dx="24">29</tspan> 次</text>
+<text x="59" y="1404">11.23 – 11.29<tspan class="number" dx="24">29</tspan> 次</text>
+<text x="59" y="1454">11.30 – 12.06<tspan class="number" dx="24">21</tspan> 次</text>
+<text x="59" y="1504">12.07 – 12.13<tspan class="number" dx="24">6</tspan> 次</text>
+<text x="59" y="1554">12.14 – 12.20<tspan class="number" dx="24">28</tspan> 次</text></g></g>
+</g>
+</svg>
