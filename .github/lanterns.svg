@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="800" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">
+<title id="title">一日一灯 · 最近 24 周的 GitHub 贡献</title>
+<desc id="desc">PERIOD，共 TOTAL 次贡献，活跃 ACTIVE 天。每个有贡献的日子对应一盏天灯。越活跃的日子，灯越近、越亮。</desc>
+<style>
+  text { font:600 28px "Songti SC","Noto Serif CJK SC",SimSun,serif;fill:#fff4da;letter-spacing:1px }
+  .number { font:600 36px "Avenir Next","Segoe UI",system-ui,sans-serif;fill:#fff0be;letter-spacing:.4px }
+  .rise { animation:rise 16s linear var(--phase) infinite }
+  .sway { animation:sway 4s ease-in-out var(--phase) infinite }
+  .breathe { animation:glow 2s ease-in-out infinite }
+  .drift { animation:drift 16s ease-in-out infinite }
+  .boat { animation:rock 4s ease-in-out infinite }
+  .scarf { transform-origin:-27px -21px;animation:breeze 2s ease-in-out infinite }
+  .water { animation:water 4s ease-in-out infinite }
+  .mirror { animation:reflect 16s linear var(--phase) infinite }
+  .star { animation:glow 4s ease-in-out infinite }
+  .meteor { animation:meteor 8s linear infinite }
+  .petal { animation:fall 8s linear var(--delay) infinite }
+  .flutter { animation:flutter 2s ease-in-out var(--delay) infinite }
+  @keyframes rise {
+    0% { transform:translate(0,0) scale(.42);opacity:0 }
+    13% { opacity:1 }
+    80% { opacity:1 }
+    100% { transform:translate(var(--wind),var(--lift)) scale(1.26);opacity:0 }
+  }
+  @keyframes reflect {
+    0%,98%,100% { transform:translate(0,0);opacity:0 }
+    14% { opacity:.6 }
+    63% { opacity:.38 }
+    97% { transform:translate(var(--wind),18px);opacity:0 }
+  }
+  @keyframes sway {
+    0%,100% { transform:translateX(-7px) rotate(-6deg);opacity:.95 }
+    50% { transform:translateX(7px) rotate(5deg);opacity:1 }
+  }
+  @keyframes glow { 0%,100% { opacity:.3 } 50% { opacity:1 } }
+  @keyframes drift { 0%,100% { transform:translateX(43px) } 50% { transform:translateX(-43px) } }
+  @keyframes rock { 0%,100% { transform:translateY(.9px) rotate(-1deg) } 50% { transform:translateY(-1px) rotate(1deg) } }
+  @keyframes breeze { 0%,100% { transform:skewY(-7deg) } 50% { transform:skewY(7deg) } }
+  @keyframes water { 0%,100% { opacity:.04;transform:translateX(-4px) } 50% { opacity:.93;transform:translateX(4px) } }
+  @keyframes meteor { 0% {transform:translate(140px,-64px);opacity:0} 5% {opacity:.9} 24%,100% {transform:translate(-206px,94px);opacity:0} }
+  @keyframes fall {
+    0% { transform:translate(0,0);opacity:0 }
+    10%,78% { opacity:1 }
+    100% { transform:translate(var(--dx),var(--dy));opacity:0 }
+  }
+  @keyframes flutter {
+    0%,100% { transform:translateX(-14px) rotate(-37deg) scaleY(.87) }
+    45% { transform:translateX(15px) rotate(53deg) scaleY(.38) }
+    70% { transform:translateX(2px) rotate(18deg) scaleY(-.72) }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    * { animation-play-state:paused !important }
+    .meteor { display:none }
+  }
+</style>
+<defs>
+  <clipPath id="frame"><rect width="960" height="400" rx="10"/></clipPath>
+  <radialGradient id="halo">
+    <stop stop-color="#fffdac"/><stop offset=".24" stop-color="#ffba3e" stop-opacity=".86"/>
+    <stop offset=".46" stop-color="#ff8736" stop-opacity=".35"/><stop offset=".76" stop-color="#ff501c" stop-opacity=".105"/>
+    <stop offset="1" stop-color="#ff3923" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="paper" cx=".48" cy=".89" r=".93">
+    <stop stop-color="#fffee5"/><stop offset=".22" stop-color="#fff391"/><stop offset=".47" stop-color="#ffbf40"/>
+    <stop offset=".77" stop-color="#fe742d"/><stop offset=".96" stop-color="#eb4223"/><stop offset="1" stop-color="#aa2a24"/>
+  </radialGradient>
+  <radialGradient id="fire"><stop stop-color="#ffffea"/><stop offset=".35" stop-color="#ffec6a" stop-opacity=".82"/><stop offset="1" stop-color="#ffb02b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="streak"><stop stop-color="#fdf9d4"/><stop offset="1" stop-color="#bdf5ff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#020d31" stop-opacity="0"/><stop offset="1" stop-color="#000b2c" stop-opacity=".76"/></linearGradient>
+  <linearGradient id="blossom" x2=".1" y2="1"><stop stop-color="#ffebe0"/><stop offset=".6" stop-color="#ffb0bc"/><stop offset="1" stop-color="#f06791"/></linearGradient>
+  <g id="lantern">
+    <circle r="49" fill="url(#halo)" opacity=".76"/>
+    <path d="M-13-11Q-13-17-8-18Q0-20 9-18Q14-16 13-9L9 14Q0 18-9 14Z" fill="url(#paper)" stroke="#ffb84e" stroke-width=".62"/>
+    <path d="M-12-13Q-9-14-7-15L-5 14-9 13ZM9-15L12-13Q12-1 9 13L7 14Z" fill="#ed3918" opacity=".36"/>
+    <path d="M-11-16Q0-19 11-16M-6-16L-5 13M6-16L5 13M-12-6Q-4-4 1-6L12-8" stroke="#ffdd6b" opacity=".6" fill="none" stroke-width=".54"/>
+    <ellipse cy="14.5" rx="9" ry="2.6" fill="#f06720" stroke="#ffe687" stroke-width="1"/>
+    <path d="M-8 14L8 15M-6 16L6 13" stroke="#ffd25d" stroke-width=".7"/>
+    <ellipse cy="10" rx="17" ry="19" fill="url(#fire)" opacity=".8"/>
+    <path d="M0 7Q-1 11-2 12Q-3 16 0 16C5 16 1 9 0 7Z" fill="#fffde2"/>
+  </g>
+  <g id="glitter">
+    <ellipse rx="24" ry="11" fill="url(#halo)"/>
+    <path d="M-9-6H3M-6-3H4M-12 1H6M-1 4H9M-5 7H5M-1 10H2" stroke="#ffe783" stroke-linecap="round" stroke-width="1.6" fill="none"/>
+  </g>
+  <path id="petal" d="M-6 0Q-4-5 3-3L4-1 6-2Q6 3 0 3Q-5 3-6 0" fill="url(#blossom)"/>
+  <path id="glint" d="M0-5Q.6-.4 4 0Q.6.4 0 5Q-.6.4-4 0Q-.6-.4 0-5" fill="#fff6d7"/>
+  <g id="comet"><path d="M0 0L110-52 12-4Z" fill="url(#streak)"/><circle r="1.3" fill="#fff6d7"/></g>
+</defs>
+<g clip-path="url(#frame)">
+  <image width="960" height="400" xlink:href="data:image/jpeg;base64,BACKGROUND"/>
+  <g class="star" style="animation-delay:-0s"><path stroke="#b9dafe" stroke-linecap="round" stroke-width="0.7" opacity=".7" d="M18 112h.14M34 82h.14M429 40h.14M190 142h.14M151 85h.14M276 125h.14M704 20h.14M256 170h.14M533 6h.14M69 21h.14M559 87h.14M380 28h.14M384 31h.14M650 124h.14M59 115h.14M232 104h.14M365 80h.14M716 45h.14M121 80h.14M724 70h.14M177 46h.14M709 0h.14M193 69h.14M12 10h.14M445 171h.14M98 33h.14M178 60h.14M382 14h.14M611 101h.14M628 81h.14M431 13h.14M760 82h.14M145 12h.14M24 178h.14M384 139h.14M163 43h.14M203 25h.14M83 112h.14"/><use xlink:href="#glint" x="204" y="125"/><use xlink:href="#glint" x="412" y="121"/><use xlink:href="#glint" x="52" y="64"/></g>
+  <g class="star" style="animation-delay:-1s"><path stroke="#b9dafe" stroke-linecap="round" stroke-width="0.9" opacity=".7" d="M509 146h.14M469 62h.14M292 75h.14M231 23h.14M688 128h.14M518 77h.14M141 160h.14M621 162h.14M736 16h.14M582 84h.14M745 14h.14M109 30h.14M405 60h.14M633 24h.14M213 13h.14M648 0h.14M595 84h.14M55 158h.14M32 24h.14M611 60h.14M297 117h.14M93 117h.14M473 160h.14M156 155h.14M214 165h.14M419 90h.14M459 84h.14M144 126h.14M684 98h.14M30 55h.14M564 112h.14M569 56h.14M685 10h.14M119 2h.14M317 22h.14M364 24h.14M192 90h.14M465 54h.14"/><use xlink:href="#glint" x="545" y="101"/><use xlink:href="#glint" x="568" y="37"/><use xlink:href="#glint" x="422" y="28"/></g>
+  <g class="star" style="animation-delay:-2s"><path stroke="#b9dafe" stroke-linecap="round" stroke-width="1.2" opacity=".7" d="M622 24h.14M716 73h.14M484 30h.14M474 5h.14M385 105h.14M328 70h.14M53 153h.14M206 8h.14M8 109h.14M762 11h.14M498 115h.14M94 161h.14M683 66h.14M39 96h.14M177 171h.14M604 137h.14M596 62h.14M79 33h.14M390 156h.14M585 36h.14M362 79h.14M109 16h.14M572 157h.14M94 98h.14M245 8h.14M608 170h.14M194 59h.14M436 122h.14M212 20h.14M153 3h.14M9 48h.14M639 134h.14M463 3h.14M162 122h.14M427 104h.14M449 110h.14M470 2h.14M185 151h.14"/><use xlink:href="#glint" x="82" y="55"/><use xlink:href="#glint" x="286" y="133"/><use xlink:href="#glint" x="721" y="8"/></g>
+  <g class="star" style="animation-delay:-3s"><path stroke="#b9dafe" stroke-linecap="round" stroke-width="1.4" opacity=".7" d="M179 127h.14M327 15h.14M659 120h.14M452 79h.14M19 63h.14M158 13h.14M359 178h.14M704 144h.14M717 140h.14M256 79h.14M273 50h.14M551 0h.14M198 135h.14M184 96h.14M374 1h.14M451 67h.14M228 12h.14M90 53h.14M312 73h.14M680 118h.14M79 17h.14M123 95h.14M573 108h.14M185 164h.14M126 9h.14M577 101h.14M384 94h.14M183 110h.14M458 95h.14M504 53h.14M408 125h.14M368 83h.14M647 123h.14M568 50h.14M654 42h.14M559 5h.14M51 69h.14M399 154h.14"/><use xlink:href="#glint" x="45" y="16"/><use xlink:href="#glint" x="450" y="58"/><use xlink:href="#glint" x="468" y="133"/></g>
+  <g class="meteor" style="animation-delay:-.67s"><use xlink:href="#comet" x="578" y="62"/></g>
+  <g class="meteor" style="animation-delay:-5s"><use xlink:href="#comet" transform="translate(250 49) scale(.75)"/></g>
+  <g id="sky"><!-- lights --></g>
+  <g class="water" style="animation-delay:-0s" fill="none" stroke-linecap="round"><path stroke="#ffd889" stroke-width="1.25" d="M23 330h5M28 316h11M22 347h5M71 320h12M64 333h10M61 314h3M138 337h8M118 335h3M132 334h12M262 324h4M258 323h9M264 319h9M320 345h8M319 319h10M318 327h9M359 316h12M368 335h14M377 327h8M463 331h12M450 328h4M453 321h12M518 314h13M525 343h5M534 345h9M645 314h13M639 314h6M655 314h8M714 338h13M709 347h11M695 334h10M759 354h7M762 367h9M762 345h14M796 345h8M787 359h13M808 368h5M852 383h11M845 349h14M838 355h7M878 361h6M883 338h12M872 351h4M916 341h7M929 342h5M932 352h9"/><path stroke="#87b8ff" opacity=".42" stroke-width="1" d="M702 392h9M126 339h18M892 387h5M27 386h19M838 352h14M691 357h19M550 384h12M946 358h12M946 382h9M825 347h5M589 380h17M662 387h19M678 398h15M602 365h18M339 340h5M104 340h6M827 367h18M862 348h16M439 356h5M297 339h7M542 394h13M29 395h16M429 381h11M947 358h19M16 347h14M419 341h11M219 346h13M746 351h11M296 398h9M529 359h16M293 370h9M623 360h9M555 341h13M527 397h13M277 357h18M391 350h19M188 354h8M525 341h18M435 393h6M914 367h17M730 379h13M27 345h15"/></g>
+  <g class="water" style="animation-delay:-1s" fill="none" stroke-linecap="round"><path stroke="#ffd889" stroke-width="1.25" d="M27 337h10M19 318h13M20 340h4M60 324h13M63 345h13M53 324h5M120 319h9M115 318h5M123 317h6M245 314h14M257 328h12M253 317h7M311 325h11M326 331h7M319 343h5M364 324h4M364 321h8M368 337h3M464 315h5M443 346h7M458 340h8M529 328h7M519 339h4M526 314h14M641 322h5M643 347h5M648 327h8M697 360h12M700 355h8M700 334h13M750 334h12M772 339h11M769 336h4M800 356h6M791 340h11M792 346h8M851 390h9M845 371h11M832 339h6M875 335h5M870 358h3M882 371h6M923 368h5M915 374h7M922 336h6"/><path stroke="#87b8ff" opacity=".42" stroke-width="1" d="M863 374h13M805 381h15M40 393h10M695 371h11M705 387h8M96 386h10M64 355h17M714 382h12M913 352h6M460 390h19M44 344h10M799 372h16M208 351h6M556 347h12M778 359h13M262 340h5M907 384h9M680 351h11M907 360h15M465 379h7M151 356h19M516 358h13M62 353h6M639 338h17M235 374h16M282 351h12M841 376h12M842 344h8M333 386h15M930 388h17M196 355h19M209 385h6M629 365h17M230 339h13M788 386h19M803 383h6M185 345h11M627 393h12M575 345h5M434 370h5M845 338h15M486 340h7"/></g>
+  <g class="water" style="animation-delay:-2s" fill="none" stroke-linecap="round"><path stroke="#ffd889" stroke-width="1.25" d="M13 320h7M11 322h4M26 328h12M70 331h12M57 331h7M57 344h10M120 336h12M138 319h8M125 345h3M248 347h8M260 324h5M261 337h10M333 331h5M313 319h7M312 337h6M369 329h14M360 328h4M366 349h9M454 319h4M443 316h3M454 317h9M533 316h11M535 321h7M524 324h11M645 346h12M646 315h14M650 327h11M707 354h14M709 362h8M709 352h4M765 335h11M764 360h5M753 333h12M807 334h7M788 336h4M786 347h6M836 381h4M839 349h8M841 348h12M872 338h7M891 339h10M890 336h3M926 351h6M928 333h4M930 344h9"/><path stroke="#87b8ff" opacity=".42" stroke-width="1" d="M594 352h19M948 396h6M821 382h5M910 371h15M533 390h9M645 383h12M26 365h5M56 378h12M719 341h8M545 345h16M814 345h6M957 382h15M3 390h11M691 353h8M647 349h17M395 349h10M361 354h15M289 375h19M32 375h19M287 392h16M716 367h14M682 390h16M283 392h12M897 346h15M932 368h16M98 393h6M770 394h17M770 373h13M644 389h10M359 358h13M365 374h12M775 363h14M394 360h17M317 344h15M416 348h18M234 357h7M317 393h16M387 398h13M835 356h18M558 359h10M938 396h5M40 340h13"/></g>
+  <g class="water" style="animation-delay:-3s" fill="none" stroke-linecap="round"><path stroke="#ffd889" stroke-width="1.25" d="M13 331h4M20 317h9M27 348h8M67 323h3M61 315h7M58 320h9M135 324h6M128 324h4M121 318h4M248 326h5M268 333h14M247 349h11M334 328h9M331 339h9M327 348h11M372 350h8M357 315h7M357 317h12M460 339h13M448 344h13M455 315h5M530 338h13M533 325h4M529 317h10M646 342h4M636 323h14M647 318h12M708 358h9M698 349h6M706 352h3M771 353h3M762 345h12M753 339h9M798 365h5M787 334h8M799 362h3M849 357h13M853 365h9M838 343h6M878 341h12M883 357h4M882 388h3M921 350h6M923 377h12M930 369h3"/><path stroke="#87b8ff" opacity=".42" stroke-width="1" d="M532 358h15M54 361h18M511 370h11M669 363h5M543 358h13M474 384h19M313 368h6M831 395h10M510 342h18M678 380h16M43 398h9M39 398h17M296 398h9M325 374h5M267 385h7M93 374h17M957 358h18M584 381h5M291 395h9M36 359h15M30 344h12M779 398h7M249 387h9M836 356h5M766 341h15M63 356h6M535 347h11M78 395h11M883 349h13M346 345h15M671 361h6M915 381h15M130 372h13M373 381h13M461 346h17M116 377h11M540 376h8M63 370h11M716 342h7M824 388h6M543 354h19M693 356h13"/></g>
+  <!-- lantern light -->
+  <rect y="320" width="960" height="80" fill="url(#shade)"/>
+  <g transform="translate(665 362) scale(1.14)">
+    <g class="drift">
+      <path d="M-64 0Q-25 4 68 0L56 3 25 5 56 7 48 9-24 8-43 6-12 5Z" fill="#061743" opacity=".69"/>
+      <path class="water" d="M-75 1h46m7 8h53m4-4h31m-46 8h30M-48 12h26" stroke="#9edfff" fill="none" opacity=".5"/>
+      <path class="water" style="animation-delay:-1.7s" d="M-1 5h18M-3 8h12M2 12h7M7 15h9" fill="none" stroke="#ffd977" stroke-width="2"/>
+      <path d="M-59 2Q-41 8-22 4L-10 9 0 6 44 8 58 3 28 4Z M-34 9L-2 10 11 13-21 12Z" fill="#122049" opacity=".74"/>
+      <g class="boat">
+        <path d="M-61-13Q-39-7 42-10L60-15Q55-9 43-2Q-8 4-46-2Q-55-6-61-13Z" fill="#050f30"/>
+        <path d="M-49-8L-33-7M-26-7H-14M-22-4H28M30-7L49-10" stroke="#344171" stroke-width=".9"/>
+        <path d="M-60-13Q-38-5 36-10L57-15M-55-9Q-30-2 40-7" fill="none" stroke="#c37143" stroke-width="1.1"/>
+        <path d="M-9-9Q-9-34 4-35L32-34Q44-34 44-10Z" fill="#101536" stroke="#23192b" stroke-width="1"/>
+        <path d="M-5-10Q-5-32 4-32Q14-31 14-10Z" fill="#ffa952"/>
+        <path d="M-4-11Q-4-29 4-30Q11-29 11-11Z" fill="url(#fire)"/>
+        <path d="M5-34Q17-34 17-10M16-34Q27-34 27-10M26-34Q37-34 37-10" fill="none" stroke="#45527b" stroke-width=".92"/>
+        <path d="M-9-17Q-4-41 11-32H34M39-30L43-20" stroke="#bf865e" fill="none"/>
+        <path d="M-8-16H14M4-32V-9M-9-23H15" fill="none" stroke="#451c1b" stroke-width="1.3"/>
+        <ellipse class="breathe" cx="1" cy="-17" rx="22" ry="21" fill="url(#halo)"/>
+        <path d="M16-14H40M16-18H42M14-23H40M13-27H37M11-31H34" fill="none" stroke="#415279" stroke-width=".65"/>
+        <path d="M-9-10L-11-32H-18" stroke="#211823" fill="none" stroke-width="1.4"/>
+        <path d="M-16-32V-27" stroke="#35222a"/>
+        <circle cx="-16" cy="-25" r="12" fill="url(#halo)"/>
+        <rect x="-18.5" y="-28.5" width="5" height="7" fill="#ffcb69" rx="2"/>
+        <g transform="translate(4 1) scale(1.14)">
+        <path d="M-37-10L-36-17Q-37-20-35-23L-36-30-31-27-27-28-24-32-23-25Q-20-21-26-18L-26-10Z" fill="#040b22" stroke="#ad7075" stroke-width=".64"/>
+        <path d="M-34-11Q-43-18-46-12T-53-14" fill="none" stroke="#080e23" stroke-width="3" stroke-linecap="round"/>
+        <path class="scarf" d="M-26-21Q-38-24-43-28T-59-26Q-50-29-45-25T-26-18Z" fill="#f3443c"/>
+        <path d="M-36-21Q-32-18-25-21" stroke="#ff6540" stroke-width="2.5" fill="none"/>
+        <circle cx="-25" cy="-24" r="1" fill="#ffd598"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(970 14)" style="--dx:-203px;--dy:284px;--delay:-0.00s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(1.14)"/></g></g></g>
+  <g transform="translate(996 40)" style="--dx:-118px;--dy:309px;--delay:-4.94s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.96)"/></g></g></g>
+  <g transform="translate(827 14)" style="--dx:-121px;--dy:305px;--delay:-1.89s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.49)"/></g></g></g>
+  <g transform="translate(822 40)" style="--dx:-130px;--dy:211px;--delay:-6.83s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(1.15)"/></g></g></g>
+  <g transform="translate(899 14)" style="--dx:-146px;--dy:229px;--delay:-3.78s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.45)"/></g></g></g>
+  <g transform="translate(861 40)" style="--dx:-211px;--dy:302px;--delay:-0.72s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(1.02)"/></g></g></g>
+  <g transform="translate(869 14)" style="--dx:-183px;--dy:268px;--delay:-5.66s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(1.02)"/></g></g></g>
+  <g transform="translate(831 40)" style="--dx:-183px;--dy:305px;--delay:-2.61s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.68)"/></g></g></g>
+  <g transform="translate(916 14)" style="--dx:-160px;--dy:212px;--delay:-7.55s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.93)"/></g></g></g>
+  <g transform="translate(856 40)" style="--dx:-124px;--dy:284px;--delay:-4.50s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.90)"/></g></g></g>
+  <g transform="translate(911 14)" style="--dx:-244px;--dy:320px;--delay:-1.44s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.65)"/></g></g></g>
+  <g transform="translate(913 40)" style="--dx:-169px;--dy:330px;--delay:-6.38s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(1.11)"/></g></g></g>
+  <g transform="translate(972 14)" style="--dx:-185px;--dy:338px;--delay:-3.33s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.92)"/></g></g></g>
+  <g transform="translate(794 40)" style="--dx:-204px;--dy:247px;--delay:-0.27s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.85)"/></g></g></g>
+  <g transform="translate(826 14)" style="--dx:-91px;--dy:277px;--delay:-5.22s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.56)"/></g></g></g>
+  <g transform="translate(905 40)" style="--dx:-238px;--dy:267px;--delay:-2.16s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.96)"/></g></g></g>
+  <text x="33" y="379"><tspan class="number">TOTAL</tspan> 次贡献<tspan fill="#ffd1a0" dx="15" dy="-2">·</tspan><tspan dx="15" dy="2">活跃 </tspan><tspan class="number">ACTIVE</tspan> 天</text>
+</g>
+</svg>
