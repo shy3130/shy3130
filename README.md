@@ -81,11 +81,9 @@
   在 DeepSeek Harness 状态栏查看剩余额度和重置时间。
 </p>
 
-## 我的 GitHub 周 K 线
+## 3130 号车库
 
-<img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/weekly-k.svg" alt="shy3130 最近 24 周的 GitHub 贡献周 K 线与项目版本。每周一根 K 线，黄线表示日均贡献，底部柱子表示每周总数。" />
-
-这张图的灵感来自 tick-stock-panel。我把最近 24 周每天的贡献次数当作价格，周一开盘、周日收盘，本周算到今天。黄线是日均贡献，底下的柱子是每周总数。
+<img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/garage.svg" alt="黑猫在车库里检修 3130 号机车。屏幕轮播 Sessora 等五个项目的最新版本，下方显示我最近 24 周的 GitHub 贡献总数和活跃天数。" />
 
 <p align="center">
   <a href="https://github.com/shy3130?tab=repositories">全部仓库</a>　·　<a href="#start-of-content">回到顶部</a>
