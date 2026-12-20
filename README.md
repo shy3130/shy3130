@@ -83,7 +83,7 @@
 
 ## GitHub Contributions
 
-右上角的 **HI** 表示近 24 周的 GitHub 贡献总数。
+右上角 **HI** = 近 24 周的 GitHub 贡献总数。
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shy3130/shy3130/refs/heads/output/arcade-still.svg" />
