@@ -1,4 +1,4 @@
-<a id="top" href="#work">
+<a href="#user-content-work">
   <img width="100%" src="assets/nightfall.svg" alt="wshy · A 股量化与 AI 开发工具，点击查看作品" />
 </a>
 
@@ -89,5 +89,5 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/shy3130?tab=repositories">全部仓库</a>　·　<a href="https://afdian.com/a/shy3130">爱发电</a>　·　<a href="#top">回到顶部</a>
+  <a href="https://github.com/shy3130?tab=repositories">全部仓库</a>　·　<a href="https://afdian.com/a/shy3130">爱发电</a>　·　<a href="#start-of-content">回到顶部</a>
 </p>
