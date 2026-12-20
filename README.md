@@ -83,7 +83,7 @@
 
 ## GitHub Contributions
 
-我攒了 24 周的贡献，黑猫 24 秒就打完了。每架敌机对应一天，飘出来的数字是那天的贡献数，满 50 次就换重炮。
+右上角是我最近 24 周的贡献总数。
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shy3130/shy3130/refs/heads/output/arcade-still.svg" />
