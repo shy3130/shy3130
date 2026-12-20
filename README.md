@@ -81,9 +81,11 @@
   在 DeepSeek Harness 状态栏查看剩余额度和重置时间。
 </p>
 
-## 3130 号车库
+## 鲸背上的 24 周
 
-<img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/garage.svg" alt="黑猫在车库里检修 3130 号机车。屏幕轮播 Sessora 等五个项目的最新版本，下方显示我最近 24 周的 GitHub 贡献总数和活跃天数。" />
+从鲸尾到鲸头，每列是一周，每颗星代表一天。当天的 GitHub 贡献越多，星光越亮。
+
+<img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/whale.svg" alt="一头蓝鲸游过夜空，鲸背上的星点记录我最近 24 周的 GitHub 贡献。左上角显示贡献总数和活跃天数，海面上显示星光扫过那一周的日期和贡献次数。" />
 
 <p align="center">
   <a href="https://github.com/shy3130?tab=repositories">全部仓库</a>　·　<a href="#start-of-content">回到顶部</a>
