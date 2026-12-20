@@ -36,11 +36,13 @@ jobs:
           }' \
             --jq '{days: [.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[]]}' \
             | node .github/lanterns.mjs > dist/lanterns.svg
+          # Some browsers don't pass the page's motion preference to embedded SVGs.
+          sed 's/@media (prefers-reduced-motion:reduce)/@media all/' dist/lanterns.svg > dist/lanterns-still.svg
 
       - name: Update the image on the output branch
         working-directory: dist
         run: |
-          git add lanterns.svg
+          git add lanterns.svg lanterns-still.svg
           git diff --cached --quiet && exit 0
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "更新近 24 周的天灯和贡献记录"
           git push origin HEAD:output
