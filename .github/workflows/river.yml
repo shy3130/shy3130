@@ -1,0 +1,45 @@
+name: 江畔末班车
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/river.svg, .github/skyline.mjs, .github/workflows/river.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+        with:
+          ref: output
+          path: dist
+
+      - name: Draw the last 24 weeks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -f query='query {
+            user(login: "shy3130") {
+              contributionsCollection {
+                contributionCalendar { weeks { contributionDays { date contributionCount } } }
+              }
+            }
+          }' --jq '[.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[]]' \
+            | node .github/skyline.mjs > dist/last-train.svg
+
+      - name: Update the image on the output branch
+        working-directory: dist
+        run: |
+          git add last-train.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "刷新江畔末班车"
+          git push origin HEAD:output
