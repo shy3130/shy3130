@@ -1,4 +1,4 @@
-name: 江畔末班车
+name: GitHub 周 K 线
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/river.svg, .github/skyline.mjs, .github/workflows/river.yml]
+    paths: [.github/weekly.svg, .github/weekly.mjs, .github/workflows/weekly.yml]
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ jobs:
           ref: output
           path: dist
 
-      - name: Draw the last 24 weeks
+      - name: Draw the weekly chart and release ticker
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -32,14 +32,20 @@ jobs:
               contributionsCollection {
                 contributionCalendar { weeks { contributionDays { date contributionCount } } }
               }
+              repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER) {
+                nodes { name latestRelease { tagName } }
+              }
             }
-          }' --jq '[.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[]]' \
-            | node .github/skyline.mjs > dist/last-train.svg
+          }' \
+            --jq '.data.user | {
+              days: [.contributionsCollection.contributionCalendar.weeks[].contributionDays[]],
+              releases: (.repositories.nodes | map({key: .name, value: .latestRelease.tagName}) | from_entries)
+            }' | node .github/weekly.mjs > dist/weekly-k.svg
 
       - name: Update the image on the output branch
         working-directory: dist
         run: |
-          git add last-train.svg
+          git add weekly-k.svg
           git diff --cached --quiet && exit 0
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "刷新江畔末班车"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "刷新 GitHub 周 K 线"
           git push origin HEAD:output
