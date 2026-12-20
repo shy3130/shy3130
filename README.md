@@ -1,5 +1,5 @@
 <a href="#user-content-work">
-  <img width="100%" src="assets/nightfall.svg?v=2" alt="wshy · A 股量化与 AI 开发工具。红围巾黑猫骑着 3130 号机车穿过霓虹夜景，点击查看作品。" />
+  <img width="100%" src="assets/nightfall.svg?v=3" alt="wshy · A 股量化与 AI 开发工具。红围巾黑猫骑着 3130 号机车穿过霓虹夜景，点击查看作品。" />
 </a>
 
 ## 💜 支持与赞助
