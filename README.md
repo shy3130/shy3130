@@ -57,6 +57,11 @@
   <a href="https://github.com/shy3130/tick-stock-panel/releases"><img src="https://img.shields.io/github/v/release/shy3130/tick-stock-panel?style=flat-square&amp;label=Release&amp;labelColor=302660&amp;color=78e4d6" align="absmiddle" alt="最新版本" /></a>
 </p>
 
+<p>
+  <a href="https://github.com/Tivelo/tivelo-backtest"><img align="left" src="assets/tivelo-backtest.svg" width="44" height="44" alt="" /><strong>Tivelo Backtest</strong></a><br />
+  从 tick-stock-panel 拆出的独立回测引擎。用 Python 传入历史行情和交易信号，由 Rust 模拟成交。
+</p>
+
 <sub>仅供量化学习与研究。项目不提供投资建议、AI 荐股或涨停预测。</sub>
 
 ## AI 开发工具

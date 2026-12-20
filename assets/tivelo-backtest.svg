@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24" role="img" aria-label="Tivelo Backtest">
+<title>Tivelo Backtest</title>
+<g shape-rendering="crispEdges">
+  <path fill="#23194a" d="M3 3h18v1h2v15h-2v1H3v-1H1V4h2Z"/>
+  <path fill="#7460bd" d="M3 4h18v1h1v13h-1v1H3v-1H2V5h1Z"/>
+  <path fill="#b8acff" d="M3 4h18v1h1v11H2V5h1Z"/>
+  <path fill="#272765" d="M3 5h18v11H3Z"/>
+  <path fill="#494282" d="M3 9h18v1H3ZM3 13h18v1H3Z"/>
+  <path fill="#68e7d4" d="M6 7h1v7H6ZM5 8h3v4H5ZM14 6h1v7h-1ZM13 7h3v4h-3Z"/>
+  <path fill="#ff8292" d="M10 9h1v6h-1ZM9 10h3v4H9ZM18 6h1v4h-1ZM17 7h3v2h-3Z"/>
+  <path fill="#23194a" d="M9 16h2v-2h2v-2h3v3h2v-2h2v-1h2v10h-3v-1h-2v-1h-1v2h-3v-2h-2v-2H9Z"/>
+  <path fill="#ffb25d" d="M11 16h2v-2h2v6h-2v-2h-2ZM17 16h2v-2h2v6h-2v-2h-2Z"/>
+  <path fill="#fff1af" d="M13 14h2v2h-2ZM19 14h2v2h-2Z"/>
+</g>
+</svg>
