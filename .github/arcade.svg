@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2160" height="960" viewBox="0 0 1080 480" role="img" aria-labelledby="title desc">
+<title id="title">3130 号战机 · GitHub 贡献街机</title>
+<desc id="desc">PERIOD，共 TOTAL 次贡献，活跃 ACTIVE 天。每波代表一周，每架敌机代表一个活跃日，击落时按当天的贡献数计分。</desc>
+<style>
+  /* One second per week. The end of each enemy's approach is its impact time. */
+  .player, .enemy, .shot, .charge, .burst, .flash, .points, .score, .wave, .meter {
+    animation: 24s linear var(--clock) infinite;
+  }
+  .player { animation-name: flight }
+  .enemy { animation-name: approach }
+  .charge { animation-name: charge }
+  .shot { animation-name: fire }
+  .flash { animation-name: hit }
+  .burst { animation-name: debris }
+  .points { animation-name: reward }
+  .score { animation-name: count; animation-timing-function:step-end }
+  .wave { animation-name: waves; animation-timing-function:steps(24) }
+  .meter { animation-name: progress; animation-timing-function:steps(24) }
+  .engine { animation: thrust .24s ease-in-out infinite alternate }
+  .band { animation: flutter .4s ease-in-out infinite alternate; transform-origin: -10px -19px }
+  .glint { animation: shimmer 2s ease-in-out infinite alternate }
+  .scroll { animation: drift var(--speed) linear infinite }
+  .bob { animation: hover 1.5s ease-in-out var(--clock) infinite }
+  .points text { font: 1000 29px Menlo,Consolas,monospace; fill:#fff9a4; stroke:#18072d; stroke-width:5; paint-order:stroke }
+  .points .bonus { fill:#ffea48; font-size:35px; stroke:#4c0b31 }
+  @keyframes approach {
+    0%,74.99% { visibility:hidden }
+    75% { visibility:visible; transform:translateX(636px) }
+    100% { visibility:visible; transform:translateX(0) }
+  }
+  @keyframes charge {
+    0%,97.9% { visibility:hidden }
+    98% { visibility:visible; opacity:0; transform:scale(.12) rotate(-110deg) }
+    98.9% { opacity:1; transform:scale(1) rotate(0deg) }
+    99.23% { visibility:visible; opacity:0; transform:scale(1.43) rotate(36deg) }
+    99.24%,100% { visibility:hidden; opacity:0 }
+  }
+  @keyframes fire {
+    0%,98.99% { visibility:hidden }
+    99% { visibility:visible; transform:translateX(var(--from)) scaleX(.12) }
+    100% { visibility:visible; transform:translateX(0) scaleX(1) }
+  }
+  @keyframes hit {
+    0% { visibility:visible; transform:scale(.32) }
+    .25% { transform:scale(.9); opacity:1 }
+    1.1% { visibility:visible; transform:scale(1.3); opacity:0 }
+    1.11%,100% { visibility:hidden; opacity:0 }
+  }
+  @keyframes debris {
+    0% { visibility:visible; transform:scale(.12) }
+    .45% { transform:scale(.75); opacity:1 }
+    1.75% { visibility:visible; transform:scale(1.35); opacity:0 }
+    1.76%,100% { visibility:hidden; opacity:0 }
+  }
+  @keyframes reward {
+    0% { visibility:visible; transform:translate(-6px,3px) scale(.6) }
+    .4% { transform:translate(-20px,-12px) scale(1) }
+    1.35% { opacity:1 }
+    2.3% { visibility:visible; opacity:0; transform:translate(-44px,-43px) }
+    2.31%,100% { visibility:hidden; opacity:0 }
+  }
+  @keyframes hover { 0%,50%,100% { transform:translateY(0) } 25% { transform:translateY(6px) } 75% { transform:translateY(-6px) } }
+  @keyframes waves { to { transform:translateY(-1152px) } }
+  @keyframes progress { to { transform:translateX(624px) } }
+  @keyframes thrust { from { transform:scaleX(.81) } to { transform:scaleX(1.12) } }
+  @keyframes flutter { from { transform:skewY(4deg) } to { transform:skewY(-5deg) } }
+  @keyframes shimmer { from { opacity:.28 } to { opacity:1 } }
+  @keyframes drift { to { transform:translateX(-1080px) } }
+  /* timeline */
+  @media (prefers-reduced-motion:reduce) {
+    * { animation-play-state:paused !important }
+  }
+</style>
+<defs>
+  <clipPath id="frame"><rect width="1080" height="480" rx="14"/></clipPath>
+  <clipPath id="counter"><rect x="-6" y="-6" width="218" height="43"/></clipPath>
+  <clipPath id="stage"><rect x="-5" y="-6" width="59" height="40"/></clipPath>
+  <linearGradient id="edges" x2="0" y2="1"><stop stop-color="#040322" stop-opacity=".88"/><stop offset=".2" stop-color="#080323" stop-opacity=".1"/><stop offset=".8" stop-color="#070325" stop-opacity=".06"/><stop offset="1" stop-color="#030317" stop-opacity=".85"/></linearGradient>
+  <linearGradient id="exhaust">
+    <stop stop-color="#4131ff" stop-opacity="0"/><stop offset=".58" stop-color="#007cff" stop-opacity=".7"/><stop offset="1" stop-color="#69ffff"/>
+  </linearGradient>
+  <linearGradient id="hull" x2=".08" y2="1">
+    <stop stop-color="#fff6d2"/><stop offset=".3" stop-color="#fffcff"/><stop offset=".58" stop-color="#91c7ff"/><stop offset=".6" stop-color="#637aca"/><stop offset="1" stop-color="#29245a"/>
+  </linearGradient>
+  <linearGradient id="fire" x2="0" y2="1">
+    <stop stop-color="#fff9a7"/><stop offset=".24" stop-color="#ff824d"/><stop offset=".45" stop-color="#ff2458"/><stop offset="1" stop-color="#88104d"/>
+  </linearGradient>
+  <radialGradient id="blue"><stop stop-color="#fff"/><stop offset=".16" stop-color="#85fffe"/><stop offset=".43" stop-color="#188aff" stop-opacity=".64"/><stop offset="1" stop-color="#1622ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="heat"><stop stop-color="#fffcac"/><stop offset=".3" stop-color="#ffa92e" stop-opacity=".97"/><stop offset=".55" stop-color="#f3274d" stop-opacity=".5"/><stop offset="1" stop-color="#ff0842" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ice"><stop stop-color="#3ef" stop-opacity="0"/><stop offset=".73" stop-color="#27fffb"/><stop offset="1" stop-color="#d7ffff"/></linearGradient>
+  <linearGradient id="ion"><stop stop-color="#ff5b24" stop-opacity="0"/><stop offset=".7" stop-color="#ff4c24"/><stop offset="1" stop-color="#fff848"/></linearGradient>
+  <linearGradient id="visor" x2="0" y2="1"><stop offset="0" stop-color="#ffffec"/><stop offset="0.32" stop-color="#98fff1"/><stop offset="0.49" stop-color="#42e3fc"/><stop offset="0.74" stop-color="#2197dd"/><stop offset="1" stop-color="#4c3e98"/></linearGradient>
+  <!-- The rider from nightfall.svg, in the cockpit of 3130. -->
+  <g id="pilot" transform="translate(-50 -94) scale(1.78)">
+<path fill="#090924" d="M4 2h3l11 8 8 -2h10L46 1h3v17l4 5v9h-2v5h-4v4h-8v3H19l-9 -5 -5 -6v-7H2v-8h2Z"/>
+<path fill="#17173c" d="M6 5l12 8 12 -3 11 1 6 -8v14l4 8 -4 5 -29 8 -7 -5 -5 -10Z"/>
+<path fill="#342966" d="M5 4l14 8 6 -2h10l-16 5 -6 7 -5 3 1 -7Z"/>
+<path fill="#ff6867" d="M7 7l9 7 -7 2Z"/>
+<path fill="#b5396c" d="M40 11l6 -7v10Z"/>
+<path fill="#ffac68" d="M40 10l6 -7h2v2h-2l-4 6Z"/>
+<path fill="#ffc075" d="M4 2h3v1h-3ZM4 4h1v13h-1ZM7 4h3v1h-3ZM10 6h3v1h-3ZM13 8h3v1h-3ZM16 10h4v1h-4ZM21 9h5v1h-5ZM26 8h10v1h-10ZM48 2h1v15h-1ZM50 18h2v1h-2ZM51 20h2v1h-2Z"/>
+<path fill="#090924" d="M19 20l11 -2 21 -1 4 4v8l-7 5H24l-7 -7Z"/>
+<path fill="#3346a0" d="M20 21l14 -2H51l2 2v7l-7 4H26Z"/>
+<path fill="url(#visor)" d="M22 22l12 -2h18v7l-6 4H27Z"/>
+<path fill="#effff5" d="M27 22l5 -1h5l-8 9Z M42 20h3l-9 11h-3Z M47 20h1l-9 11h-1Z"/>
+<path fill="#218ee9" d="M44 30l5 -7h2v4l-3 3Z"/>
+<path fill="#bdfff0" d="M23 21h18v1h-18ZM35 20h17v1h-17ZM52 21h1v5h-1Z"/>
+<path fill="#6f67bd" d="M30 34h3v1h-3ZM32 36h4v1h-4ZM47 34h4v1h-4ZM46 36h3v1h-3Z"/>
+<path fill="#ffc392" d="M39 33h5l-2 2h-2Z"/>
+<path fill="#ffe4ac" d="M37 36h2v1h2v-2h1v2h3v-1h1v2h-3v1h-2v-1h-3Z"/>
+<path fill="#090924" d="M24 34h6v1h-6ZM27 37h4v1h-4ZM50 34h5v1h-5ZM49 37h4v1h-4Z"/>
+<path fill="#090924" d="M15 16H18V17H20V18H22V19H23V21H24V23H25V29H24V31H23V33H22V34H20V35H18V36H12V35H10V34H8V33H7V31H6V29H5V23H6V21H7V19H8V18H10V17H12V16Z"/><path fill="#7051b2" d="M15 18H18V19H20V20H21V21H22V23H23V29H22V31H21V32H20V33H18V34H12V33H10V32H9V31H8V29H7V23H8V21H9V20H10V19H12V18Z"/><path fill="#372164" d="M15 19H18V20H19V21H20V22H21V23H22V29H21V30H20V31H19V32H18V33H12V32H11V31H10V30H9V29H8V23H9V22H10V21H11V20H12V19Z"/><path fill="#fc5a79" d="M15 20H17V21H19V22H20V24H21V28H20V30H19V31H17V32H13V31H11V30H10V28H9V24H10V22H11V21H13V20Z"/><path fill="#1e1550" d="M15 21H17V22H19V24H20V28H19V30H17V31H13V30H11V28H10V24H11V22H13V21Z"/>
+<path fill="#ffb560" d="M16 21l-5 6h4l-1 4 5 -6h-4Z"/>
+<path fill="#ffc498" d="M9 20h3v1h-3ZM8 21h2v1h-2ZM7 22h1v7h-1ZM11 18h5v1h-5ZM16 18h4v1h-4Z"/>
+<path fill="#34214f" d="M13 13l11 -4 10 1 -9 1 -5 4 -2 4h-5Z"/>
+<path fill="#c179ae" d="M16 15l5 -5 7 -1 -7 3 -3 5Z"/>
+<path fill="#991446" d="M5 35l11 4 14 3h10l-2 4 -12 3 -14 -3 -8 -7Z"/>
+<path fill="#ff3652" d="M5 35l12 5 14 2h9l-14 5 -14 -3Z"/>
+<path fill="#ff9965" d="M8 37h6v1h-6ZM12 39h7v1h-7ZM16 41h9v1h-9ZM24 42h15v1h-15ZM18 44h6v1h-6Z"/>
+  </g>
+  <g id="jets">
+    <ellipse cx="-24" rx="64" ry="32" fill="url(#blue)"/>
+    <path fill="url(#exhaust)" d="M2-13L-97-6-81-4-208 0-87 5-115 8 1 13Z"/>
+    <path fill="#43ffff" d="M2-9L-45-6-36-4-137 0-66 2-71 5 1 9Z"/>
+    <path fill="#f2ffff" d="M4-6L-30-4-85 0-33 2-26 5 3 5Z"/>
+    <path fill="#9afaff" d="M-135-8h66v2h-66ZM-177 6h52v2h-52ZM-90 10h38v1h-38Z"/>
+  </g>
+  <!-- Scouts, fighters, and heavy drones. All face the approaching pilot. -->
+  <g id="scout">
+    <path fill="#102857" stroke="#070720" stroke-width="4" d="M-19-7L-8-16H6L18-10 23-14 17 1 22 12 6 9 0 15H-11L-19 8Z"/>
+    <path fill="#00dded" d="M-19-7L-8-16H6L18-10 23-14 15 0H-19Z"/>
+    <path fill="#c8ffff" d="M-18-8L-8-16H6L11-12H-5L-12-7Z"/>
+    <path fill="#1474cb" d="M-18 7L4 5 15 1 22 12 6 9 0 15H-9Z"/>
+    <path fill="#59ffeb" d="M-15 10L1 8-3 13H-10ZM10 3L16 5 19 9 11 7Z"/>
+    <path fill="#06122e" d="M-19-5L-9-8 10-4 4 6-14 8-19 5Z"/>
+    <path fill="#79ffee" d="M-15-2L1-3-4 3H-13Z"/>
+    <path fill="#fff" d="M-14-2H-6V1H-14Z"/>
+  </g>
+  <g id="wasp">
+    <path stroke="#080625" stroke-width="4" fill="#5821a7" d="M-23-2L-6-18 24-20 12-7 20 0 11 9 24 19-6 17Z"/>
+    <path fill="#b377ff" d="M-23-2L-6-18 24-20 11-7-4-7Z"/>
+    <path fill="#ffd0ff" d="M-17-8L-5-18 23-20 9-15-5-13Z"/>
+    <path fill="#ef71ff" d="M-12 10L5 8 23 19 0 17Z"/>
+    <path fill="#310b71" d="M-18 1L-1-6 26-12 16-2 19 10-5 9Z"/>
+    <path fill="#c77aff" d="M7-2L23-11 13 0 23 8 7 5Z"/>
+    <path fill="#100831" d="M-22-3L-6-8 9-5 5 5-9 11-22 3Z"/>
+    <path fill="#ff5bcc" d="M-18-2L1-4-5 5-15 4Z"/>
+    <path fill="#fff5cb" d="M-16-1L-3-3-8 2H-15Z"/>
+  </g>
+  <g id="hornet">
+    <path fill="#ad291f" stroke="#100926" stroke-width="4" d="M-23-4L-13-12-17-21 4-15 22-17 16-5 26 1 14 10 21 19 3 14-15 20-11 10-23 6Z"/>
+    <path fill="#ff9a14" d="M-23-4L-13-12-17-21 4-15 22-17 13-4-6-7Z"/>
+    <path fill="#ffed73" d="M-17-21L5-15 22-17 8-10-8-10ZM-17-7L-10-13 1-10-14-4Z"/>
+    <path fill="#ff700f" d="M-14 19L-7 6 12 4 21 19 3 14Z"/>
+    <path fill="#ffdd33" d="M-9 15L-6 9 11 7 16 14 5 11ZM10-3L24 1 12 4Z"/>
+    <path fill="#350f40" d="M-23-4L-5-9 11-3 6 7-10 11-23 6Z"/>
+    <path fill="#eb341b" d="M-19-1L2-4-4 6-16 5Z"/>
+    <path fill="#fffed0" d="M-17 0L0-3-7 3-16 3Z"/>
+  </g>
+  <g id="ace">
+    <ellipse fill="url(#heat)" rx="48" ry="31" opacity=".67"/>
+    <path fill="#ff3264" d="M9-15L49-14 26-12 29-6 18-9ZM12 11L42 13 28 15 17 19Z"/>
+    <path fill="#ffe546" d="M-14-22L-30-17-33-6-26-14-12-16ZM-11 21L-29 16-32 8-25 14-9 15Z"/>
+    <path stroke="#13082b" stroke-width="4" fill="#be124e" d="M-25 0L-9-11-16-21 4-17 16-20 27-17 15-6 28-2 18 4 24 18 1 16-13 21-9 10Z"/>
+    <path fill="#fe4479" d="M-25 0L-9-11-16-21 4-17 16-20 27-17 11-7-3-8Z"/>
+    <path fill="#ffa183" d="M-16-21L4-17 16-20 27-17 15-16 5-12-6-14ZM-25 0L-6-12-4-7Z"/>
+    <path fill="#6b0b59" d="M-9 8L4-3 27-2 16 4 22 13 0 11-13 21Z"/>
+    <path fill="#ff4c6d" d="M-12 18L2 6 15 7 23 16 6 11ZM9-5L28-2 19 1Z"/>
+    <path fill="#12072e" d="M-20-1L-6-10 13-3 7 7-9 12Z"/>
+    <path fill="#fd1252" d="M-15 0L6-6-3 7-12 5Z"/>
+    <path fill="#fff494" d="M-13 0L3-4-5 4H-10Z"/>
+    <path fill="#fff" d="M-12 0L-4-2-8 2H-12Z"/>
+  </g>
+  <g id="bolt">
+    <ellipse cx="-14" rx="44" ry="19" fill="url(#blue)"/>
+    <path fill="url(#exhaust)" d="M-167 0L-13-12 2 0-13 12Z"/>
+    <path fill="url(#ice)" d="M-144 0L-10-6 5 0-10 6Z"/>
+    <path fill="#fff" d="M-82 0L-9-3 2 0-9 3Z"/>
+    <path fill="#4dfafa" d="M-67-9H-39V-7H-67ZM-102 6H-72V8H-102Z"/>
+  </g>
+  <g id="plasma">
+    <circle r="50" fill="url(#heat)"/>
+    <circle r="24" stroke="#ffe447" stroke-width="3" stroke-dasharray="17 8 2 10" fill="none"/>
+    <path fill="#ffdf57" d="M-57-11L-9-7-5-19 1-71 5-10 36-30 11 1 63 12 8 9 1 61-6 10-36 31-15 0Z"/>
+    <circle r="12" fill="#fffdd4"/>
+  </g>
+  <g id="nova">
+    <ellipse cx="-54" rx="159" ry="42" fill="url(#heat)"/>
+    <ellipse cx="-22" rx="79" ry="36" fill="url(#heat)"/>
+    <path fill="none" stroke="#ffb52c" stroke-width="4" d="M-7 1L-49 22-56 17-136 28-168 20-223 15M-8-3L-49-18-66-12-87-26-153-21-186-10"/>
+    <path fill="url(#ion)" d="M-295 0L-24-16 4 0-24 16Z"/>
+    <path fill="url(#ion)" d="M-262-14L-36-22-116-14ZM-280 11L-24 17-104 22Z"/>
+    <path fill="#fffec2" d="M-204 0L-22-9 4 0-22 9Z"/>
+    <path fill="#fff" d="M-153 0L-10-6 5 0-10 6Z"/>
+    <g fill="none" stroke="#fff48d" stroke-width="2.4" transform="skewX(-16)">
+      <ellipse cx="-48" rx="7" ry="28"/><ellipse cx="-80" rx="5" ry="22"/>
+    </g>
+  </g>
+  <g id="spark">
+    <circle r="69" fill="url(#heat)"/>
+    <path fill="#ff6540" d="M-52-33L-11-20 4-36 10-13 46-32 24 0 51 22 8 17-6 44-12 14-60 26-23 3Z"/>
+    <path fill="#ffea47" d="M-47-8L-9-9-14-33 5-12 32-22 17 0 29 25 3 12-24 31-13 9Z"/>
+    <path fill="#ffffdc" d="M-62 1L-9-6 0-24 6-8 48 1 7 6 2 24-5 6Z"/>
+  </g>
+  <g id="fragments">
+    <circle fill="none" stroke="#ffb940" r="38" stroke-dasharray="55 16 4 14" stroke-width="2"/>
+    <path fill="#ff6644" d="M-22-39h10v9h-10ZM15-23l29-15-21 21ZM29 8l31 9-27 1ZM-21 20l-23 25 13-26ZM-40-2h10v9h-10ZM-54-21h7v6h-7Z"/>
+    <path fill="#fff78a" d="M19-33h6v6h-6ZM31-8h9v7h-9ZM-22-13l-28-23 33 13ZM-16 21h8v8h-8ZM13 21l21 29-26-23ZM-52 13h11v4h-11ZM-5-43h5v5h-5Z"/>
+  </g>
+  <!-- 6 by 8 arcade numerals keep the two counters aligned on every platform. -->
+  <path id="n0" fill-rule="evenodd" d="M1 0H5V1H6V7H5V8H1V7H0V1H1ZM2 1V7H4V1Z"/>
+  <path id="n1" d="M2 0H4V7H6V8H0V7H2V2H1V1H2Z"/>
+  <path id="n2" d="M0 1H1V0H5V1H6V4H5V5H2V7H6V8H0V4H1V3H4V1H2V2H0Z"/>
+  <path id="n3" d="M0 0H5V1H6V3H5V4H6V7H5V8H0V7H4V5H1V3H4V1H0Z"/>
+  <path id="n4" d="M0 0H2V4H4V1H6V8H4V6H0Z"/>
+  <path id="n5" d="M0 0H6V1H2V3H5V4H6V7H5V8H0V7H4V5H0Z"/>
+  <path id="n6" fill-rule="evenodd" d="M1 0H6V1H2V3H5V4H6V7H5V8H1V7H0V1H1ZM2 5V7H4V5Z"/>
+  <path id="n7" d="M0 0H6V4H5V5H4V8H2V5H3V4H4V2H0Z"/>
+  <path id="n8" fill-rule="evenodd" d="M1 0H5V1H6V3H5V4H6V7H5V8H1V7H0V4H1V3H0V1H1ZM2 1V3H4V1ZM2 5V7H4V5Z"/>
+  <path id="n9" fill-rule="evenodd" d="M1 0H5V1H6V7H5V8H0V7H4V5H1V4H0V1H1ZM2 1V3H4V1Z"/>
+  <g id="heart">
+    <path fill="#390d40" d="M3 0H12V3H18V0H27V3H30V6H33V18H30V21H27V24H24V27H21V30H18V33H15V30H12V27H9V24H6V21H3V18H0V6H3Z"/>
+    <path fill="#ff285e" d="M6 3H12V6H15V9H18V6H21V3H27V6H30V16H27V19H24V22H21V25H18V28H15V25H12V22H9V19H6V16H3V6H6Z"/>
+    <path fill="#ff8c88" d="M6 3H12V6H6V12H3V6H6ZM21 3H27V6H21Z"/>
+    <path fill="#fff5cd" d="M6 6H12V9H9V12H6Z"/>
+    <path fill="#b50b57" d="M27 12H30V16H27V19H24V22H21V25H18V28H15V25H12V22H18V19H24V16H27Z"/>
+  </g>
+  <path id="waveLabel" fill-rule="evenodd" d="M0 0H2V6H3V3H5V6H6V0H8V7H7V8H5V7H3V8H1V7H0Z M10 8V1H11V0H15V1H16V8H14V5H12V8ZM12 1V3H14V1Z M18 0H20V6H22V0H24V6H23V7H22V8H20V7H19V6H18Z M26 0H32V1H28V3H31V5H28V7H32V8H26Z"/>
+  <path id="onePlayer" fill-rule="evenodd" d="M2 0H4V7H6V8H0V7H2V2H1V1H2Z M8 0H13V1H14V4H13V5H10V8H8Z M10 1V3H12V1Z"/>
+  <path id="high" d="M0 0H2V3H4V0H6V8H4V5H2V8H0Z M8 0H14V1H12V7H14V8H8V7H10V1H8Z"/>
+  <!-- streaks -->
+</defs>
+<g clip-path="url(#frame)" style="--clock:OFFSET">
+  <image width="1080" height="480" xlink:href="data:image/jpeg;base64,BACKGROUND"/>
+  <rect width="1080" height="480" fill="url(#edges)"/>
+  <g class="scroll" style="--speed:12s"><use xlink:href="#far"/><use xlink:href="#far" x="1080"/></g>
+  <g class="scroll" style="--speed:2s"><use xlink:href="#near"/><use xlink:href="#near" x="1080"/></g>
+  <g id="fleet"><!-- targets --></g>
+  <g class="player">
+    <path fill="#100e32" stroke="#050321" stroke-width="7" d="M-99 14L-130-43-99-43-41-8 17 5-20 34-77 28Z"/>
+    <path fill="url(#fire)" d="M-94 7L-130-43-101-43-34-4Z"/>
+    <path fill="#fff8ce" d="M-129-43H-99L-65-22-100-36H-121Z"/>
+    <path fill="#692263" d="M-108-35L-90-10-65-7Z"/>
+    <path fill="#45368e" stroke="#070b32" stroke-width="6" d="M-71 2L-62-45-41-61 10-56 42-29 66-10 68 8Z"/>
+    <path class="band" fill="url(#fire)" stroke="#310d39" stroke-width="2.5" d="M-31-25Q-71-19-96-49T-186-52L-158-62-175-41Q-131-56-105-36T-41-9Z"/>
+    <path class="band" fill="#ff966e" d="M-49-26Q-75-32-96-49T-178-54Q-130-81-94-46L-72-33Z"/>
+    <use xlink:href="#pilot"/>
+    <path fill="#1b2b66" stroke="#090824" stroke-width="4" d="M38 3L55-38 79-32 103-7Z"/>
+    <path fill="url(#visor)" d="M44-8L55-36 74-30 97-10Z"/>
+    <path fill="#e9ffff" d="M55-37L75-32 98-10 73-26 66-27 57-15Z"/>
+    <g transform="translate(-116 6)"><use class="engine" xlink:href="#jets"/></g>
+    <path fill="#181441" stroke="#060521" stroke-width="6" d="M-118-12H-41L-1-4 82-17 128-3V8L99 16 54 28 10 40-82 34-118 20Z"/>
+    <path fill="url(#hull)" d="M-101-8L-52-11-8-3 83-16 127-3V7L58 24 9 33-86 22Z"/>
+    <path fill="#242059" d="M-74-10H-51L-7-4 17-8 1 12-57 18Z"/>
+    <path fill="url(#fire)" d="M-14 12L10-6 83-16 125-4 65-7 36 5Z"/>
+    <path fill="#ffefd2" d="M16-7L84-16 116-7 80-12 31-4Z"/>
+    <path fill="#161536" d="M-13 31L39 11 111 4 86 12 48 24 17 34Z"/>
+    <path fill="#2d4286" d="M0 30L41 13 87 7 37 20Z"/>
+    <path fill="#61f5ff" d="M32 23L54 15 79 12 58 19Z"/>
+    <path fill="#f6fdff" d="M50 17L74 13 56 17Z"/>
+    <path fill="#ff2551" d="M2 3L-21 19-12 8-38 13-28 4Z"/>
+    <path fill="#170e39" d="M96-13L119-9 134-4V6L108 11 90 8 109 2Z"/>
+    <path fill="#ff3155" d="M99-12L123-6 128-1 110-3Z"/>
+    <path fill="#8ae4ff" d="M112-1H135V3H106Z"/>
+    <path fill="#151230" stroke="#080826" stroke-width="5" d="M-116-20L-67-19-15 7-60 24-116 16Z"/>
+    <path fill="url(#hull)" d="M-114-18H-69L-34-2-98-2Z"/>
+    <path fill="#f52359" d="M-112-18H-72L-43-6-89-11-102-4Z"/>
+    <path fill="#fffac9" d="M-111-18H-70L-56-12-80-15H-110Z"/>
+    <g transform="translate(-92 -3) skewX(-12) scale(1.42)" fill="#fff1bc">
+      <use xlink:href="#n3"/><use xlink:href="#n1" x="7.5"/><use xlink:href="#n3" x="15"/><use xlink:href="#n0" x="22.5"/>
+    </g>
+    <path fill="#68edff" d="M-118-12H-110V12H-118ZM-104-7H-101V4H-104Z"/>
+    <path fill="#172551" stroke="#080822" stroke-width="5" d="M-43 7L40 10-64 69-101 65Z"/>
+    <path fill="url(#fire)" d="M-35 11L35 10-66 65H-98Z"/>
+    <path fill="url(#hull)" d="M-25 13L17 12-73 53Z"/>
+    <path fill="#ffebad" d="M-99 64L-42 9 2 10-42 16Z"/>
+    <path fill="#6a1850" d="M-91 63L-68 61-3 30-66 66Z"/>
+    <path fill="#68f5ff" d="M-54 59L-15 39-44 57Z"/>
+    <path fill="#202151" stroke="#07082a" stroke-width="4" d="M-98 25L-59 17-29 26-53 41-104 40Z"/>
+    <path fill="url(#hull)" d="M-96 25L-61 18-30 25-63 33-102 31Z"/>
+    <path fill="#f84064" d="M-96 24L-61 18-45 22-88 26Z"/>
+    <g transform="translate(-101 33) scale(.73 .52)"><use class="engine" xlink:href="#jets"/></g>
+    <path d="M-99 26V39M-93 27V38" stroke="#50e9ff" stroke-width="3"/>
+    <path fill="#131334" d="M-113 63L-94 57H-58L-76 66H-112Z"/>
+    <path fill="#73dfff" d="M-109 62H-81L-75 59H-95Z"/>
+    <circle cx="134" r="23" fill="url(#blue)" class="glint"/>
+    <path fill="#efffff" d="M121-2H137V2H121Z"/>
+    <g transform="translate(134 0)"><!-- charging --></g>
+  </g>
+  <g id="effects"><!-- impacts --></g>
+  <g id="rewards"><!-- points --></g>
+  <g transform="translate(33 22) skewX(-7)">
+    <use xlink:href="#onePlayer" fill="#51fffa" transform="scale(4)"/>
+    <g transform="translate(74 0)" clip-path="url(#counter)">
+      <g fill="#fffce9" class="score"><!-- scores --></g>
+    </g>
+    <g transform="translate(281 0)">
+      <use xlink:href="#heart"/><use xlink:href="#heart" x="37"/><use xlink:href="#heart" x="74"/>
+    </g>
+    <g transform="translate(750 0)" fill="#ffdf60">
+      <use xlink:href="#high" transform="scale(4)"/>
+      <g transform="translate(74 0)"><!-- high score --></g>
+    </g>
+  </g>
+  <g transform="translate(32 435) skewX(-8)">
+    <use xlink:href="#waveLabel" fill="#8dfaff" transform="scale(3.2)"/>
+    <g transform="translate(121 0)" clip-path="url(#stage)"><g class="wave" fill="#fff"><!-- rounds --></g></g>
+    <path fill="#a5b6f9" d="M179 0H186L179 26H172Z"/>
+    <g fill="#a5b6f9" transform="translate(192 0) scale(3.2)">
+      <use xlink:href="#n2"/><use xlink:href="#n4" x="8"/>
+    </g>
+    <g transform="translate(384 7)"><!-- progress --></g>
+  </g>
+</g>
+</svg>

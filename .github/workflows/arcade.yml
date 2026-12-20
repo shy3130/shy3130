@@ -1,4 +1,4 @@
-name: 一日一灯
+name: 3130 号战机
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [assets/jiangnan.jpg, .github/lanterns.svg, .github/lanterns.mjs, .github/workflows/lanterns.yml]
+    paths: [assets/orbit.jpg, .github/arcade.svg, .github/arcade.mjs, .github/workflows/arcade.yml]
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ jobs:
           ref: output
           path: dist
 
-      - name: Light one lantern for each active day in the last 24 weeks
+      - name: Build 24 waves from the GitHub contribution calendar
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -35,14 +35,14 @@ jobs:
             }
           }' \
             --jq '{days: [.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[]]}' \
-            | node .github/lanterns.mjs > dist/lanterns.svg
+            | node .github/arcade.mjs > dist/arcade.svg
           # Some browsers don't pass the page's motion preference to embedded SVGs.
-          sed 's/@media (prefers-reduced-motion:reduce)/@media all/' dist/lanterns.svg > dist/lanterns-still.svg
+          sed 's/@media (prefers-reduced-motion:reduce)/@media all/' dist/arcade.svg > dist/arcade-still.svg
 
       - name: Update the image on the output branch
         working-directory: dist
         run: |
-          git add lanterns.svg lanterns-still.svg
+          git add arcade.svg arcade-still.svg
           git diff --cached --quiet && exit 0
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "更新近 24 周的天灯和贡献记录"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "更新 3130 号战机的敌机编队和得分"
           git push origin HEAD:output
