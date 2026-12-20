@@ -81,9 +81,11 @@
   在 DeepSeek Harness 状态栏查看剩余额度和重置时间。
 </p>
 
-## 用 24 周的贡献写下 wshy
+## 从代码到发布
 
-<img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/signature.svg" alt="最近 24 周的 GitHub 贡献日历。每个活跃日的光点聚成 wshy 像素签名，再散回原来的日期。下方显示日期范围、贡献总数和活跃天数。" />
+每个光点代表一个活跃日。当天的 GitHub 贡献越多，光点越大。右侧是五个项目的最新版本。
+
+<img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/flow.svg" alt="最近 24 周的 GitHub 贡献汇入代码图标，五条彩色分支分别连向 Sessora、tick-stock-panel、codex-token-monitor、zcode-tps-monitor 和 dsh-quota 的最新发布版本。" />
 
 <p align="center">
   <a href="https://github.com/shy3130?tab=repositories">全部仓库</a>　·　<a href="#start-of-content">回到顶部</a>
