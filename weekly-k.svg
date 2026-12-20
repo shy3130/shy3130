@@ -1,0 +1,576 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="448" viewBox="0 0 600 224" role="img" aria-labelledby="title description">
+<title id="title">shy3130 · 我的 GitHub 周 K 线</title>
+<desc id="description">2026-07-06 至 2026-12-20，共 2,754 次贡献，112 天活跃。每周一根 K 线，黄线为日均贡献，底柱为周总数。</desc>
+<style>
+  text { font: 600 14px ui-monospace, Menlo, Consolas, monospace; fill: #edf1ff; font-variant-numeric: tabular-nums }
+  .name { font-size: 20px; fill: #e9e6ff }
+  .date, .label { fill: #bcbadd }
+  .count { font: 750 45px system-ui, sans-serif; fill: #fff4d6; letter-spacing: -1.5px }
+  .unit { font-size: 15px; letter-spacing: 0 }
+  .stat { font-size: 16px; text-anchor: end }
+  .week { opacity: 0 }
+  .week:last-child { opacity: 1 }
+  @keyframes quote { 0% {opacity:1} 4.16666667%,100% {opacity:0} }
+  @keyframes ticker { to { transform: translateX(-1200px) } }
+  @keyframes scan { from {transform:translateX(-84px)} to {transform:translateX(416px)} }
+  @media (prefers-reduced-motion: no-preference) {
+    .week { animation: quote 28.8s steps(1) infinite }
+    .marquee { animation: ticker 32s linear infinite }
+    .scan { animation: scan 5.5s linear infinite }
+  }
+  @media (max-width: 545px) {
+    .date, .label, .unit { font-size: 18px }
+    .stat { font-size: 19px }
+    .ribbon { transform: scale(1.38) }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .scan { display: none }
+    .ribbon { transform: scale(1.36) }
+  }
+</style>
+<defs>
+  <linearGradient id="bg" x2=".9" y2="1">
+    <stop stop-color="#21184c"/><stop offset=".5" stop-color="#11122e"/><stop offset="1" stop-color="#0e1932"/>
+  </linearGradient>
+  <linearGradient id="beam" x2="0" y2="1">
+    <stop stop-color="#ffd06d" stop-opacity=".22"/><stop offset=".8" stop-color="#fec06f" stop-opacity=".06"/><stop offset="1" stop-color="#ffe37e" stop-opacity=".2"/>
+  </linearGradient>
+  <linearGradient id="glow">
+    <stop stop-color="#5389f8" stop-opacity="0"/><stop offset="1" stop-color="#62e4e1" stop-opacity=".11"/>
+  </linearGradient>
+  <linearGradient id="edges">
+    <stop stop-color="#161331"/><stop offset=".03" stop-color="#161331" stop-opacity="0"/>
+    <stop offset=".96" stop-color="#161331" stop-opacity="0"/><stop offset="1" stop-color="#161331"/>
+  </linearGradient>
+  <pattern id="grid" x="178.5" y="20" width="34" height="26" patternUnits="userSpaceOnUse">
+    <path d="M0 26V0H34" stroke="#9287c1" stroke-width="1.25" opacity=".36" fill="none"/>
+  </pattern>
+  <clipPath id="chart"><rect x="178.5" y="11" width="408" height="161"/></clipPath>
+  <clipPath id="frame"><rect width="600" height="224" rx="7"/></clipPath>
+  <g id="projects"><g transform="translate(0 0)"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" y="-11" viewBox="0 0 24 24" role="img" aria-label="Sessora">
+<title>Sessora</title>
+<g shape-rendering="crispEdges">
+  <path fill="#23194a" d="M7 2h15v2h-1v1h-1v1h-1v1h-1v1H8v2h5v2h-1v1h-1v1h-1v1H6v-1H4v-1H3v-2H2V6h1V5h1V4h1V3h2Z"/>
+  <path fill="#248578" d="M7 3h14v1h-1v1h-1v1h-1v1H8v1H7v2h1v1h4v1h-1v1h-1v1H6v-1H4v-2H3V7h1V5h2V4h1Z"/>
+  <path fill="#60e1c5" d="M7 3h14v1h-1v1h-1v1H7v1H6v4h1v1h4v1H6v-1H5v-1H4V6h1V5h1V4h1Z"/>
+  <path fill="#c1ffdf" d="M7 3h12v1H7zM5 5h2v1H5zM4 6h1v3H4z"/>
+  <g transform="rotate(180 12 12)">
+    <path fill="#23194a" d="M7 2h15v2h-1v1h-1v1h-1v1h-1v1H8v2h5v2h-1v1h-1v1h-1v1H6v-1H4v-1H3v-2H2V6h1V5h1V4h1V3h2Z"/>
+    <path fill="#4e9865" d="M7 3h14v1h-1v1h-1v1h-1v1H8v1H7v2h1v1h4v1h-1v1h-1v1H6v-1H4v-2H3V7h1V5h2V4h1Z"/>
+    <path fill="#a1da76" d="M7 4h13v1h-1v1h-1v1H8v1H7v2h1v1h4v1h-1v1H6v-1H5v-1H4V7h1V5h2Z"/>
+    <path fill="#e5ffad" d="M8 6h10v1H8zM7 12h4v1h-1v1H7zM5 10h1v2H5z"/>
+  </g>
+</g>
+</svg>
+
+    <text x="28" y="5">Sessora<tspan dx="9" fill="#70ecd8">v0.0.1</tspan></text>
+  </g>
+<g transform="translate(180.5 0)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" y="-11"
+     role="img" aria-label="Tick Stock Panel">
+  <defs>
+    <linearGradient id="tsp-tile-light" x1="8.5" y1="32" x2="55.5" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset=".5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="8" fill="#F6F6F8"/>
+  <g transform="translate(8 8) scale(.75)">
+    <path fill="url(#tsp-tile-light)" d="M8.5 32.5C8.5 19.25 15.75 10.5 27.5 10.5H35.875L29.875 16.5V21.5H26.125V40H29.875V46.5L20.875 55.5H8.5Z"/>
+    <path fill="url(#tsp-tile-light)" d="M34.125 17.5L43.125 8.5H55.5V31.5C55.5 44.75 48.25 53.5 36.5 53.5H28.125L34.125 47.5V40H37.875V21.5H34.125Z"/>
+  </g>
+</svg>
+
+    <text x="28" y="5">tick-stock-panel<tspan dx="9" fill="#70ecd8">v0.5.3</tspan></text>
+  </g>
+<g transform="translate(437.5 0)"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22" height="22" y="-11" viewBox="0 0 24 24" role="img" aria-label="Token 用量">
+<title>Token 用量</title>
+<defs>
+
+</defs>
+<g shape-rendering="crispEdges">
+<path fill="#23194a" d="M10 8h10v3h3v7h-3v3h-10v-3h-3v-7h3Z"/>
+<path fill="#b95b46" d="M10 9h10v2h2v7h-2v2h-10v-2h-2v-7h2Z"/>
+<path fill="#ffa855" d="M10 10h10v9h-10ZM9 10h12v7h-12Z"/>
+<path fill="#ffda5c" d="M11 10h9v7h-9Z"/>
+<path fill="#23194a" d="M10 4H13V5H15V6H16V7H17V8H18V10H19V16H18V18H17V19H16V20H15V21H13V22H7V21H5V20H4V19H3V18H2V16H1V10H2V8H3V7H4V6H5V5H7V4Z"/>
+<path fill="#db6848" d="M10 5H13V6H15V7H16V8H17V10H18V16H17V18H16V19H15V20H13V21H7V20H5V19H4V18H3V16H2V10H3V8H4V7H5V6H7V5Z"/>
+<path fill="#ffc24b" d="M10 5H13V6H14V7H15V8H16V9H17V15H16V16H15V17H14V18H13V19H7V18H6V17H5V16H4V15H3V9H4V8H5V7H6V6H7V5Z"/>
+<path fill="#ffe782" d="M10 6H12V7H14V8H15V10H16V14H15V16H14V17H12V18H8V17H6V16H5V14H4V10H5V8H6V7H8V6Z"/>
+<path fill="#ef9046" d="M10 7H12V8H14V10H15V14H14V16H12V17H8V16H6V14H5V10H6V8H8V7Z"/>
+<path fill="#ffb844" d="M10 8H12V9H14V11H15V15H14V17H12V18H8V17H6V15H5V11H6V9H8V8Z"/>
+<path fill="#a44a44" d="M7 11h6v2h-6ZM9 13h2v4h-2Z"/>
+<path fill="#fff6c6" d="M7 10h6v2h-6ZM9 12h2v4h-2ZM6 6h3v1h-3ZM4 8h1v2h-1Z"/>
+<g transform="translate(19 4)">
+<path fill="#ffa855" d="M0 -3v2h1v1h2v1H1v1H0v2h-1V2h-1V1h-2V0h2v-1h1v-2Z"/><path fill="#fff6c6" d="M-1 0h2v1h-2Z"/>
+</g>
+<path fill="#ffffe2" d="M10 5h2v1h-2Z"/>
+<path fill="#fc6283" d="M2 3h2v2h-2Z"/>
+</g>
+</svg>
+
+    <text x="28" y="5">codex-token-monitor<tspan dx="9" fill="#70ecd8">v1.6.2</tspan></text>
+  </g>
+<g transform="translate(720 0)"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22" height="22" y="-11" viewBox="0 0 24 24" role="img" aria-label="生成速度">
+<title>生成速度</title>
+<defs>
+
+</defs>
+<g shape-rendering="crispEdges">
+<path fill="#23194a" d="M12 3H15V4H17V5H19V6H20V8H21V10H22V16H21V18H20V20H19V21H17V22H15V23H9V22H7V21H5V20H4V18H3V16H2V10H3V8H4V6H5V5H7V4H9V3Z"/>
+<path fill="#7f68d8" d="M12 4H15V5H17V6H18V7H19V8H20V10H21V16H20V18H19V19H18V20H17V21H15V22H9V21H7V20H6V19H5V18H4V16H3V10H4V8H5V7H6V6H7V5H9V4Z"/>
+<path fill="#b1bfff" d="M12 4H15V5H17V6H18V7H19V9H20V15H19V17H18V18H17V19H15V20H9V19H7V18H6V17H5V15H4V9H5V7H6V6H7V5H9V4Z"/>
+<path fill="#23194a" d="M12 5H15V6H17V7H18V8H19V10H20V16H19V18H18V19H17V20H15V21H9V20H7V19H6V18H5V16H4V10H5V8H6V7H7V6H9V5Z"/>
+<path fill="#383072" d="M12 6H15V7H16V8H17V9H18V10H19V16H18V17H17V18H16V19H15V20H9V19H8V18H7V17H6V16H5V10H6V9H7V8H8V7H9V6Z"/>
+<path fill="#66e4d1" d="M6 11h2v2h-2ZM7 9h2v2h-2ZM9 7h2v2h-2Z"/>
+<path fill="#ffda71" d="M12 7h2v2h-2ZM15 8h2v2h-2ZM17 11h2v2h-2Z"/>
+<path fill="#fc6283" d="M10 14h1v-2h2v-2h2V9h2V7h2V6h2v2h-1v2h-2v2h-2v2h-2v2h-4Z"/>
+<path fill="#ffab73" d="M13 12h2v1h-2ZM15 10h2v1h-2ZM17 8h2v1h-2ZM19 6h2v1h-2Z"/>
+<path fill="#23194a" d="M10 12h4v1h1v3h-1v1h-4v-1h-1v-3h1Z"/>
+<path fill="#fffbe5" d="M11 13h2v2h-2Z"/>
+<path fill="#87c6eb" d="M8 18h8v1h-8ZM1 4h2v2h-2ZM5 2h2v1h-2Z"/>
+<path fill="#fffdda" d="M8 4h6v1h-6Z"/>
+</g>
+</svg>
+
+    <text x="28" y="5">zcode-tps-monitor<tspan dx="9" fill="#70ecd8">v0.11.17</tspan></text>
+  </g>
+<g transform="translate(1002.5 0)"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22" height="22" y="-11" viewBox="0 0 24 24" role="img" aria-label="剩余额度">
+<title>剩余额度</title>
+<defs>
+
+</defs>
+<g shape-rendering="crispEdges">
+<path fill="#23194a" d="M3 5h16v2h2v11h-2v2h-16v-2h-2v-11h2Z"/>
+<path fill="#23194a" d="M21 9h2v7h-2Z"/>
+<path fill="#54529f" d="M3 6h16v1h1v11h-1v1h-16v-1h-1v-11h1Z"/>
+<path fill="#b1bcfd" d="M3 6h16v1h1v8h-1v1h-16v-1h-1v-8h1Z"/>
+<path fill="#fff6c6" d="M4 6h13v1h-13Z"/>
+<path fill="#9582c7" d="M21 10h1v5h-1Z"/>
+<path fill="#23194a" d="M4 7h14v1h1v9h-1v1h-14v-1h-1v-9h1Z"/>
+<path fill="#333168" d="M4 8h14v9h-14Z"/>
+<path fill="#3389a9" d="M4 8h4v9h-4Z"/>
+<path fill="#3389a9" d="M9 8h4v9h-4Z"/>
+<path fill="#504385" d="M14 8h4v9h-4Z"/>
+<path fill="#66e4d1" d="M4 8h4v7h-4ZM9 8h4v7h-4Z"/>
+<path fill="#bcffdd" d="M4 8h4v1h-4ZM9 8h4v1h-4Z"/>
+<path fill="#23194a" d="M13 1h3v6h-1v3h3v2h-1v2h-2v2h-2v2h-2v2H9v2H7v-6h1v-2H6v-3h1V9h2V7h1V5h2V3h1Z"/>
+<path fill="#ffbf4e" d="M14 3v4h-1v4h3v1h-1v2h-2v2h-2v2H9v-3h1v-2H7v-1h1v-2h2V8h1V6h2V3Z"/>
+<path fill="#ffef97" d="M13 4h1v2h-1ZM11 7h2v2h-2ZM10 9h1v2h-1ZM8 11h5v1h-5Z"/>
+</g>
+</svg>
+
+    <text x="28" y="5">dsh-quota<tspan dx="9" fill="#70ecd8">v1.5.3</tspan></text>
+  </g></g>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="600" height="224" fill="url(#bg)"/>
+  <path d="M164 0V185M0 185H600M15 125H149M178.5 132H586" stroke="#443e67" stroke-width=".8"/>
+  <g transform="translate(18 17)">
+    <path fill="#51e5cb" d="M0 8h6v10H0ZM2 5h2v17H2Z"/>
+    <path fill="#ff6b8d" d="M9 4h6v10H9ZM11 0h2v17H11Z"/>
+    <path fill="#ffd381" d="M18 6h6v8h-6ZM20 3h2v15h-2Z"/>
+    <text x="32" y="18" class="name">shy3130</text>
+  </g>
+  <text x="16" y="146" class="label">24 周</text>
+  <text x="149" y="146" class="stat">2,754</text>
+  <text x="16" y="170" class="label">活跃</text>
+  <text x="149" y="170" class="stat">112 天</text>
+  <g clip-path="url(#chart)">
+    <rect x="178.5" y="11" width="408" height="161" fill="url(#grid)"/>
+    <rect class="scan" x="178.5" y="11" width="84" height="161" fill="url(#glow)"/>
+    <g fill="#ff6985">
+    <title>07.06 – 07.12 · 238 次贡献</title>
+    <path d="M187 90.5V113.2" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="182" y="107.2" width="10" height="6.0"/>
+    <rect x="182" y="154" width="10" height="18" opacity=".72"/>
+  </g>
+<g fill="#4ce5c6">
+    <title>07.13 – 07.19 · 147 次贡献</title>
+    <path d="M204 95.3V122.2" stroke="#4ce5c6" stroke-width="1.5"/>
+    <rect x="199" y="98.3" width="10" height="20.3"/>
+    <rect x="199" y="161" width="10" height="11" opacity=".72"/>
+  </g>
+<g fill="#4ce5c6">
+    <title>07.20 – 07.26 · 60 次贡献</title>
+    <path d="M221 113.2V124" stroke="#4ce5c6" stroke-width="1.5"/>
+    <rect x="216" y="113.2" width="10" height="5.4"/>
+    <rect x="216" y="167" width="10" height="5" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>07.27 – 08.02 · 123 次贡献</title>
+    <path d="M238 78.5V124" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="233" y="78.5" width="10" height="45.5"/>
+    <rect x="233" y="162" width="10" height="10" opacity=".72"/>
+  </g>
+<g fill="#b6a1ff">
+    <title>08.03 – 08.09 · 12 次贡献</title>
+    <path d="M255 119.2V124" stroke="#b6a1ff" stroke-width="1.5"/>
+    <rect x="250" y="124" width="10" height="1.6"/>
+    <rect x="250" y="171" width="10" height="1" opacity=".72"/>
+  </g>
+<g fill="#4ce5c6">
+    <title>08.10 – 08.16 · 42 次贡献</title>
+    <path d="M272 113.2V124" stroke="#4ce5c6" stroke-width="1.5"/>
+    <rect x="267" y="115" width="10" height="7.2"/>
+    <rect x="267" y="169" width="10" height="3" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>08.17 – 08.23 · 148 次贡献</title>
+    <path d="M289 91.7V120.4" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="284" y="91.7" width="10" height="16.1"/>
+    <rect x="284" y="161" width="10" height="11" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>08.24 – 08.30 · 212 次贡献</title>
+    <path d="M306 21V124" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="301" y="21" width="10" height="88.6"/>
+    <rect x="301" y="156" width="10" height="16" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>08.31 – 09.06 · 255 次贡献</title>
+    <path d="M323 86.9V111.4" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="318" y="86.9" width="10" height="3.6"/>
+    <rect x="318" y="152" width="10" height="20" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>09.07 – 09.13 · 246 次贡献</title>
+    <path d="M340 88.7V112.6" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="335" y="103.6" width="10" height="1.6"/>
+    <rect x="335" y="153" width="10" height="19" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>09.14 – 09.20 · 237 次贡献</title>
+    <path d="M357 82.1V121.6" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="352" y="82.1" width="10" height="15.6"/>
+    <rect x="352" y="154" width="10" height="18" opacity=".72"/>
+  </g>
+<g fill="#4ce5c6">
+    <title>09.21 – 09.27 · 438 次贡献</title>
+    <path d="M374 28.2V115" stroke="#4ce5c6" stroke-width="1.5"/>
+    <rect x="369" y="94.1" width="10" height="8.9"/>
+    <rect x="369" y="138" width="10" height="34" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>09.28 – 10.04 · 111 次贡献</title>
+    <path d="M391 89.9V124" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="386" y="89.9" width="10" height="19.1"/>
+    <rect x="386" y="163" width="10" height="9" opacity=".72"/>
+  </g>
+<g fill="#b6a1ff">
+    <title>10.05 – 10.11 · 231 次贡献</title>
+    <path d="M408 94.1V118" stroke="#b6a1ff" stroke-width="1.5"/>
+    <rect x="403" y="97.1" width="10" height="1.6"/>
+    <rect x="403" y="154" width="10" height="18" opacity=".72"/>
+  </g>
+<g fill="#4ce5c6">
+    <title>10.12 – 10.18 · 76 次贡献</title>
+    <path d="M425 103.6V124" stroke="#4ce5c6" stroke-width="1.5"/>
+    <rect x="420" y="121" width="10" height="3.0"/>
+    <rect x="420" y="166" width="10" height="6" opacity=".72"/>
+  </g>
+<g fill="#b6a1ff">
+    <title>10.19 – 10.25 · 19 次贡献</title>
+    <path d="M442 114.4V124" stroke="#b6a1ff" stroke-width="1.5"/>
+    <rect x="437" y="124" width="10" height="1.6"/>
+    <rect x="437" y="171" width="10" height="1" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>10.26 – 11.01 · 32 次贡献</title>
+    <path d="M459 110.8V124" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="454" y="121" width="10" height="3.0"/>
+    <rect x="454" y="170" width="10" height="2" opacity=".72"/>
+  </g>
+<g fill="#4ce5c6">
+    <title>11.02 – 11.08 · 17 次贡献</title>
+    <path d="M476 118V124" stroke="#4ce5c6" stroke-width="1.5"/>
+    <rect x="471" y="118" width="10" height="4.2"/>
+    <rect x="471" y="171" width="10" height="1" opacity=".72"/>
+  </g>
+<g fill="#4ce5c6">
+    <title>11.09 – 11.15 · 2 次贡献</title>
+    <path d="M493 122.8V124" stroke="#4ce5c6" stroke-width="1.5"/>
+    <rect x="488" y="122.8" width="10" height="1.6"/>
+    <rect x="488" y="171" width="10" height="1" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>11.16 – 11.22 · 29 次贡献</title>
+    <path d="M510 117.4V124" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="505" y="122.2" width="10" height="1.8"/>
+    <rect x="505" y="170" width="10" height="2" opacity=".72"/>
+  </g>
+<g fill="#4ce5c6">
+    <title>11.23 – 11.29 · 29 次贡献</title>
+    <path d="M527 113.8V124" stroke="#4ce5c6" stroke-width="1.5"/>
+    <rect x="522" y="122.8" width="10" height="1.6"/>
+    <rect x="522" y="170" width="10" height="2" opacity=".72"/>
+  </g>
+<g fill="#4ce5c6">
+    <title>11.30 – 12.06 · 21 次贡献</title>
+    <path d="M544 115V124" stroke="#4ce5c6" stroke-width="1.5"/>
+    <rect x="539" y="115" width="10" height="9.0"/>
+    <rect x="539" y="170" width="10" height="2" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>12.07 – 12.13 · 6 次贡献</title>
+    <path d="M561 121V124" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="556" y="123.4" width="10" height="1.6"/>
+    <rect x="556" y="171" width="10" height="1" opacity=".72"/>
+  </g>
+<g fill="#ff6985">
+    <title>12.14 – 12.20 · 23 次贡献</title>
+    <path d="M578 115.6V124" stroke="#ff6985" stroke-width="1.5"/>
+    <rect x="573" y="119.2" width="10" height="4.2"/>
+    <rect x="573" y="170" width="10" height="2" opacity=".72"/>
+  </g>
+    <polyline points="187,103.6 204,111.4 221,118.9 238,113.5 255,123 272,120.4 289,111.3 306,105.9 323,102.2 340,103 357,103.7 374,86.5 391,114.5 408,104.2 425,117.5 442,122.4 459,121.3 476,122.5 493,123.8 510,121.5 527,121.5 544,122.2 561,123.5 578,122" fill="none" stroke="#ffca64" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <g text-anchor="middle"><g class="week" style="animation-delay:-9.6s">
+    <text x="84" y="65" class="date">07.06 – 07.12</text>
+    <text x="84" y="112" class="count">238<tspan class="unit"> 次</tspan></text>
+    <rect x="179" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M187 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M182 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="187" cy="90.5" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="187" cy="90.5" r="3" fill="#ffebac"/>
+    <rect x="182" y="154" width="10" height="18" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-8.4s">
+    <text x="84" y="65" class="date">07.13 – 07.19</text>
+    <text x="84" y="112" class="count">147<tspan class="unit"> 次</tspan></text>
+    <rect x="196" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M204 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M199 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="204" cy="95.3" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="204" cy="95.3" r="3" fill="#ffebac"/>
+    <rect x="199" y="161" width="10" height="11" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-7.2s">
+    <text x="84" y="65" class="date">07.20 – 07.26</text>
+    <text x="84" y="112" class="count">60<tspan class="unit"> 次</tspan></text>
+    <rect x="213" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M221 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M216 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="221" cy="113.2" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="221" cy="113.2" r="3" fill="#ffebac"/>
+    <rect x="216" y="167" width="10" height="5" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-6.0s">
+    <text x="84" y="65" class="date">07.27 – 08.02</text>
+    <text x="84" y="112" class="count">123<tspan class="unit"> 次</tspan></text>
+    <rect x="230" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M238 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M233 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="238" cy="78.5" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="238" cy="78.5" r="3" fill="#ffebac"/>
+    <rect x="233" y="162" width="10" height="10" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-4.8s">
+    <text x="84" y="65" class="date">08.03 – 08.09</text>
+    <text x="84" y="112" class="count">12<tspan class="unit"> 次</tspan></text>
+    <rect x="247" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M255 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M250 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="255" cy="119.2" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="255" cy="119.2" r="3" fill="#ffebac"/>
+    <rect x="250" y="171" width="10" height="1" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-3.6s">
+    <text x="84" y="65" class="date">08.10 – 08.16</text>
+    <text x="84" y="112" class="count">42<tspan class="unit"> 次</tspan></text>
+    <rect x="264" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M272 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M267 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="272" cy="113.2" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="272" cy="113.2" r="3" fill="#ffebac"/>
+    <rect x="267" y="169" width="10" height="3" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-2.4s">
+    <text x="84" y="65" class="date">08.17 – 08.23</text>
+    <text x="84" y="112" class="count">148<tspan class="unit"> 次</tspan></text>
+    <rect x="281" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M289 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M284 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="289" cy="91.7" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="289" cy="91.7" r="3" fill="#ffebac"/>
+    <rect x="284" y="161" width="10" height="11" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-1.2s">
+    <text x="84" y="65" class="date">08.24 – 08.30</text>
+    <text x="84" y="112" class="count">212<tspan class="unit"> 次</tspan></text>
+    <rect x="298" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M306 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M301 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="306" cy="21" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="306" cy="21" r="3" fill="#ffebac"/>
+    <rect x="301" y="156" width="10" height="16" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-0.0s">
+    <text x="84" y="65" class="date">08.31 – 09.06</text>
+    <text x="84" y="112" class="count">255<tspan class="unit"> 次</tspan></text>
+    <rect x="315" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M323 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M318 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="323" cy="86.9" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="323" cy="86.9" r="3" fill="#ffebac"/>
+    <rect x="318" y="152" width="10" height="20" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-27.6s">
+    <text x="84" y="65" class="date">09.07 – 09.13</text>
+    <text x="84" y="112" class="count">246<tspan class="unit"> 次</tspan></text>
+    <rect x="332" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M340 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M335 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="340" cy="88.7" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="340" cy="88.7" r="3" fill="#ffebac"/>
+    <rect x="335" y="153" width="10" height="19" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-26.4s">
+    <text x="84" y="65" class="date">09.14 – 09.20</text>
+    <text x="84" y="112" class="count">237<tspan class="unit"> 次</tspan></text>
+    <rect x="349" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M357 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M352 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="357" cy="82.1" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="357" cy="82.1" r="3" fill="#ffebac"/>
+    <rect x="352" y="154" width="10" height="18" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-25.2s">
+    <text x="84" y="65" class="date">09.21 – 09.27</text>
+    <text x="84" y="112" class="count">438<tspan class="unit"> 次</tspan></text>
+    <rect x="366" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M374 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M369 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="374" cy="28.2" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="374" cy="28.2" r="3" fill="#ffebac"/>
+    <rect x="369" y="138" width="10" height="34" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-24.0s">
+    <text x="84" y="65" class="date">09.28 – 10.04</text>
+    <text x="84" y="112" class="count">111<tspan class="unit"> 次</tspan></text>
+    <rect x="383" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M391 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M386 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="391" cy="89.9" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="391" cy="89.9" r="3" fill="#ffebac"/>
+    <rect x="386" y="163" width="10" height="9" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-22.8s">
+    <text x="84" y="65" class="date">10.05 – 10.11</text>
+    <text x="84" y="112" class="count">231<tspan class="unit"> 次</tspan></text>
+    <rect x="400" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M408 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M403 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="408" cy="94.1" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="408" cy="94.1" r="3" fill="#ffebac"/>
+    <rect x="403" y="154" width="10" height="18" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-21.6s">
+    <text x="84" y="65" class="date">10.12 – 10.18</text>
+    <text x="84" y="112" class="count">76<tspan class="unit"> 次</tspan></text>
+    <rect x="417" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M425 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M420 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="425" cy="103.6" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="425" cy="103.6" r="3" fill="#ffebac"/>
+    <rect x="420" y="166" width="10" height="6" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-20.4s">
+    <text x="84" y="65" class="date">10.19 – 10.25</text>
+    <text x="84" y="112" class="count">19<tspan class="unit"> 次</tspan></text>
+    <rect x="434" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M442 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M437 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="442" cy="114.4" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="442" cy="114.4" r="3" fill="#ffebac"/>
+    <rect x="437" y="171" width="10" height="1" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-19.2s">
+    <text x="84" y="65" class="date">10.26 – 11.01</text>
+    <text x="84" y="112" class="count">32<tspan class="unit"> 次</tspan></text>
+    <rect x="451" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M459 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M454 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="459" cy="110.8" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="459" cy="110.8" r="3" fill="#ffebac"/>
+    <rect x="454" y="170" width="10" height="2" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-18.0s">
+    <text x="84" y="65" class="date">11.02 – 11.08</text>
+    <text x="84" y="112" class="count">17<tspan class="unit"> 次</tspan></text>
+    <rect x="468" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M476 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M471 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="476" cy="118" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="476" cy="118" r="3" fill="#ffebac"/>
+    <rect x="471" y="171" width="10" height="1" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-16.8s">
+    <text x="84" y="65" class="date">11.09 – 11.15</text>
+    <text x="84" y="112" class="count">2<tspan class="unit"> 次</tspan></text>
+    <rect x="485" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M493 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M488 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="493" cy="122.8" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="493" cy="122.8" r="3" fill="#ffebac"/>
+    <rect x="488" y="171" width="10" height="1" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-15.6s">
+    <text x="84" y="65" class="date">11.16 – 11.22</text>
+    <text x="84" y="112" class="count">29<tspan class="unit"> 次</tspan></text>
+    <rect x="502" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M510 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M505 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="510" cy="117.4" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="510" cy="117.4" r="3" fill="#ffebac"/>
+    <rect x="505" y="170" width="10" height="2" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-14.4s">
+    <text x="84" y="65" class="date">11.23 – 11.29</text>
+    <text x="84" y="112" class="count">29<tspan class="unit"> 次</tspan></text>
+    <rect x="519" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M527 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M522 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="527" cy="113.8" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="527" cy="113.8" r="3" fill="#ffebac"/>
+    <rect x="522" y="170" width="10" height="2" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-13.2s">
+    <text x="84" y="65" class="date">11.30 – 12.06</text>
+    <text x="84" y="112" class="count">21<tspan class="unit"> 次</tspan></text>
+    <rect x="536" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M544 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M539 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="544" cy="115" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="544" cy="115" r="3" fill="#ffebac"/>
+    <rect x="539" y="170" width="10" height="2" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-12.0s">
+    <text x="84" y="65" class="date">12.07 – 12.13</text>
+    <text x="84" y="112" class="count">6<tspan class="unit"> 次</tspan></text>
+    <rect x="553" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M561 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M556 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="561" cy="121" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="561" cy="121" r="3" fill="#ffebac"/>
+    <rect x="556" y="171" width="10" height="1" fill="#ffdc84"/>
+  </g>
+<g class="week" style="animation-delay:-10.8s">
+    <text x="84" y="65" class="date">12.14 – 12.20</text>
+    <text x="84" y="112" class="count">23<tspan class="unit"> 次</tspan></text>
+    <rect x="570" y="12" width="16" height="160" fill="url(#beam)"/>
+    <path d="M578 12V172" stroke="#ffe9ae" stroke-dasharray="3 3"/>
+    <path d="M573 8h10l-5 6Z" fill="#ffe4a7"/>
+    <circle cx="578" cy="115.6" r="7" fill="#ffcb54" opacity=".26"/>
+    <circle cx="578" cy="115.6" r="3" fill="#ffebac"/>
+    <rect x="573" y="170" width="10" height="2" fill="#ffdc84"/>
+  </g></g>
+  <rect y="185.5" width="600" height="39" fill="#161331"/>
+  <g transform="translate(14 204)">
+    <g class="ribbon">
+      <g class="marquee"><use href="#projects"/><use href="#projects" x="1200"/></g>
+    </g>
+  </g>
+  <rect y="186" width="600" height="38" fill="url(#edges)"/>
+</g>
+</svg>
