@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: shy3130
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#ee555f&color_dots=#eeeef9,#d1c4ff,#a389ef,#7253ca,#392978
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#ffca82&color_dots=#202138,#433377,#7054bc,#ac87ff,#ff93ac
 
       - name: push snake to the output branch
         uses: crazy-max/ghaction-github-pages@v4

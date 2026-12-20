@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="96" height="96" viewBox="0 0 24 24" role="img" aria-label="Token 用量">
+<title>Token 用量</title>
+<defs>
+
+</defs>
+<g shape-rendering="crispEdges">
+<path fill="#23194a" d="M10 8h10v3h3v7h-3v3h-10v-3h-3v-7h3Z"/>
+<path fill="#b95b46" d="M10 9h10v2h2v7h-2v2h-10v-2h-2v-7h2Z"/>
+<path fill="#ffa855" d="M10 10h10v9h-10ZM9 10h12v7h-12Z"/>
+<path fill="#ffda5c" d="M11 10h9v7h-9Z"/>
+<path fill="#23194a" d="M10 4H13V5H15V6H16V7H17V8H18V10H19V16H18V18H17V19H16V20H15V21H13V22H7V21H5V20H4V19H3V18H2V16H1V10H2V8H3V7H4V6H5V5H7V4Z"/>
+<path fill="#db6848" d="M10 5H13V6H15V7H16V8H17V10H18V16H17V18H16V19H15V20H13V21H7V20H5V19H4V18H3V16H2V10H3V8H4V7H5V6H7V5Z"/>
+<path fill="#ffc24b" d="M10 5H13V6H14V7H15V8H16V9H17V15H16V16H15V17H14V18H13V19H7V18H6V17H5V16H4V15H3V9H4V8H5V7H6V6H7V5Z"/>
+<path fill="#ffe782" d="M10 6H12V7H14V8H15V10H16V14H15V16H14V17H12V18H8V17H6V16H5V14H4V10H5V8H6V7H8V6Z"/>
+<path fill="#ef9046" d="M10 7H12V8H14V10H15V14H14V16H12V17H8V16H6V14H5V10H6V8H8V7Z"/>
+<path fill="#ffb844" d="M10 8H12V9H14V11H15V15H14V17H12V18H8V17H6V15H5V11H6V9H8V8Z"/>
+<path fill="#a44a44" d="M7 11h6v2h-6ZM9 13h2v4h-2Z"/>
+<path fill="#fff6c6" d="M7 10h6v2h-6ZM9 12h2v4h-2ZM6 6h3v1h-3ZM4 8h1v2h-1Z"/>
+<g transform="translate(19 4)">
+<path fill="#ffa855" d="M0 -3v2h1v1h2v1H1v1H0v2h-1V2h-1V1h-2V0h2v-1h1v-2Z"/><path fill="#fff6c6" d="M-1 0h2v1h-2Z"/>
+</g>
+<path fill="#ffffe2" d="M10 5h2v1h-2Z"/>
+<path fill="#fc6283" d="M2 3h2v2h-2Z"/>
+</g>
+</svg>
