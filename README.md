@@ -81,12 +81,11 @@
   在本地按项目整理和搜索多个 AI 编程工具的对话，换工具也能接着写。
 </p>
 
-## GitHub 贡献记录
+## 江畔末班车
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shy3130/shy3130/output/github-snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/github-snake.svg" alt="一条像素蛇沿着我的 GitHub 贡献记录移动" />
-</picture>
+<img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/last-train.svg" alt="红围巾小猫望着列车沿江驶过，江对岸的楼高记录了最近 24 周的 GitHub 贡献。" />
+
+<sub>从左到右是最近 24 周的 GitHub 贡献。每周一栋楼，贡献越多，楼就越高。</sub>
 
 <p align="center">
   <a href="https://github.com/shy3130?tab=repositories">全部仓库</a>　·　<a href="https://afdian.com/a/shy3130">爱发电</a>　·　<a href="#start-of-content">回到顶部</a>
