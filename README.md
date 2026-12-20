@@ -81,9 +81,9 @@
   在 DeepSeek Harness 状态栏查看剩余额度和重置时间。
 </p>
 
-## 3130 号战机
+## GitHub Contributions
 
-我把近 24 周的 GitHub 贡献做成了 24 波敌机。每个活跃日一架，击落得分等于当天的贡献数。单日满 50 次，重炮开火。
+我攒了 24 周的贡献，黑猫 24 秒就打完了。每架敌机对应一天，飘出来的数字是那天的贡献数，满 50 次就换重炮。
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shy3130/shy3130/refs/heads/output/arcade-still.svg" />
