@@ -81,13 +81,13 @@
   在 DeepSeek Harness 状态栏查看剩余额度和重置时间。
 </p>
 
-## 一日一灯
+## 3130 号战机
 
-最近 24 周，每个有 GitHub 贡献的日子都点亮了一盏天灯。贡献越多，灯就越近、越亮。
+我把最近 24 周的 GitHub 贡献做成了街机动画。每周一波敌机，每个活跃日一架。击落一架就加上当天的贡献数，单日满 50 次触发金色重炮。
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shy3130/shy3130/refs/heads/output/lanterns-still.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/refs/heads/output/lanterns.svg" alt="暮色里的江南水镇，天灯从河畔缓缓升起。系着红围巾的黑猫坐在乌篷船上看灯，左下角显示近 24 周的贡献总数和活跃天数。" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shy3130/shy3130/refs/heads/output/arcade-still.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/refs/heads/output/arcade.svg" alt="红围巾黑猫驾驶 3130 号战机穿过行星环。左上角是本局得分，右上角是近 24 周的 GitHub 贡献总数，下方显示当前波次。" />
 </picture>
 
 <p align="center">
