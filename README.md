@@ -83,7 +83,7 @@
 
 ## 3130 号战机
 
-我把最近 24 周的 GitHub 贡献做成了街机动画。每周一波敌机，每个活跃日一架。击落一架就加上当天的贡献数，单日满 50 次触发金色重炮。
+我把近 24 周的 GitHub 贡献做成了 24 波敌机。每个活跃日一架，击落得分等于当天的贡献数。单日满 50 次，重炮开火。
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shy3130/shy3130/refs/heads/output/arcade-still.svg" />
