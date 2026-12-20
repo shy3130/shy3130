@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24" role="img" aria-label="Sessora">
+<title>Sessora</title>
+<g shape-rendering="crispEdges">
+  <path fill="#23194a" d="M7 2h15v2h-1v1h-1v1h-1v1h-1v1H8v2h5v2h-1v1h-1v1h-1v1H6v-1H4v-1H3v-2H2V6h1V5h1V4h1V3h2Z"/>
+  <path fill="#248578" d="M7 3h14v1h-1v1h-1v1h-1v1H8v1H7v2h1v1h4v1h-1v1h-1v1H6v-1H4v-2H3V7h1V5h2V4h1Z"/>
+  <path fill="#60e1c5" d="M7 3h14v1h-1v1h-1v1H7v1H6v4h1v1h4v1H6v-1H5v-1H4V6h1V5h1V4h1Z"/>
+  <path fill="#c1ffdf" d="M7 3h12v1H7zM5 5h2v1H5zM4 6h1v3H4z"/>
+  <g transform="rotate(180 12 12)">
+    <path fill="#23194a" d="M7 2h15v2h-1v1h-1v1h-1v1h-1v1H8v2h5v2h-1v1h-1v1h-1v1H6v-1H4v-1H3v-2H2V6h1V5h1V4h1V3h2Z"/>
+    <path fill="#4e9865" d="M7 3h14v1h-1v1h-1v1h-1v1H8v1H7v2h1v1h4v1h-1v1h-1v1H6v-1H4v-2H3V7h1V5h2V4h1Z"/>
+    <path fill="#a1da76" d="M7 4h13v1h-1v1h-1v1H8v1H7v2h1v1h4v1h-1v1H6v-1H5v-1H4V7h1V5h2Z"/>
+    <path fill="#e5ffad" d="M8 6h10v1H8zM7 12h4v1h-1v1H7zM5 10h1v2H5z"/>
+  </g>
+</g>
+</svg>

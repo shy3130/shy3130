@@ -77,8 +77,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/shy3130/stealth-browser-skill"><img align="left" src="assets/browser.svg" width="44" height="44" alt="" /><strong>stealth-browser-skill</strong></a><br />
-  AI 助手的浏览器自动化技能。
+  <a href="https://github.com/shy3130/sessora"><img align="left" src="assets/sessora.svg" width="44" height="44" alt="" /><strong>Sessora</strong></a><br />
+  在本地按项目整理和搜索多个 AI 编程工具的对话，换工具也能接着写。
 </p>
 
 ## GitHub 贡献记录
