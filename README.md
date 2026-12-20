@@ -1,5 +1,5 @@
 <a href="#user-content-work">
-  <img width="100%" src="assets/nightfall.svg" alt="wshy · A 股量化与 AI 开发工具，点击查看作品" />
+  <img width="100%" src="assets/nightfall.svg?v=2" alt="wshy · A 股量化与 AI 开发工具。红围巾黑猫骑着 3130 号机车穿过霓虹夜景，点击查看作品。" />
 </a>
 
 ## 💜 支持与赞助
@@ -62,6 +62,11 @@
 ## AI 开发工具
 
 <p>
+  <a href="https://github.com/shy3130/sessora"><img align="left" src="assets/sessora.svg" width="44" height="44" alt="" /><strong>Sessora</strong></a><br />
+  在本地按项目整理和搜索多个 AI 编程工具的对话，换工具也能接着写。
+</p>
+
+<p>
   <a href="https://github.com/shy3130/codex-token-monitor"><img align="left" src="assets/tokens.svg" width="44" height="44" alt="" /><strong>codex-token-monitor</strong></a><br />
   在本地查看 Codex 的 Token 用量、生成速度和按 API 单价估算的费用。
 </p>
@@ -76,17 +81,12 @@
   在 DeepSeek Harness 状态栏查看剩余额度和重置时间。
 </p>
 
-<p>
-  <a href="https://github.com/shy3130/sessora"><img align="left" src="assets/sessora.svg" width="44" height="44" alt="" /><strong>Sessora</strong></a><br />
-  在本地按项目整理和搜索多个 AI 编程工具的对话，换工具也能接着写。
-</p>
+## 我的 GitHub 周 K 线
 
-## 江畔末班车
+<img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/weekly-k.svg" alt="shy3130 最近 24 周的 GitHub 贡献周 K 线与项目版本。每周一根 K 线，黄线表示日均贡献，底部柱子表示每周总数。" />
 
-<img width="100%" src="https://raw.githubusercontent.com/shy3130/shy3130/output/last-train.svg" alt="红围巾小猫望着列车沿江驶过，江对岸的楼高记录了最近 24 周的 GitHub 贡献。" />
-
-<sub>从左到右是最近 24 周的 GitHub 贡献。每周一栋楼，贡献越多，楼就越高。</sub>
+这张图的灵感来自 tick-stock-panel。我把最近 24 周每天的贡献次数当作价格，周一开盘、周日收盘，本周算到今天。黄线是日均贡献，底下的柱子是每周总数。
 
 <p align="center">
-  <a href="https://github.com/shy3130?tab=repositories">全部仓库</a>　·　<a href="https://afdian.com/a/shy3130">爱发电</a>　·　<a href="#start-of-content">回到顶部</a>
+  <a href="https://github.com/shy3130?tab=repositories">全部仓库</a>　·　<a href="#start-of-content">回到顶部</a>
 </p>
