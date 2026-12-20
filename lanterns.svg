@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="800" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">
 <title id="title">一日一灯 · 最近 24 周的 GitHub 贡献</title>
-<desc id="desc">2026-07-06 至 2026-12-20，共 2,765 次贡献，活跃 112 天。每个有贡献的日子对应一盏天灯。越活跃的日子，灯越近、越亮。</desc>
+<desc id="desc">2026-07-06 至 2026-12-20，共 2,766 次贡献，活跃 112 天。每个有贡献的日子对应一盏天灯。越活跃的日子，灯越近、越亮。</desc>
 <style>
   text { font:600 28px "Songti SC","Noto Serif CJK SC",SimSun,serif;fill:#fff4da;letter-spacing:1px }
   .number { font:600 36px "Avenir Next","Segoe UI",system-ui,sans-serif;fill:#fff0be;letter-spacing:.4px }
@@ -335,12 +335,12 @@
     <g class="rise"><g transform="scale(0.122)" opacity="0.83"><use xlink:href="#lantern" class="sway"/></g></g>
   </g>
 <g transform="translate(131 258)" style="--lift:-219px;--wind:-41px;--phase:-9.027s">
-    <title>2026-12-20 · 19 次</title>
+    <title>2026-09-08 · 19 次</title>
     <g class="rise"><g transform="scale(0.123)" opacity="0.83"><use xlink:href="#lantern" class="sway"/></g></g>
   </g>
 <g transform="translate(375 249)" style="--lift:-222px;--wind:-23px;--phase:-1.539s">
-    <title>2026-09-08 · 19 次</title>
-    <g class="rise"><g transform="scale(0.124)" opacity="0.83"><use xlink:href="#lantern" class="sway"/></g></g>
+    <title>2026-12-20 · 20 次</title>
+    <g class="rise"><g transform="scale(0.124)" opacity="0.84"><use xlink:href="#lantern" class="sway"/></g></g>
   </g>
 <g transform="translate(620 240)" style="--lift:-210px;--wind:-30px;--phase:-13.789s">
     <title>2026-09-03 · 21 次</title>
@@ -606,6 +606,6 @@
   <g transform="translate(794 40)" style="--dx:-204px;--dy:247px;--delay:-0.27s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.85)"/></g></g></g>
   <g transform="translate(826 14)" style="--dx:-91px;--dy:277px;--delay:-5.22s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.56)"/></g></g></g>
   <g transform="translate(905 40)" style="--dx:-238px;--dy:267px;--delay:-2.16s"><g class="petal"><g class="flutter"><use xlink:href="#petal" transform="scale(0.96)"/></g></g></g>
-  <text x="33" y="379"><tspan class="number">2,765</tspan> 次贡献<tspan fill="#ffd1a0" dx="15" dy="-2">·</tspan><tspan dx="15" dy="2">活跃 </tspan><tspan class="number">112</tspan> 天</text>
+  <text x="33" y="379"><tspan class="number">2,766</tspan> 次贡献<tspan fill="#ffd1a0" dx="15" dy="-2">·</tspan><tspan dx="15" dy="2">活跃 </tspan><tspan class="number">112</tspan> 天</text>
 </g>
 </svg>
