@@ -1,4 +1,4 @@
-name: 3130 号车库
+name: 鲸背上的贡献日历
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/garage.svg, .github/garage.mjs, .github/workflows/garage.yml]
+    paths: [.github/whale.svg, .github/whale.mjs, .github/workflows/whale.yml]
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ jobs:
           ref: output
           path: dist
 
-      - name: Update garage display and contribution totals
+      - name: Draw the last 24 weeks of contributions
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -32,20 +32,15 @@ jobs:
               contributionsCollection {
                 contributionCalendar { weeks { contributionDays { date contributionCount } } }
               }
-              repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER) {
-                nodes { name latestRelease { tagName } }
-              }
             }
           }' \
-            --jq '.data.user | {
-              days: [.contributionsCollection.contributionCalendar.weeks[].contributionDays[]],
-              releases: (.repositories.nodes | map({key: .name, value: .latestRelease.tagName}) | from_entries)
-            }' | node .github/garage.mjs > dist/garage.svg
+            --jq '{days: [.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[]]}' \
+            | node .github/whale.mjs > dist/whale.svg
 
       - name: Update the image on the output branch
         working-directory: dist
         run: |
-          git add garage.svg
+          git add whale.svg
           git diff --cached --quiet && exit 0
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "刷新 3130 号车库"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "更新鲸背上的贡献日历"
           git push origin HEAD:output
