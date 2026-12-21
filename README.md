@@ -4,39 +4,48 @@
 
 ## 💜 支持与赞助
 
-<a href="https://modelgo.ai/?utm_source=tick-stock-panel&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=tick-stock-panel&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">
-  <img src="assets/modelgo-banner-zh.png" alt="ModelGo — 一个 API Key，畅用全球好模型。DeepSeek V4.1 Flash 1214 注册享 5 折，首充最高奖励 25 美元" width="100%">
-</a>
-
-<p align="center"><b>感谢 <a href="https://modelgo.ai/?utm_source=tick-stock-panel&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=tick-stock-panel&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">ModelGo</a> 的赞助！</b> ModelGo 是一站式 AI 模型聚合平台，一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等热门模型和最新的图片、语音、视频多模态模型。兼容 OpenAI 和 Anthropic 协议，无缝接入 Claude Code、Codex、Cursor 等工具。服务可用性 99.99%，提供 7×24 小时技术支持。调用费用逐笔可查，提供可视化看板，支持预算与消费上限管理。🎁 <b><a href="https://modelgo.ai/?utm_source=tick-stock-panel&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=tick-stock-panel&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">注册即享 DeepSeek V4.1 Flash 1214 最新版 5 折，首次充值最高还可享 25 美元奖励&nbsp;→</a></b></p>
-
----
-
-<a href="https://modelflare.dev/sign-up?partner=CFYSN0AM2APC" target="_blank" rel="noopener noreferrer">
-  <img src="assets/modelflare_banner_zh.png?v=1" alt="Modelflare — 低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型" width="100%">
-</a>
-
-<p align="center">感谢 <b>Modelflare</b> 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障；单笔充值 US$20 解锁 GPT 0.015x，US$50 解锁 Claude 0.03x。<a href="https://modelflare.dev/sign-up?partner=CFYSN0AM2APC" target="_blank" rel="noopener noreferrer"><b>专属链接注册</b></a></p>
-
----
-
-<a href="https://www.runninghub.ai/zh-cn/call-api?source=github&inviteCode=edt5wh7c" target="_blank" rel="noopener noreferrer">
-  <img src="assets/runninghub-banner-v8.svg?v=2" alt="RunningHub API — 一个 API Key 直连 400+ 主流大模型" width="100%">
-</a>
-
-<p align="center">项目由赞助商 <b><a href="https://www.runninghub.ai/zh-cn/call-api?source=github&inviteCode=edt5wh7c" target="_blank" rel="noopener noreferrer">RunningHub</a></b> 提供支持 · 一个 API Key 直连 400+ 主流大模型 · <a href="https://www.runninghub.ai/zh-cn/call-api?source=github&inviteCode=edt5wh7c" target="_blank" rel="noopener noreferrer"><b>立即免费测试 →</b></a></p>
-
----
-
-<a href="https://console.x6.ai/register?code=tuSkEebA" target="_blank" rel="noopener noreferrer">
-  <img src="assets/x6-ai-banner-zh.png" alt="x6.ai · 一个 Key 直连 100+ 模型 · ¥33 包月" width="100%">
-</a>
-
 <p align="center">
-  <b>合作伙伴 x6.ai</b> · 一个 Key 直连 Claude、GPT、Gemini、Grok 及国产主流模型等 100+ 模型，缓存命中率保底 91%。<br>
-  专用客户端一键下载登录，免配置。会员 US$5/月起，支持支付宝、Visa 和万事达卡。<br>
-  <a href="https://console.x6.ai/register?code=tuSkEebA" target="_blank" rel="noopener noreferrer"><b>专属链接注册，领 8 折、9 折优惠券 →</b></a>
+  <a href="https://modelgo.ai/?utm_source=tick-stock-panel&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=tick-stock-panel&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">
+    <img src="assets/modelgo-banner-zh.png" alt="ModelGo — 一个 API Key，畅用全球好模型。DeepSeek V4.1 Flash 1214 注册享 5 折，首充最高奖励 25 美元" width="100%">
+  </a><br>
+  <strong>感谢 <a href="https://modelgo.ai/?utm_source=tick-stock-panel&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=tick-stock-panel&amp;ad_group_id=readme">ModelGo</a> 赞助本项目！</strong> ModelGo 是一站式 AI 模型聚合平台，一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等热门模型和最新的图片、语音、视频多模态模型。兼容 OpenAI 和 Anthropic 协议，无缝接入 Claude Code、Codex、Cursor 等工具。服务可用性 99.99%，提供 7×24 小时技术支持。调用费用逐笔可查，提供可视化看板，支持预算与消费上限管理。🎁 <strong><a href="https://modelgo.ai/?utm_source=tick-stock-panel&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=tick-stock-panel&amp;ad_group_id=readme">注册即享 DeepSeek V4.1 Flash 1214 最新版 5 折，首次充值最高还可享 25 美元奖励&nbsp;→</a></strong>
 </p>
+
+<p id="x6-ai" align="center">
+  <a href="https://console.x6.ai/register?code=tuSkEebA" target="_blank" rel="noopener noreferrer">
+    <img src="assets/x6-ai-banner-zh.png" alt="x6.ai · 一个 Key 直连 100+ 模型 · ¥33 包月" width="100%">
+  </a><br>
+  <strong>合作伙伴 x6.ai</strong> · 一个 Key 直连 Claude、GPT、Gemini、Grok 及国产主流模型等 100+ 模型，缓存命中率保底 91%。<br>
+  专用客户端一键下载登录，免配置。会员 US$5/月起，支持支付宝、Visa 和万事达卡。<br>
+  <strong><a href="https://console.x6.ai/register?code=tuSkEebA">专属链接注册，领 8 折、9 折优惠券&nbsp;→</a></strong>
+</p>
+
+<table width="100%" aria-label="合作伙伴与服务简介">
+  <tr id="modelflare">
+    <td width="26%" height="68" align="center" valign="middle">
+      <a href="https://modelflare.dev/sign-up?partner=CFYSN0AM2APC" target="_blank" rel="sponsored noopener noreferrer">
+        <img src="assets/modelflare-logo.svg" alt="Modelflare" width="178">
+      </a>
+    </td>
+    <td>低成本接入 GPT、Claude、Gemini 等主流模型，调用失败不收费。单笔充值满 US$20 可解锁 GPT&nbsp;0.015x 分组，满 US$50 可解锁 Claude&nbsp;0.1x 分组。</td>
+  </tr>
+  <tr id="runninghub">
+    <td width="26%" height="68" align="center" valign="middle">
+      <a href="https://www.runninghub.ai/zh-cn/call-api?source=github&amp;inviteCode=edt5wh7c" target="_blank" rel="sponsored noopener noreferrer">
+        <img src="assets/runninghub-logo.svg" alt="RunningHub" width="161">
+      </a>
+    </td>
+    <td>一个 API&nbsp;Key 直连 400+ 主流大模型，覆盖 8,000+ 个版本。平台提供 322 款视频生成与处理模型，国内站 Seedance&nbsp;2.5 在线工具会员价低至 0.15&nbsp;元/秒。</td>
+  </tr>
+  <tr id="opendesign-go">
+    <td width="26%" height="68" align="center" valign="middle">
+      <a href="https://go.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_034&amp;ref=61341905f15d4d15b32e225810ddfc7a" target="_blank" rel="sponsored noopener noreferrer">
+        <img src="assets/opendesign-go-logo.svg" alt="OpenDesign Go" width="178">
+      </a>
+    </td>
+    <td>首次按月订阅 Go，首月 US$8，续费 US$10/月。按 DeepSeek V4.1 Flash&nbsp;Eco 计算，团队每月共享额度最高折合 US$220，相当于首月费用的 27.5&nbsp;倍。</td>
+  </tr>
+</table>
 
 ---
 
