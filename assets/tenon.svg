@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24" role="img" aria-label="Tenon">
+<title>Tenon</title>
+<g shape-rendering="crispEdges">
+  <path fill="#23194a" d="M7 3h10v1h2v2h1v3h1v3h1v2h1v5h-1v1h-1v1H3v-1H2v-1H1v-5h1v-2h1V9h1V6h1V4h2Z"/>
+  <path fill="#7f68d8" d="M7 4h10v1h1v1h1v3h1v3h1v2h1v5h-1v1H3v-1H2v-5h1v-2h1V9h1V6h1V5h1Z"/>
+  <path fill="#b1bfff" d="M7 4h10v1h1v1h1v3h1v3h1v2h1v4h-1v1H3v-1H2v-4h1v-2h1V9h1V6h1V5h1Z"/>
+  <path fill="#e0edff" d="M7 4h10v1h1v4h1v3h1v2H4v-2h1V9h1V6h1Z"/>
+  <path fill="#ffffff" d="M7 4h9v1H7zM6 5h2v1H6zM5 6h2v3H5zM4 9h2v3H4zM3 12h2v2H3z"/>
+  <path fill="#23194a" d="M14 6h2v2h-1v1h-1v1h-1v1h-1v1h-2v-1H9v-1H8V8h2v1h2V8h1V7h1ZM4 14h16v1h1v2h-1v1H4v-1H3v-2h1Z"/>
+  <path fill="#383072" d="M4 15h16v2H4z"/>
+  <path fill="#60e1c5" d="M16 15h3v2h-3z"/>
+  <path fill="#c1ffdf" d="M16 15h2v1h-2z"/>
+</g>
+</svg>

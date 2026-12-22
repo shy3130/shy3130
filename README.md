@@ -71,6 +71,11 @@
 ## AI 开发工具
 
 <p>
+  <a href="https://github.com/shy3130/devreaper"><img align="left" src="assets/devreaper.svg" width="44" height="44" alt="" /><strong>DevReaper</strong></a><br />
+  帮 AI 编程工具复用开发环境，任务结束后先归档成果，再隔离临时大文件。
+</p>
+
+<p>
   <a href="https://github.com/shy3130/sessora"><img align="left" src="assets/sessora.svg" width="44" height="44" alt="" /><strong>Sessora</strong></a><br />
   在本地按项目整理和搜索多个 AI 编程工具的对话，换工具也能接着写。
 </p>
@@ -88,6 +93,13 @@
 <p>
   <a href="https://github.com/shy3130/dsh-quota"><img align="left" src="assets/battery.svg" width="44" height="44" alt="" /><strong>dsh-quota</strong></a><br />
   在 DeepSeek Harness 状态栏查看剩余额度和重置时间。
+</p>
+
+## macOS 工具
+
+<p>
+  <a href="https://github.com/shy3130/tenon"><img align="left" src="assets/tenon.svg" width="44" height="44" alt="" /><strong>Tenon</strong></a><br />
+  从菜单栏选择要保护的外接硬盘，防止误推出。抹盘防护需单独授权。
 </p>
 
 ## GitHub Contributions
