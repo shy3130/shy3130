@@ -72,7 +72,7 @@
 
 <p>
   <a href="https://github.com/shy3130/devreaper"><img align="left" src="assets/devreaper.svg" width="44" height="44" alt="" /><strong>DevReaper</strong></a><br />
-  帮 AI 编程工具复用开发环境，先归档成果，再隔离临时大文件。
+  让 AI 自动清理任务产生的临时文件，归档报告和指标。
 </p>
 
 <p>
