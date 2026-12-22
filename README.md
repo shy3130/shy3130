@@ -72,7 +72,7 @@
 
 <p>
   <a href="https://github.com/shy3130/devreaper"><img align="left" src="assets/devreaper.svg" width="44" height="44" alt="" /><strong>DevReaper</strong></a><br />
-  帮 AI 编程工具复用开发环境，任务结束后先归档成果，再隔离临时大文件。
+  帮 AI 编程工具复用开发环境，先归档成果，再隔离临时大文件。
 </p>
 
 <p>
@@ -99,7 +99,7 @@
 
 <p>
   <a href="https://github.com/shy3130/tenon"><img align="left" src="assets/tenon.svg" width="44" height="44" alt="" /><strong>Tenon</strong></a><br />
-  从菜单栏选择要保护的外接硬盘，防止误推出。抹盘防护需单独授权。
+  在菜单栏保护外接硬盘，防止误推出。抹盘防护需单独授权。
 </p>
 
 ## GitHub Contributions
