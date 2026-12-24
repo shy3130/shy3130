@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2160" height="960" viewBox="0 0 1080 480" role="img" aria-labelledby="title desc">
 <title id="title">3130 号战机 · GitHub 贡献街机</title>
-<desc id="desc">2026-07-13 至 2026-12-23，共 2,580 次贡献，活跃 108 天。每波代表一周，每架敌机代表一个活跃日，击落时按当天的贡献数计分。</desc>
+<desc id="desc">2026-07-13 至 2026-12-24，共 2,582 次贡献，活跃 109 天。每波代表一周，每架敌机代表一个活跃日，击落时按当天的贡献数计分。</desc>
 <style>
   /* One second per week. The end of each enemy's approach is its impact time. */
   .player, .enemy, .shot, .charge, .burst, .flash, .points, .score, .wave, .meter {
@@ -368,9 +368,10 @@
 92.00000% { transform:translateY(-4944px) }
 94.70833% { transform:translateY(-4992px) }
 95.25000% { transform:translateY(-5040px) }
-98.33333% { transform:translateY(-5088px) }
-98.87500% { transform:translateY(-5136px) }
-99.41667% { transform:translateY(-5184px) }
+97.79167% { transform:translateY(-5088px) }
+98.33333% { transform:translateY(-5136px) }
+98.87500% { transform:translateY(-5184px) }
+99.41667% { transform:translateY(-5232px) }
 }
   @media all {
     * { animation-play-state:paused !important }
@@ -701,6 +702,7 @@
 <g transform="translate(599 287)" style="--clock:-2.050s"><title>2026-12-18 · 0 次</title><g class="enemy"><path d="M0-5L5 0 0 5-5 0Z" fill="#99bfff" opacity=".34"/></g></g>
 <g transform="translate(586 334)" style="--clock:-1.920s"><title>2026-12-19 · 14 次</title><g class="enemy"><g class="bob"><use xlink:href="#wasp"/></g></g></g>
 <g transform="translate(572 381)" style="--clock:-1.790s"><title>2026-12-20 · 33 次</title><g class="enemy"><g class="bob"><use xlink:href="#hornet"/></g></g></g>
+<g transform="translate(613 240)" style="--clock:-1.180s"><title>2026-12-24 · 2 次</title><g class="enemy"><g class="bob"><use xlink:href="#scout"/></g></g></g>
 <g transform="translate(599 193)" style="--clock:-1.050s"><title>2026-12-23 · 7 次</title><g class="enemy"><g class="bob"><use xlink:href="#scout"/></g></g></g>
 <g transform="translate(586 146)" style="--clock:-0.920s"><title>2026-12-22 · 31 次</title><g class="enemy"><g class="bob"><use xlink:href="#hornet"/></g></g></g>
 <g transform="translate(572 99)" style="--clock:-0.790s"><title>2026-12-21 · 1 次</title><g class="enemy"><g class="bob"><use xlink:href="#scout"/></g></g></g></g>
@@ -1712,6 +1714,15 @@
         <g class="burst"><use xlink:href="#fragments"/></g>
       </g>
     </g>
+<g transform="translate(613 240)" style="--clock:-1.180s">
+      <g transform="rotate(-7.98)">
+        <g class="shot" style="--from:-299.0px"><use xlink:href="#bolt"/></g>
+      </g>
+      <g transform="scale(0.9)">
+        <g class="flash"><use xlink:href="#spark"/></g>
+        <g class="burst"><use xlink:href="#fragments"/></g>
+      </g>
+    </g>
 <g transform="translate(599 193)" style="--clock:-1.050s">
       <g transform="rotate(-12.22)">
         <g class="shot" style="--from:-286.8px"><use xlink:href="#bolt"/></g>
@@ -1844,6 +1855,7 @@
 <g transform="translate(655 99)" style="--clock:-2.570s"><g class="points"><text class="normal" text-anchor="middle">+1</text></g></g>
 <g transform="translate(586 334)" style="--clock:-1.920s"><g class="points"><text class="normal" text-anchor="middle">+14</text></g></g>
 <g transform="translate(572 381)" style="--clock:-1.790s"><g class="points"><text class="normal" text-anchor="middle">+33</text></g></g>
+<g transform="translate(613 240)" style="--clock:-1.180s"><g class="points"><text class="normal" text-anchor="middle">+2</text></g></g>
 <g transform="translate(599 193)" style="--clock:-1.050s"><g class="points"><text class="normal" text-anchor="middle">+7</text></g></g>
 <g transform="translate(586 146)" style="--clock:-0.920s"><g class="points"><text class="normal" text-anchor="middle">+31</text></g></g>
 <g transform="translate(572 99)" style="--clock:-0.790s"><g class="points"><text class="normal" text-anchor="middle">+1</text></g></g></g>
@@ -1956,16 +1968,17 @@
 <g transform="translate(0 4944) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n4" x="24"/><use xlink:href="#n9" x="32"/><use xlink:href="#n4" x="40"/></g>
 <g transform="translate(0 4992) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n0" x="32"/><use xlink:href="#n8" x="40"/></g>
 <g transform="translate(0 5040) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n4" x="32"/><use xlink:href="#n1" x="40"/></g>
-<g transform="translate(0 5088) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n4" x="32"/><use xlink:href="#n8" x="40"/></g>
-<g transform="translate(0 5136) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n7" x="32"/><use xlink:href="#n9" x="40"/></g>
-<g transform="translate(0 5184) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n8" x="32"/><use xlink:href="#n0" x="40"/></g></g>
+<g transform="translate(0 5088) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n4" x="32"/><use xlink:href="#n3" x="40"/></g>
+<g transform="translate(0 5136) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n5" x="32"/><use xlink:href="#n0" x="40"/></g>
+<g transform="translate(0 5184) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n8" x="32"/><use xlink:href="#n1" x="40"/></g>
+<g transform="translate(0 5232) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n8" x="32"/><use xlink:href="#n2" x="40"/></g></g>
     </g>
     <g transform="translate(281 0)">
       <use xlink:href="#heart"/><use xlink:href="#heart" x="37"/><use xlink:href="#heart" x="74"/>
     </g>
     <g transform="translate(750 0)" fill="#ffdf60">
       <use xlink:href="#high" transform="scale(4)"/>
-      <g transform="translate(74 0)"><g transform="translate(0 0) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n8" x="32"/><use xlink:href="#n0" x="40"/></g></g>
+      <g transform="translate(74 0)"><g transform="translate(0 0) scale(4)"><use xlink:href="#n0" x="0"/><use xlink:href="#n0" x="8"/><use xlink:href="#n2" x="16"/><use xlink:href="#n5" x="24"/><use xlink:href="#n8" x="32"/><use xlink:href="#n2" x="40"/></g></g>
     </g>
   </g>
   <g transform="translate(32 435) skewX(-8)">
