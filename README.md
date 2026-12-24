@@ -13,7 +13,10 @@
 
 <p id="runninghub" align="center">
   <a href="https://www.runninghub.ai/zh-cn/call-api?source=github&amp;inviteCode=edt5wh7c" target="_blank" rel="sponsored noopener noreferrer">
-    <img src="assets/runninghub-banner-v8.svg?v=2" alt="RunningHub API — 一个 API Key 直连 400+ 主流大模型" width="100%">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/runninghub-banner-v9-mobile.svg">
+      <img src="assets/runninghub-banner-v9.svg" alt="RunningHub API，400+ 主流模型、8,000+ 个版本。Seedance 2.6 720p 在线工具低至 0.15 元/秒，节省成本 60%–80%。支持对话、生图和视频，可申请免费测试。" width="100%">
+    </picture>
   </a><br>
   <strong>本项目由 <a href="https://www.runninghub.ai/zh-cn/call-api?source=github&amp;inviteCode=edt5wh7c" rel="sponsored">RunningHub</a> 赞助。</strong>支持国际版权限，随用随充、按量计费，无需绑定套餐。<br>
   无限画布、ComfyUI、Agent 等在线工具从剧本到成片全链路制作。<br>
